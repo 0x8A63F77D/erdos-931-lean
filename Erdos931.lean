@@ -1,13 +1,13 @@
 -- Modified statement syntax from Formal Conjectures (Apache-2.0), see NOTICE.
 module
 public import Batteries.Util.ExtendedBinder
-public import P931ProofFromFamilies
-public import Conjectures.Erdos.P931.IntegerFamilyCovered
-public import Conjectures.Erdos.P931.GlobalTripleAllCells
-public import FourThreeSevenSystems434
-public import Conjectures.Erdos.P931.FiveThreeAll
-public import P931FrozenGridWitnessAll
-public import P931SampleCertificateAssembly
+public import Erdos931.Assembly.P931ProofFromFamilies
+public import Erdos931.Integer.IntegerFamilyCovered
+public import Erdos931.Triple.GlobalTripleAllCells
+public import Erdos931.FourThree.FourThreeSevenSystems434
+public import Erdos931.FiveThree.FiveThreeAll
+public import Erdos931.Grid.P931FrozenGridWitnessAll
+public import Erdos931.Assembly.P931SampleCertificateAssembly
 
 @[expose] public section
 

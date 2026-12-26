@@ -1,0 +1,203 @@
+module
+public import Erdos931.Integer.Ordinary.IntegerOrdinarySmallChecks
+
+@[expose] public section
+
+/-! Frozen ordinary 13+3, integer slope 6: exact original matrix
+and Q full row cover, true mod pivot/kernel, all projective points. -/
+namespace Conjectures.Erdos.P931.IntegerK13L3D6
+open Matrix GeneralFirstOrder IntegerHomogeneousRows IntegerCommonProjective
+open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernelLift IntegerOrdinarySmallChecks
+open scoped BigOperators
+noncomputable section
+local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+
+def cols : Fin 15→Col 4 :=
+  ![⟨0,0,0,by decide⟩,
+    ⟨2,0,0,by decide⟩,
+    ⟨4,0,0,by decide⟩,
+    ⟨0,0,1,by decide⟩,
+    ⟨2,0,1,by decide⟩,
+    ⟨4,0,1,by decide⟩,
+    ⟨0,0,2,by decide⟩,
+    ⟨2,0,2,by decide⟩,
+    ⟨4,0,2,by decide⟩,
+    ⟨0,0,3,by decide⟩,
+    ⟨2,0,3,by decide⟩,
+    ⟨4,0,3,by decide⟩,
+    ⟨0,0,4,by decide⟩,
+    ⟨2,0,4,by decide⟩,
+    ⟨4,0,4,by decide⟩]
+def rowMatrix : Matrix (Fin 14) (Fin 15) ℤ :=
+  !![1, 0, 0, -530841600, 0, 0, 281792804290560000, 0, 0, -149587343098087735296000000, 0, 0, 79407184549937850344905113600000000, 0, 0;
+    1, 0, 0, 265420800, 0, 0, 70448201072640000, 0, 0, 18698417887260966912000000, 0, 0, 4962949034371115646556569600000000, 0, 0;
+    1, 4, 16, 619315200, 2477260800, 9909043200, 383551316951040000, 1534205267804160000, 6136821071216640000, 237539160567796727808000000, 950156642271186911232000000, 3800626569084747644928000000, 147111612734877144041757081600000000, 588446450939508576167028326400000000, 2353785803758034304668113305600000000;
+    1, 4, 16, -309657600, -1238630400, -4954521600, 95887829237760000, 383551316951040000, 1534205267804160000, -29692395070974590976000000, -118769580283898363904000000, -475078321135593455616000000, 9194475795929821502609817600000000, 36777903183719286010439270400000000, 147111612734877144041757081600000000;
+    1, 16, 256, -990904320, -15854469120, -253671505920, 981891371394662400, 15710261942314598400, 251364191077033574400, -972960401685695397101568000, -15567366426971126353625088000, -249077862831538021658001408000, 964110665219290851192059209973760000, 15425770643508653619072947359580160000, 246812330296138457905167157753282560000;
+    1, 16, 256, 495452160, 7927234560, 126835752960, 245472842848665600, 3927565485578649600, 62841047769258393600, 121620050210711924637696000, 1945920803371390794203136000, 31134732853942252707250176000, 60256916576205678199503700623360000, 964110665219290851192059209973760000, 15425770643508653619072947359580160000;
+    1, 36, 1296, 2229534720, 80263249920, 2889476997120, 4970825067685478400, 178949702436677222400, 6442189287720380006400, 11082627075451124132610048000, 398974574716240468773961728000, 14363084689784656875862622208000, 24709101853530340916683986236866560000, 889527666727092273000623504527196160000, 32022996002175321828022446162979061760000;
+    1, 36, 1296, -1114767360, -40131624960, -1444738498560, 1242706266921369600, 44737425609169305600, 1610547321930095001600, -1385328384431390516576256000, -49871821839530058596745216000, -1795385586223082109482827776000, 1544318865845646307292749139804160000, 55595479170443267062538969032949760000, 2001437250135957614251402885186191360000;
+    1, 64, 4096, -7431782400, -475634073600, -30440580710400, 55231389640949760000, 3534808937020784640000, 226227771969330216960000, -410467669461152745652224000000, -26269930845513775721742336000000, -1681275574112881646191509504000000, 3050506401670412458849874844057600000000, 195232409706906397366391990019686400000000, 12494874221242009431449087361259929600000000;
+    1, 64, 4096, 3715891200, 237817036800, 15220290355200, 13807847410237440000, 883702234255196160000, 56556942992332554240000, 51308458682644093206528000000, 3283741355689221965217792000000, 210159446764110205773938688000000, 190656650104400778678117177753600000000, 12202025606681649835399499376230400000000, 780929638827625589465567960078745600000000;
+    1, 100, 10000, 40874803200, 4087480320000, 408748032000000, 1670749536638730240000, 167074953663873024000000, 16707495366387302400000000, 68291558506599288057888768000000, 6829155850659928805788876800000000, 682915585065992880578887680000000000, 2791404014178531800626313599490457600000000, 279140401417853180062631359949045760000000000, 27914040141785318006263135994904576000000000000;
+    1, 100, 10000, -20437401600, -2043740160000, -204374016000000, 417687384159682560000, 41768738415968256000000, 4176873841596825600000000, -8536444813324911007236096000000, -853644481332491100723609600000000, -85364448133249110072360960000000000, 174462750886158237539144599968153600000000, 17446275088615823753914459996815360000000000, 1744627508861582375391445999681536000000000000;
+    1, 144, 20736, -490497638400, -70631659929600, -10170959029862400, 240587933275977154560000, 34644662391740710256640000, 4988831384410662276956160000, -118007813099403569764031791104000000, -16993125086314114046020577918976000000, -2447010012429232422626963220332544000000, 57882553638006035417787238799034128793600000000, 8335087723872869100161362387060914546278400000000, 1200252632237693150423236183736771694664089600000000;
+    1, 144, 20736, 245248819200, 35315829964800, 5085479514931200, 60146983318994288640000, 8661165597935177564160000, 1247207846102665569239040000, 14750976637425446220503973888000000, 2124140635789264255752572239872000000, 305876251553654052828370402541568000000, 3617659602375377213611702424939633049600000000, 520942982742054318760085149191307159142400000000, 75015789514855821901452261483548230916505600000000]
+def coverTable : Fin 39→List (Fin 14×ℚ) :=
+  ![[(13,(1:ℚ))],
+    [(12,(1:ℚ))],
+    [(13,(1:ℚ))],
+    [(11,(1:ℚ))],
+    [(10,(1:ℚ))],
+    [(11,(1:ℚ))],
+    [(9,(1:ℚ))],
+    [(8,(1:ℚ))],
+    [(9,(1:ℚ))],
+    [(7,(1:ℚ))],
+    [(6,(1:ℚ))],
+    [(7,(1:ℚ))],
+    [(5,(1:ℚ))],
+    [(4,(1:ℚ))],
+    [(5,(1:ℚ))],
+    [(3,(1:ℚ))],
+    [(2,(1:ℚ))],
+    [(3,(1:ℚ))],
+    [(1,(1:ℚ))],
+    [(0,(1:ℚ))],
+    [(1,(1:ℚ))],
+    [(3,(1:ℚ))],
+    [(2,(1:ℚ))],
+    [(3,(1:ℚ))],
+    [(5,(1:ℚ))],
+    [(4,(1:ℚ))],
+    [(5,(1:ℚ))],
+    [(7,(1:ℚ))],
+    [(6,(1:ℚ))],
+    [(7,(1:ℚ))],
+    [(9,(1:ℚ))],
+    [(8,(1:ℚ))],
+    [(9,(1:ℚ))],
+    [(11,(1:ℚ))],
+    [(10,(1:ℚ))],
+    [(11,(1:ℚ))],
+    [(13,(1:ℚ))],
+    [(12,(1:ℚ))],
+    [(13,(1:ℚ))]]
+def comb (a : Need) : List (Fin 14×ℚ) :=
+  coverTable ⟨(a.i*3+a.j)%39,Nat.mod_lt _ (by decide)⟩
+theorem exactCover_ok : homogeneousCoverCheck 13 3 2 1 cols rowMatrix comb=true := by
+  decide +kernel
+
+def pivot : Fin 14 ⊕ Fin 1 ≃ Fin 15 := finSumFinEquiv
+def inverse : Matrix (Fin 14) (Fin 14) (ZMod 1009) :=
+  !![220, 6, 370, 572, 209, 470, 740, 845, 885, 103, 670, 134, 684, 147;
+    319, 638, 682, 117, 581, 144, 421, 987, 638, 521, 415, 479, 894, 227;
+    350, 177, 52, 315, 995, 365, 28, 948, 159, 938, 975, 903, 792, 66;
+    966, 467, 652, 464, 308, 160, 25, 303, 381, 452, 650, 270, 582, 374;
+    699, 968, 953, 743, 182, 495, 490, 28, 363, 133, 221, 11, 267, 501;
+    746, 752, 1008, 956, 624, 691, 193, 925, 565, 883, 142, 693, 376, 527;
+    144, 461, 718, 995, 290, 469, 337, 424, 250, 215, 642, 857, 470, 791;
+    873, 707, 438, 168, 87, 864, 111, 230, 669, 580, 842, 127, 706, 661;
+    546, 127, 480, 480, 451, 942, 279, 243, 577, 596, 424, 153, 119, 637;
+    140, 199, 652, 309, 494, 376, 102, 858, 972, 77, 641, 597, 499, 138;
+    276, 340, 336, 63, 883, 264, 426, 586, 261, 934, 586, 243, 16, 840;
+    69, 139, 566, 302, 895, 475, 192, 900, 756, 73, 632, 319, 583, 153;
+    190, 172, 64, 135, 756, 805, 442, 622, 80, 908, 422, 919, 434, 105;
+    735, 846, 138, 429, 524, 842, 613, 35, 985, 711, 115, 311, 976, 812]
+theorem inverse_ok : inverse*reduceMat 1009 (pivotBlock rowMatrix pivot)=1 :=
+  inverse_of_check _ _ (by decide +kernel)
+
+def kernel0 : Fin 15→ZMod 1009 := ![517,580,870,110,873,951,6,851,744,443,21,354,924,362,1]
+theorem kernel0_ok : reduceMat 1009 rowMatrix *ᵥ kernel0=0 :=
+  kernel_of_check _ _ (by decide +kernel)
+
+def system : MonomialSystem 13 3 6 1009 where
+  n := 4
+  N := 15
+  R := 14
+  free := 1
+  A := 2
+  B := 1
+  hn := by decide
+  hA := by decide
+  hB := by decide
+  cols := cols
+  U := rowMatrix
+  comb := comb
+  cover := exactCover_ok
+  pivot := pivot
+  pivot_nonzero := det_nonzero_of_mod_inverse 1009 (pivotBlock rowMatrix pivot) inverse inverse_ok
+  W := 4
+  hw := by decide
+  budget := by decide
+  lo := -8
+  hi := 0
+  exponent_bounds := by decide
+
+def topColumns : Finset (Fin 15) :=
+  topIndices Finset.univ 13 3 6 (fun i=>(cols i).u) (fun i=>(cols i).v) (fun i=>(cols i).s) 4
+theorem top_ok : topColumns=({2,5,8,11,14}:Finset (Fin 15)) := by decide +kernel
+
+def poly0 (a b : ZMod 1009) : ZMod 1009 :=
+  287*a^0*b^8+789*a^2*b^6+550*a^4*b^4+661*a^6*b^2+870*a^8*b^0
+theorem value0_formula (a b : ZMod 1009) : system.value kernel0 a b=poly0 a b := by
+  change homogeneousTopLinear topColumns 3 6
+    (fun i=>(cols i).v) (fun i=>(cols i).s) kernel0 (-8) 0 a b=poly0 a b
+  unfold homogeneousTopLinear
+  rw [top_ok,Finset.sum_insert (by decide : (2:Fin 15)∉({5,8,11,14}:Finset (Fin 15))),
+    Finset.sum_insert (by decide : (5:Fin 15)∉({8,11,14}:Finset (Fin 15))),
+    Finset.sum_insert (by decide : (8:Fin 15)∉({11,14}:Finset (Fin 15))),
+    Finset.sum_insert (by decide : (11:Fin 15)∉({14}:Finset (Fin 15))),
+    Finset.sum_singleton]
+  change (870:ZMod 1009)*6^0*a^8*b^0+(
+    (951:ZMod 1009)*6^1*a^6*b^2+(
+    (744:ZMod 1009)*6^2*a^4*b^4+(
+    (354:ZMod 1009)*6^3*a^2*b^6+(
+    (1:ZMod 1009)*6^4*a^0*b^8))))=poly0 a b
+  rw [show (870:ZMod 1009)*6^0=870 by decide,
+    show (951:ZMod 1009)*6^1=661 by decide,
+    show (744:ZMod 1009)*6^2=550 by decide,
+    show (354:ZMod 1009)*6^3=789 by decide,
+    show (1:ZMod 1009)*6^4=287 by decide]
+  unfold poly0
+  ring
+
+def pointCheck (t : ZMod 1009) : Bool := decide (poly0 t 1≠0)
+private theorem group0 : groupCheck pointCheck 0=true := by decide +kernel
+private theorem group1 : groupCheck pointCheck 1=true := by decide +kernel
+private theorem group2 : groupCheck pointCheck 2=true := by decide +kernel
+private theorem group3 : groupCheck pointCheck 3=true := by decide +kernel
+theorem affine_nonzero (t : ZMod 1009) : poly0 t 1≠0 :=
+  of_decide_eq_true (affine_of_groups pointCheck group0 group1 group2 group3 t)
+theorem infinity_nonzero : system.value kernel0 1 0≠0 := by rw [value0_formula]; decide
+
+theorem projective_covered : ∀ a b : ZMod 1009,a≠0 ∨ b≠0 →
+    ∃ (sys : MonomialSystem 13 3 6 1009) (z : Fin sys.N→ZMod 1009),
+      reduceMat 1009 sys.U *ᵥ z=0 ∧ sys.value z a b≠0 := by
+  apply coverage_from_representatives
+  · intro t
+    refine ⟨system,kernel0,kernel0_ok,?_⟩
+    rw [value0_formula]
+    exact affine_nonzero t
+  · exact ⟨system,kernel0,kernel0_ok,infinity_nonzero⟩
+
+theorem no_centered {K : Type*}
+    [Field K] [CharZero K] [DecidableEq K] [IsAlgClosed K]
+    (F G : InfinityPoleMap K) (hFP : F.poles=∅) (hGP : G.poles=∅)
+    (hj : (exceptional (centeredLabels 13) (centeredLabels 3) F G).card≤1)
+    (hD : G.M=6*F.M) : False :=
+  no_centered_of_projective_exclusion 13 3 6 1009 F G hFP hGP hj (by decide) hD
+    (by decide) projective_covered
+
+end
+end Conjectures.Erdos.P931.IntegerK13L3D6
+
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.exactCover_ok
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.inverse_ok
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.top_ok
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.kernel0_ok
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.value0_formula
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.affine_nonzero
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.infinity_nonzero
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.projective_covered
+#print axioms Conjectures.Erdos.P931.IntegerK13L3D6.no_centered

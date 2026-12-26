@@ -1,0 +1,17 @@
+module
+public import Erdos931.Triple.Jets.First.Open.JetThirdFirstOpenCached
+public import Erdos931.Triple.Jets.JetThirdBlockCheck
+@[expose] public section
+namespace Conjectures.Erdos.P931.JetThirdCore
+theorem firstOpenT7B0S0 : blockSlice firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 0 0 0 4 = true := by decide +kernel
+theorem firstOpenT7B0 : blockCheck firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 0 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 0 0 4 (by decide +kernel) firstOpenT7B0S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT7B0
+theorem firstOpenT7B1S0 : blockSlice firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 1 0 0 1 = true := by decide +kernel
+theorem firstOpenT7B1 : blockCheck firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 1 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨0, 1, 1, 4⟩ 1 0 1 (by decide +kernel) firstOpenT7B1S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT7B1
+
+end Conjectures.Erdos.P931.JetThirdCore

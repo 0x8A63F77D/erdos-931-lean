@@ -14,9 +14,21 @@ uses ordinary quantifiers with the same Lean type. No extra mathematical
 hypotheses are imposed. The permitted axioms are propext, Classical.choice and
 Quot.sound. The two Challenge proof holes are intentional.
 
+## Source layout
+
+The two entry files remain at the root. [Erdos931](Erdos931/) contains
+the project modules. Follow [Assembly](Erdos931/Assembly/) for the final
+reduction, [Arithmetic](Erdos931/Arithmetic/) and [Curves](Erdos931/Curves/)
+for the arithmetic input, and [Geometry](Erdos931/Geometry/) and
+[Bounds](Erdos931/Bounds/) for the exclusions. The certificate families are
+[Integer](Erdos931/Integer/), [Triple](Erdos931/Triple/),
+[FourThree](Erdos931/FourThree/), [FiveThree](Erdos931/FiveThree/) and
+[Grid](Erdos931/Grid/). File basenames are preserved. The vendored
+[OAI](OAI/) hierarchy is unchanged.
+
 ## How the argument fits together
 
-[OffsetEquivalence](Conjectures/Erdos/P931/OffsetEquivalence.lean) translates
+[OffsetEquivalence](Erdos931/Assembly/OffsetEquivalence.lean) translates
 the offset formulation into a problem about integer pairs. Suppose infinitely
 many pairs survive. Equal prime support constrains the radical of the combined
 products. The arithmetic part uses joint radical bounds and results on curves
@@ -26,12 +38,12 @@ points of the two consecutive blocks. Counting these fibres against the
 available degree budget constrains the ratio of the degrees.
 
 The boundary cases matter because a weak degree inequality alone leaves
-exceptional ratios. [Strict windows](P931StrictAllWindows.lean) excludes
+exceptional ratios. [Strict windows](Erdos931/Geometry/Strict/P931StrictAllWindows.lean) excludes
 equal degrees and the endpoints. Normalization and the length cutoff then
 force k ≤ 24. This bound applies to the hypothetical obstruction. It does
 not bound the starting points of individual solutions.
 
-[The assembly theorem](P931ProofFromFamilies.lean) takes five families of
+[The assembly theorem](Erdos931/Assembly/P931ProofFromFamilies.lean) takes five families of
 certificates. The entry point supplies all five.
 
 * For integral slope d the remaining indices satisfy (l−1)d < k ≤ ld.
@@ -92,13 +104,13 @@ the result. See [formalization.yaml](formalization.yaml) for metadata.
 Two AI-assisted semantic reviews examined the migration, including
 the five certificate families. Neither identified a mathematical blocker.
 One provenance gap affects reconstruction of
-[StrictLateFourLogDerivative](Conjectures/Erdos/P931/StrictLateFourLogDerivative.lean).
+[StrictLateFourLogDerivative](Erdos931/Geometry/Late/StrictLateFourLogDerivative.lean).
 The migration list omitted the first insertion of `omit [CharZero K] in`
 immediately before `theorem strictLogValue_ne_zero`. Its recorded replacement
 inserts the same line again. The distributed file deliberately contains
 both lines. No further edit is needed to build this checkout.
 
-To reproduce the sequence, remove both consecutive directives at that
+The hashes below refer to the [original layout](https://github.com/0x8A63F77D/erdos-931-lean/tree/5a23c229b093f99e21ba0fd27596555d49b29bca). Before checking them, restore the import of `Conjectures.Erdos.P931.StrictLateFourLogProducts`. To reproduce the sequence, remove both consecutive directives at that
 theorem only, then restore them one at a time using LF line endings.
 The SHA-256 digests in order are
 
@@ -112,3 +124,14 @@ The second directive repeats the exclusion of an unused section instance.
 Local strict compilation checked this case. The historical per-module
 build evidence was incomplete for independent inspection. These reviews
 did not perform a clean Linux replay of the full Lean 4.36.0 project.
+
+## Checking the directory migration
+
+[The move table](verification/moves.tsv) lists the original and current
+paths separated by a tab. From a fresh checkout, run
+`python3 verification/layout.py /path/to/original-checkout` with Lean 4.36
+on PATH and a clean checkout of commit
+`5a23c229b093f99e21ba0fd27596555d49b29bca` as the argument.
+The script compares source bytes after rewriting import names only and uses
+Lean's import parser to compare both graphs, including visibility flags.
+This structural check does not compile the proofs.

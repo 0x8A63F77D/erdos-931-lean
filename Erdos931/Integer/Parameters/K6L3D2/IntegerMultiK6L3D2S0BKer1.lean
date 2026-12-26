@@ -1,0 +1,6 @@
+module
+public import Erdos931.Integer.Parameters.K6L3D2.IntegerMultiK6L3D2S0BKer1_kernel4Part
+public import Erdos931.Integer.Parameters.K6L3D2.IntegerMultiK6L3D2S0BKer1_kernel5Part
+public import Erdos931.Integer.Parameters.K6L3D2.IntegerMultiK6L3D2S0BKer1_kernel6Part
+
+@[expose] public section

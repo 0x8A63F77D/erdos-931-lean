@@ -1,0 +1,21 @@
+module
+public import Erdos931.Integer.Parameters.K21L3D8.IntegerMultiK21L3D8S0MLU1SplitShared
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.IntegerMultiK21L3D8.Sys0_M
+open GeneralFirstOrder IntegerFastChecks IntegerMultiChecks
+noncomputable section
+
+namespace SplitLU1Helpers
+
+theorem lChk_1_2 :
+    ((List.range 8).all fun off => checkLRowAt_1 (48 + off)) = true := by decide +kernel
+theorem luChk_1_2 :
+    ((List.range 8).all fun off => checkLURowAt_1 (48 + off)) = true := by decide +kernel
+
+
+end SplitLU1Helpers
+
+end
+end Conjectures.Erdos.P931.IntegerMultiK21L3D8.Sys0_M

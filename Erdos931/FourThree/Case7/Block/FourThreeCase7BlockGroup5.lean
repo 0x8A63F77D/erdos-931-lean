@@ -1,0 +1,1869 @@
+module
+public import Erdos931.FourThree.Case7.Core.FourThreeCase7AllBlockCore
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case7Block50CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block50CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 4 4 case7Block50CoordChunk0 case7Block50CoordChunk1
+
+theorem case7Block50CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 8 4 case7Block50CoordinatesPrefix8 case7Block50CoordChunk2
+
+theorem case7Block50CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 12 4 case7Block50CoordinatesPrefix12 case7Block50CoordChunk3
+
+theorem case7Block50CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 16 4 case7Block50CoordinatesPrefix16 case7Block50CoordChunk4
+
+theorem case7Block50CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 20 4 case7Block50CoordinatesPrefix20 case7Block50CoordChunk5
+
+theorem case7Block50CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 24 4 case7Block50CoordinatesPrefix24 case7Block50CoordChunk6
+
+theorem case7Block50CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 28 4 case7Block50CoordinatesPrefix28 case7Block50CoordChunk7
+
+theorem case7Block50CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 32 4 case7Block50CoordinatesPrefix32 case7Block50CoordChunk8
+
+theorem case7Block50CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 36 4 case7Block50CoordinatesPrefix36 case7Block50CoordChunk9
+
+theorem case7Block50CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 40 4 case7Block50CoordinatesPrefix40 case7Block50CoordChunk10
+
+theorem case7Block50CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 44 4 case7Block50CoordinatesPrefix44 case7Block50CoordChunk11
+
+theorem case7Block50CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 48 4 case7Block50CoordinatesPrefix48 case7Block50CoordChunk12
+
+theorem case7Block50CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 52 4 case7Block50CoordinatesPrefix52 case7Block50CoordChunk13
+
+theorem case7Block50CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 56 4 case7Block50CoordinatesPrefix56 case7Block50CoordChunk14
+
+theorem case7Block50CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 60 4 case7Block50CoordinatesPrefix60 case7Block50CoordChunk15
+
+theorem case7Block50CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 64 4 case7Block50CoordinatesPrefix64 case7Block50CoordChunk16
+
+theorem case7Block50CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 68 4 case7Block50CoordinatesPrefix68 case7Block50CoordChunk17
+
+theorem case7Block50CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 72 4 case7Block50CoordinatesPrefix72 case7Block50CoordChunk18
+
+theorem case7Block50CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 76 4 case7Block50CoordinatesPrefix76 case7Block50CoordChunk19
+
+theorem case7Block50CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 80 4 case7Block50CoordinatesPrefix80 case7Block50CoordChunk20
+
+theorem case7Block50CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 84 4 case7Block50CoordinatesPrefix84 case7Block50CoordChunk21
+
+theorem case7Block50Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 50) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 50) 0 88 4 case7Block50CoordinatesPrefix88 case7Block50CoordChunk22
+
+theorem case7Block50CacheLength :
+    (case7LookupBlock case7BlockCache 50).length = 92 := by decide
+
+theorem case7BlockChunk50 : case7RangeCheck case7BlockOk 50 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 50 case7Block50CacheLength case7Block50Coordinates)
+
+theorem case7Block51CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block51CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 4 4 case7Block51CoordChunk0 case7Block51CoordChunk1
+
+theorem case7Block51CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 8 4 case7Block51CoordinatesPrefix8 case7Block51CoordChunk2
+
+theorem case7Block51CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 12 4 case7Block51CoordinatesPrefix12 case7Block51CoordChunk3
+
+theorem case7Block51CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 16 4 case7Block51CoordinatesPrefix16 case7Block51CoordChunk4
+
+theorem case7Block51CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 20 4 case7Block51CoordinatesPrefix20 case7Block51CoordChunk5
+
+theorem case7Block51CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 24 4 case7Block51CoordinatesPrefix24 case7Block51CoordChunk6
+
+theorem case7Block51CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 28 4 case7Block51CoordinatesPrefix28 case7Block51CoordChunk7
+
+theorem case7Block51CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 32 4 case7Block51CoordinatesPrefix32 case7Block51CoordChunk8
+
+theorem case7Block51CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 36 4 case7Block51CoordinatesPrefix36 case7Block51CoordChunk9
+
+theorem case7Block51CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 40 4 case7Block51CoordinatesPrefix40 case7Block51CoordChunk10
+
+theorem case7Block51CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 44 4 case7Block51CoordinatesPrefix44 case7Block51CoordChunk11
+
+theorem case7Block51CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 48 4 case7Block51CoordinatesPrefix48 case7Block51CoordChunk12
+
+theorem case7Block51CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 52 4 case7Block51CoordinatesPrefix52 case7Block51CoordChunk13
+
+theorem case7Block51CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 56 4 case7Block51CoordinatesPrefix56 case7Block51CoordChunk14
+
+theorem case7Block51CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 60 4 case7Block51CoordinatesPrefix60 case7Block51CoordChunk15
+
+theorem case7Block51CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 64 4 case7Block51CoordinatesPrefix64 case7Block51CoordChunk16
+
+theorem case7Block51CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 68 4 case7Block51CoordinatesPrefix68 case7Block51CoordChunk17
+
+theorem case7Block51CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 72 4 case7Block51CoordinatesPrefix72 case7Block51CoordChunk18
+
+theorem case7Block51CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 76 4 case7Block51CoordinatesPrefix76 case7Block51CoordChunk19
+
+theorem case7Block51CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 80 4 case7Block51CoordinatesPrefix80 case7Block51CoordChunk20
+
+theorem case7Block51CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 84 4 case7Block51CoordinatesPrefix84 case7Block51CoordChunk21
+
+theorem case7Block51Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 51) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 51) 0 88 4 case7Block51CoordinatesPrefix88 case7Block51CoordChunk22
+
+theorem case7Block51CacheLength :
+    (case7LookupBlock case7BlockCache 51).length = 92 := by decide
+
+theorem case7BlockChunk51 : case7RangeCheck case7BlockOk 51 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 51 case7Block51CacheLength case7Block51Coordinates)
+
+theorem case7Block52CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block52CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 4 4 case7Block52CoordChunk0 case7Block52CoordChunk1
+
+theorem case7Block52CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 8 4 case7Block52CoordinatesPrefix8 case7Block52CoordChunk2
+
+theorem case7Block52CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 12 4 case7Block52CoordinatesPrefix12 case7Block52CoordChunk3
+
+theorem case7Block52CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 16 4 case7Block52CoordinatesPrefix16 case7Block52CoordChunk4
+
+theorem case7Block52CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 20 4 case7Block52CoordinatesPrefix20 case7Block52CoordChunk5
+
+theorem case7Block52CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 24 4 case7Block52CoordinatesPrefix24 case7Block52CoordChunk6
+
+theorem case7Block52CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 28 4 case7Block52CoordinatesPrefix28 case7Block52CoordChunk7
+
+theorem case7Block52CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 32 4 case7Block52CoordinatesPrefix32 case7Block52CoordChunk8
+
+theorem case7Block52CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 36 4 case7Block52CoordinatesPrefix36 case7Block52CoordChunk9
+
+theorem case7Block52CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 40 4 case7Block52CoordinatesPrefix40 case7Block52CoordChunk10
+
+theorem case7Block52CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 44 4 case7Block52CoordinatesPrefix44 case7Block52CoordChunk11
+
+theorem case7Block52CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 48 4 case7Block52CoordinatesPrefix48 case7Block52CoordChunk12
+
+theorem case7Block52CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 52 4 case7Block52CoordinatesPrefix52 case7Block52CoordChunk13
+
+theorem case7Block52CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 56 4 case7Block52CoordinatesPrefix56 case7Block52CoordChunk14
+
+theorem case7Block52CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 60 4 case7Block52CoordinatesPrefix60 case7Block52CoordChunk15
+
+theorem case7Block52CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 64 4 case7Block52CoordinatesPrefix64 case7Block52CoordChunk16
+
+theorem case7Block52CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 68 4 case7Block52CoordinatesPrefix68 case7Block52CoordChunk17
+
+theorem case7Block52CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 72 4 case7Block52CoordinatesPrefix72 case7Block52CoordChunk18
+
+theorem case7Block52CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 76 4 case7Block52CoordinatesPrefix76 case7Block52CoordChunk19
+
+theorem case7Block52CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 80 4 case7Block52CoordinatesPrefix80 case7Block52CoordChunk20
+
+theorem case7Block52CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 84 4 case7Block52CoordinatesPrefix84 case7Block52CoordChunk21
+
+theorem case7Block52Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 52) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 52) 0 88 4 case7Block52CoordinatesPrefix88 case7Block52CoordChunk22
+
+theorem case7Block52CacheLength :
+    (case7LookupBlock case7BlockCache 52).length = 92 := by decide
+
+theorem case7BlockChunk52 : case7RangeCheck case7BlockOk 52 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 52 case7Block52CacheLength case7Block52Coordinates)
+
+theorem case7Block53CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block53CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 4 4 case7Block53CoordChunk0 case7Block53CoordChunk1
+
+theorem case7Block53CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 8 4 case7Block53CoordinatesPrefix8 case7Block53CoordChunk2
+
+theorem case7Block53CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 12 4 case7Block53CoordinatesPrefix12 case7Block53CoordChunk3
+
+theorem case7Block53CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 16 4 case7Block53CoordinatesPrefix16 case7Block53CoordChunk4
+
+theorem case7Block53CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 20 4 case7Block53CoordinatesPrefix20 case7Block53CoordChunk5
+
+theorem case7Block53CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 24 4 case7Block53CoordinatesPrefix24 case7Block53CoordChunk6
+
+theorem case7Block53CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 28 4 case7Block53CoordinatesPrefix28 case7Block53CoordChunk7
+
+theorem case7Block53CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 32 4 case7Block53CoordinatesPrefix32 case7Block53CoordChunk8
+
+theorem case7Block53CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 36 4 case7Block53CoordinatesPrefix36 case7Block53CoordChunk9
+
+theorem case7Block53CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 40 4 case7Block53CoordinatesPrefix40 case7Block53CoordChunk10
+
+theorem case7Block53CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 44 4 case7Block53CoordinatesPrefix44 case7Block53CoordChunk11
+
+theorem case7Block53CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 48 4 case7Block53CoordinatesPrefix48 case7Block53CoordChunk12
+
+theorem case7Block53CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 52 4 case7Block53CoordinatesPrefix52 case7Block53CoordChunk13
+
+theorem case7Block53CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 56 4 case7Block53CoordinatesPrefix56 case7Block53CoordChunk14
+
+theorem case7Block53CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 60 4 case7Block53CoordinatesPrefix60 case7Block53CoordChunk15
+
+theorem case7Block53CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 64 4 case7Block53CoordinatesPrefix64 case7Block53CoordChunk16
+
+theorem case7Block53CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 68 4 case7Block53CoordinatesPrefix68 case7Block53CoordChunk17
+
+theorem case7Block53CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 72 4 case7Block53CoordinatesPrefix72 case7Block53CoordChunk18
+
+theorem case7Block53CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 76 4 case7Block53CoordinatesPrefix76 case7Block53CoordChunk19
+
+theorem case7Block53CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 80 4 case7Block53CoordinatesPrefix80 case7Block53CoordChunk20
+
+theorem case7Block53CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 84 4 case7Block53CoordinatesPrefix84 case7Block53CoordChunk21
+
+theorem case7Block53Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 53) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 53) 0 88 4 case7Block53CoordinatesPrefix88 case7Block53CoordChunk22
+
+theorem case7Block53CacheLength :
+    (case7LookupBlock case7BlockCache 53).length = 92 := by decide
+
+theorem case7BlockChunk53 : case7RangeCheck case7BlockOk 53 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 53 case7Block53CacheLength case7Block53Coordinates)
+
+theorem case7Block54CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block54CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 4 4 case7Block54CoordChunk0 case7Block54CoordChunk1
+
+theorem case7Block54CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 8 4 case7Block54CoordinatesPrefix8 case7Block54CoordChunk2
+
+theorem case7Block54CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 12 4 case7Block54CoordinatesPrefix12 case7Block54CoordChunk3
+
+theorem case7Block54CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 16 4 case7Block54CoordinatesPrefix16 case7Block54CoordChunk4
+
+theorem case7Block54CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 20 4 case7Block54CoordinatesPrefix20 case7Block54CoordChunk5
+
+theorem case7Block54CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 24 4 case7Block54CoordinatesPrefix24 case7Block54CoordChunk6
+
+theorem case7Block54CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 28 4 case7Block54CoordinatesPrefix28 case7Block54CoordChunk7
+
+theorem case7Block54CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 32 4 case7Block54CoordinatesPrefix32 case7Block54CoordChunk8
+
+theorem case7Block54CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 36 4 case7Block54CoordinatesPrefix36 case7Block54CoordChunk9
+
+theorem case7Block54CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 40 4 case7Block54CoordinatesPrefix40 case7Block54CoordChunk10
+
+theorem case7Block54CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 44 4 case7Block54CoordinatesPrefix44 case7Block54CoordChunk11
+
+theorem case7Block54CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 48 4 case7Block54CoordinatesPrefix48 case7Block54CoordChunk12
+
+theorem case7Block54CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 52 4 case7Block54CoordinatesPrefix52 case7Block54CoordChunk13
+
+theorem case7Block54CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 56 4 case7Block54CoordinatesPrefix56 case7Block54CoordChunk14
+
+theorem case7Block54CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 60 4 case7Block54CoordinatesPrefix60 case7Block54CoordChunk15
+
+theorem case7Block54CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 64 4 case7Block54CoordinatesPrefix64 case7Block54CoordChunk16
+
+theorem case7Block54CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 68 4 case7Block54CoordinatesPrefix68 case7Block54CoordChunk17
+
+theorem case7Block54CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 72 4 case7Block54CoordinatesPrefix72 case7Block54CoordChunk18
+
+theorem case7Block54CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 76 4 case7Block54CoordinatesPrefix76 case7Block54CoordChunk19
+
+theorem case7Block54CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 80 4 case7Block54CoordinatesPrefix80 case7Block54CoordChunk20
+
+theorem case7Block54CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 84 4 case7Block54CoordinatesPrefix84 case7Block54CoordChunk21
+
+theorem case7Block54Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 54) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 54) 0 88 4 case7Block54CoordinatesPrefix88 case7Block54CoordChunk22
+
+theorem case7Block54CacheLength :
+    (case7LookupBlock case7BlockCache 54).length = 92 := by decide
+
+theorem case7BlockChunk54 : case7RangeCheck case7BlockOk 54 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 54 case7Block54CacheLength case7Block54Coordinates)
+
+theorem case7Block55CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block55CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 4 4 case7Block55CoordChunk0 case7Block55CoordChunk1
+
+theorem case7Block55CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 8 4 case7Block55CoordinatesPrefix8 case7Block55CoordChunk2
+
+theorem case7Block55CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 12 4 case7Block55CoordinatesPrefix12 case7Block55CoordChunk3
+
+theorem case7Block55CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 16 4 case7Block55CoordinatesPrefix16 case7Block55CoordChunk4
+
+theorem case7Block55CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 20 4 case7Block55CoordinatesPrefix20 case7Block55CoordChunk5
+
+theorem case7Block55CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 24 4 case7Block55CoordinatesPrefix24 case7Block55CoordChunk6
+
+theorem case7Block55CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 28 4 case7Block55CoordinatesPrefix28 case7Block55CoordChunk7
+
+theorem case7Block55CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 32 4 case7Block55CoordinatesPrefix32 case7Block55CoordChunk8
+
+theorem case7Block55CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 36 4 case7Block55CoordinatesPrefix36 case7Block55CoordChunk9
+
+theorem case7Block55CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 40 4 case7Block55CoordinatesPrefix40 case7Block55CoordChunk10
+
+theorem case7Block55CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 44 4 case7Block55CoordinatesPrefix44 case7Block55CoordChunk11
+
+theorem case7Block55CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 48 4 case7Block55CoordinatesPrefix48 case7Block55CoordChunk12
+
+theorem case7Block55CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 52 4 case7Block55CoordinatesPrefix52 case7Block55CoordChunk13
+
+theorem case7Block55CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 56 4 case7Block55CoordinatesPrefix56 case7Block55CoordChunk14
+
+theorem case7Block55CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 60 4 case7Block55CoordinatesPrefix60 case7Block55CoordChunk15
+
+theorem case7Block55CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 64 4 case7Block55CoordinatesPrefix64 case7Block55CoordChunk16
+
+theorem case7Block55CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 68 4 case7Block55CoordinatesPrefix68 case7Block55CoordChunk17
+
+theorem case7Block55CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 72 4 case7Block55CoordinatesPrefix72 case7Block55CoordChunk18
+
+theorem case7Block55CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 76 4 case7Block55CoordinatesPrefix76 case7Block55CoordChunk19
+
+theorem case7Block55CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 80 4 case7Block55CoordinatesPrefix80 case7Block55CoordChunk20
+
+theorem case7Block55CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 84 4 case7Block55CoordinatesPrefix84 case7Block55CoordChunk21
+
+theorem case7Block55Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 55) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 55) 0 88 4 case7Block55CoordinatesPrefix88 case7Block55CoordChunk22
+
+theorem case7Block55CacheLength :
+    (case7LookupBlock case7BlockCache 55).length = 92 := by decide
+
+theorem case7BlockChunk55 : case7RangeCheck case7BlockOk 55 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 55 case7Block55CacheLength case7Block55Coordinates)
+
+theorem case7Block56CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block56CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 4 4 case7Block56CoordChunk0 case7Block56CoordChunk1
+
+theorem case7Block56CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 8 4 case7Block56CoordinatesPrefix8 case7Block56CoordChunk2
+
+theorem case7Block56CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 12 4 case7Block56CoordinatesPrefix12 case7Block56CoordChunk3
+
+theorem case7Block56CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 16 4 case7Block56CoordinatesPrefix16 case7Block56CoordChunk4
+
+theorem case7Block56CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 20 4 case7Block56CoordinatesPrefix20 case7Block56CoordChunk5
+
+theorem case7Block56CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 24 4 case7Block56CoordinatesPrefix24 case7Block56CoordChunk6
+
+theorem case7Block56CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 28 4 case7Block56CoordinatesPrefix28 case7Block56CoordChunk7
+
+theorem case7Block56CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 32 4 case7Block56CoordinatesPrefix32 case7Block56CoordChunk8
+
+theorem case7Block56CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 36 4 case7Block56CoordinatesPrefix36 case7Block56CoordChunk9
+
+theorem case7Block56CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 40 4 case7Block56CoordinatesPrefix40 case7Block56CoordChunk10
+
+theorem case7Block56CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 44 4 case7Block56CoordinatesPrefix44 case7Block56CoordChunk11
+
+theorem case7Block56CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 48 4 case7Block56CoordinatesPrefix48 case7Block56CoordChunk12
+
+theorem case7Block56CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 52 4 case7Block56CoordinatesPrefix52 case7Block56CoordChunk13
+
+theorem case7Block56CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 56 4 case7Block56CoordinatesPrefix56 case7Block56CoordChunk14
+
+theorem case7Block56CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 60 4 case7Block56CoordinatesPrefix60 case7Block56CoordChunk15
+
+theorem case7Block56CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 64 4 case7Block56CoordinatesPrefix64 case7Block56CoordChunk16
+
+theorem case7Block56CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 68 4 case7Block56CoordinatesPrefix68 case7Block56CoordChunk17
+
+theorem case7Block56CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 72 4 case7Block56CoordinatesPrefix72 case7Block56CoordChunk18
+
+theorem case7Block56CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 76 4 case7Block56CoordinatesPrefix76 case7Block56CoordChunk19
+
+theorem case7Block56CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 80 4 case7Block56CoordinatesPrefix80 case7Block56CoordChunk20
+
+theorem case7Block56CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 84 4 case7Block56CoordinatesPrefix84 case7Block56CoordChunk21
+
+theorem case7Block56Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 56) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 56) 0 88 4 case7Block56CoordinatesPrefix88 case7Block56CoordChunk22
+
+theorem case7Block56CacheLength :
+    (case7LookupBlock case7BlockCache 56).length = 92 := by decide
+
+theorem case7BlockChunk56 : case7RangeCheck case7BlockOk 56 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 56 case7Block56CacheLength case7Block56Coordinates)
+
+theorem case7Block57CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block57CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 4 4 case7Block57CoordChunk0 case7Block57CoordChunk1
+
+theorem case7Block57CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 8 4 case7Block57CoordinatesPrefix8 case7Block57CoordChunk2
+
+theorem case7Block57CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 12 4 case7Block57CoordinatesPrefix12 case7Block57CoordChunk3
+
+theorem case7Block57CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 16 4 case7Block57CoordinatesPrefix16 case7Block57CoordChunk4
+
+theorem case7Block57CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 20 4 case7Block57CoordinatesPrefix20 case7Block57CoordChunk5
+
+theorem case7Block57CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 24 4 case7Block57CoordinatesPrefix24 case7Block57CoordChunk6
+
+theorem case7Block57CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 28 4 case7Block57CoordinatesPrefix28 case7Block57CoordChunk7
+
+theorem case7Block57CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 32 4 case7Block57CoordinatesPrefix32 case7Block57CoordChunk8
+
+theorem case7Block57CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 36 4 case7Block57CoordinatesPrefix36 case7Block57CoordChunk9
+
+theorem case7Block57CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 40 4 case7Block57CoordinatesPrefix40 case7Block57CoordChunk10
+
+theorem case7Block57CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 44 4 case7Block57CoordinatesPrefix44 case7Block57CoordChunk11
+
+theorem case7Block57CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 48 4 case7Block57CoordinatesPrefix48 case7Block57CoordChunk12
+
+theorem case7Block57CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 52 4 case7Block57CoordinatesPrefix52 case7Block57CoordChunk13
+
+theorem case7Block57CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 56 4 case7Block57CoordinatesPrefix56 case7Block57CoordChunk14
+
+theorem case7Block57CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 60 4 case7Block57CoordinatesPrefix60 case7Block57CoordChunk15
+
+theorem case7Block57CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 64 4 case7Block57CoordinatesPrefix64 case7Block57CoordChunk16
+
+theorem case7Block57CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 68 4 case7Block57CoordinatesPrefix68 case7Block57CoordChunk17
+
+theorem case7Block57CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 72 4 case7Block57CoordinatesPrefix72 case7Block57CoordChunk18
+
+theorem case7Block57CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 76 4 case7Block57CoordinatesPrefix76 case7Block57CoordChunk19
+
+theorem case7Block57CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 80 4 case7Block57CoordinatesPrefix80 case7Block57CoordChunk20
+
+theorem case7Block57CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 84 4 case7Block57CoordinatesPrefix84 case7Block57CoordChunk21
+
+theorem case7Block57Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 57) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 57) 0 88 4 case7Block57CoordinatesPrefix88 case7Block57CoordChunk22
+
+theorem case7Block57CacheLength :
+    (case7LookupBlock case7BlockCache 57).length = 92 := by decide
+
+theorem case7BlockChunk57 : case7RangeCheck case7BlockOk 57 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 57 case7Block57CacheLength case7Block57Coordinates)
+
+theorem case7Block58CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block58CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 4 4 case7Block58CoordChunk0 case7Block58CoordChunk1
+
+theorem case7Block58CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 8 4 case7Block58CoordinatesPrefix8 case7Block58CoordChunk2
+
+theorem case7Block58CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 12 4 case7Block58CoordinatesPrefix12 case7Block58CoordChunk3
+
+theorem case7Block58CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 16 4 case7Block58CoordinatesPrefix16 case7Block58CoordChunk4
+
+theorem case7Block58CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 20 4 case7Block58CoordinatesPrefix20 case7Block58CoordChunk5
+
+theorem case7Block58CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 24 4 case7Block58CoordinatesPrefix24 case7Block58CoordChunk6
+
+theorem case7Block58CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 28 4 case7Block58CoordinatesPrefix28 case7Block58CoordChunk7
+
+theorem case7Block58CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 32 4 case7Block58CoordinatesPrefix32 case7Block58CoordChunk8
+
+theorem case7Block58CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 36 4 case7Block58CoordinatesPrefix36 case7Block58CoordChunk9
+
+theorem case7Block58CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 40 4 case7Block58CoordinatesPrefix40 case7Block58CoordChunk10
+
+theorem case7Block58CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 44 4 case7Block58CoordinatesPrefix44 case7Block58CoordChunk11
+
+theorem case7Block58CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 48 4 case7Block58CoordinatesPrefix48 case7Block58CoordChunk12
+
+theorem case7Block58CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 52 4 case7Block58CoordinatesPrefix52 case7Block58CoordChunk13
+
+theorem case7Block58CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 56 4 case7Block58CoordinatesPrefix56 case7Block58CoordChunk14
+
+theorem case7Block58CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 60 4 case7Block58CoordinatesPrefix60 case7Block58CoordChunk15
+
+theorem case7Block58CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 64 4 case7Block58CoordinatesPrefix64 case7Block58CoordChunk16
+
+theorem case7Block58CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 68 4 case7Block58CoordinatesPrefix68 case7Block58CoordChunk17
+
+theorem case7Block58CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 72 4 case7Block58CoordinatesPrefix72 case7Block58CoordChunk18
+
+theorem case7Block58CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 76 4 case7Block58CoordinatesPrefix76 case7Block58CoordChunk19
+
+theorem case7Block58CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 80 4 case7Block58CoordinatesPrefix80 case7Block58CoordChunk20
+
+theorem case7Block58CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 84 4 case7Block58CoordinatesPrefix84 case7Block58CoordChunk21
+
+theorem case7Block58Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 58) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 58) 0 88 4 case7Block58CoordinatesPrefix88 case7Block58CoordChunk22
+
+theorem case7Block58CacheLength :
+    (case7LookupBlock case7BlockCache 58).length = 92 := by decide
+
+theorem case7BlockChunk58 : case7RangeCheck case7BlockOk 58 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 58 case7Block58CacheLength case7Block58Coordinates)
+
+theorem case7Block59CoordChunk0 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk1 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 4 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk2 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 8 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk3 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 12 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk4 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 16 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk5 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 20 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk6 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 24 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk7 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 28 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk8 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 32 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk9 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 36 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk10 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 40 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk11 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 44 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk12 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 48 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk13 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 52 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk14 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 56 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk15 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 60 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk16 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 64 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk17 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 68 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk18 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 72 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk19 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 76 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk20 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 80 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk21 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 84 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordChunk22 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 88 4 = true := by
+  decide +kernel
+
+theorem case7Block59CoordinatesPrefix8 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 8 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 4 4 case7Block59CoordChunk0 case7Block59CoordChunk1
+
+theorem case7Block59CoordinatesPrefix12 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 12 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 8 4 case7Block59CoordinatesPrefix8 case7Block59CoordChunk2
+
+theorem case7Block59CoordinatesPrefix16 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 16 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 12 4 case7Block59CoordinatesPrefix12 case7Block59CoordChunk3
+
+theorem case7Block59CoordinatesPrefix20 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 20 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 16 4 case7Block59CoordinatesPrefix16 case7Block59CoordChunk4
+
+theorem case7Block59CoordinatesPrefix24 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 24 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 20 4 case7Block59CoordinatesPrefix20 case7Block59CoordChunk5
+
+theorem case7Block59CoordinatesPrefix28 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 28 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 24 4 case7Block59CoordinatesPrefix24 case7Block59CoordChunk6
+
+theorem case7Block59CoordinatesPrefix32 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 32 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 28 4 case7Block59CoordinatesPrefix28 case7Block59CoordChunk7
+
+theorem case7Block59CoordinatesPrefix36 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 36 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 32 4 case7Block59CoordinatesPrefix32 case7Block59CoordChunk8
+
+theorem case7Block59CoordinatesPrefix40 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 40 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 36 4 case7Block59CoordinatesPrefix36 case7Block59CoordChunk9
+
+theorem case7Block59CoordinatesPrefix44 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 44 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 40 4 case7Block59CoordinatesPrefix40 case7Block59CoordChunk10
+
+theorem case7Block59CoordinatesPrefix48 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 48 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 44 4 case7Block59CoordinatesPrefix44 case7Block59CoordChunk11
+
+theorem case7Block59CoordinatesPrefix52 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 52 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 48 4 case7Block59CoordinatesPrefix48 case7Block59CoordChunk12
+
+theorem case7Block59CoordinatesPrefix56 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 56 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 52 4 case7Block59CoordinatesPrefix52 case7Block59CoordChunk13
+
+theorem case7Block59CoordinatesPrefix60 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 60 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 56 4 case7Block59CoordinatesPrefix56 case7Block59CoordChunk14
+
+theorem case7Block59CoordinatesPrefix64 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 64 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 60 4 case7Block59CoordinatesPrefix60 case7Block59CoordChunk15
+
+theorem case7Block59CoordinatesPrefix68 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 68 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 64 4 case7Block59CoordinatesPrefix64 case7Block59CoordChunk16
+
+theorem case7Block59CoordinatesPrefix72 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 72 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 68 4 case7Block59CoordinatesPrefix68 case7Block59CoordChunk17
+
+theorem case7Block59CoordinatesPrefix76 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 76 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 72 4 case7Block59CoordinatesPrefix72 case7Block59CoordChunk18
+
+theorem case7Block59CoordinatesPrefix80 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 80 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 76 4 case7Block59CoordinatesPrefix76 case7Block59CoordChunk19
+
+theorem case7Block59CoordinatesPrefix84 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 84 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 80 4 case7Block59CoordinatesPrefix80 case7Block59CoordChunk20
+
+theorem case7Block59CoordinatesPrefix88 :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 88 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 84 4 case7Block59CoordinatesPrefix84 case7Block59CoordChunk21
+
+theorem case7Block59Coordinates :
+    case7RangeCheck (case7BlockCoordinateOK 59) 0 92 = true :=
+  case7RangeCheck_join (case7BlockCoordinateOK 59) 0 88 4 case7Block59CoordinatesPrefix88 case7Block59CoordChunk22
+
+theorem case7Block59CacheLength :
+    (case7LookupBlock case7BlockCache 59).length = 92 := by decide
+
+theorem case7BlockChunk59 : case7RangeCheck case7BlockOk 59 1 = true :=
+  case7RangeCheck_one _ _ (case7BlockOK_of_coords 59 case7Block59CacheLength case7Block59Coordinates)
+
+end Conjectures.Erdos.P931.FourThree

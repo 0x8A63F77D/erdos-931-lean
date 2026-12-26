@@ -1,0 +1,7 @@
+module
+public import Erdos931.Integer.Parameters.K22L4D7.IntegerMultiK22L4D7S0KKer0_kernel0Part
+public import Erdos931.Integer.Parameters.K22L4D7.IntegerMultiK22L4D7S0KKer0_kernel1Part
+public import Erdos931.Integer.Parameters.K22L4D7.IntegerMultiK22L4D7S0KKer0_kernel2Part
+public import Erdos931.Integer.Parameters.K22L4D7.IntegerMultiK22L4D7S0KKer0_kernel3Part
+
+@[expose] public section

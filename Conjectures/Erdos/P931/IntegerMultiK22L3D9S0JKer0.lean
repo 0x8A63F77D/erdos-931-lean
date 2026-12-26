@@ -1,8 +1,0 @@
-module
-public import Conjectures.Erdos.P931.IntegerMultiK22L3D9S0JKer0_kernel0Part
-public import Conjectures.Erdos.P931.IntegerMultiK22L3D9S0JKer0_kernel1Part
-public import Conjectures.Erdos.P931.IntegerMultiK22L3D9S0JKer0_kernel2Part
-public import Conjectures.Erdos.P931.IntegerMultiK22L3D9S0JKer0_kernel3Part
-public import Conjectures.Erdos.P931.IntegerMultiK22L3D9S0JKer0_kernel4Part
-
-@[expose] public section

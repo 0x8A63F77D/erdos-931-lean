@@ -1,0 +1,38 @@
+module
+public import Erdos931.Grid.Cells.C021To030.GFO026Data
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO026
+
+theorem ray012 : [⟨1,1,0,2,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray013 : [⟨1,1,0,2,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray014 : [⟨1,1,0,2,3⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray015 : [⟨1,1,0,3,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray016 : [⟨1,1,0,3,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray017 : [⟨1,1,0,3,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray018 : [⟨1,1,0,4,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray019 : [⟨1,1,0,4,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray020 : [⟨1,1,0,5,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray021 : [⟨1,1,1,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray022 : [⟨1,1,1,0,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray023 : [⟨1,1,1,0,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+
+theorem packed012To023 : [
+  ⟨1,1,0,2,1⟩,
+  ⟨1,1,0,2,2⟩,
+  ⟨1,1,0,2,3⟩,
+  ⟨1,1,0,3,0⟩,
+  ⟨1,1,0,3,1⟩,
+  ⟨1,1,0,3,2⟩,
+  ⟨1,1,0,4,0⟩,
+  ⟨1,1,0,4,1⟩,
+  ⟨1,1,0,5,0⟩,
+  ⟨1,1,1,0,0⟩,
+  ⟨1,1,1,0,1⟩,
+  ⟨1,1,1,0,2⟩].all (check I J base (top :: terms)) = true := by
+  have joined := (all_append _ _ _ (all_append _ _ _ (all_append _ _ _ ray012 (all_append _ _ _ ray013 ray014)) (all_append _ _ _ ray015 (all_append _ _ _ ray016 ray017))) (all_append _ _ _ (all_append _ _ _ ray018 (all_append _ _ _ ray019 ray020)) (all_append _ _ _ ray021 (all_append _ _ _ ray022 ray023))))
+  exact joined
+
+end Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO026
+#print axioms Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO026.packed012To023
