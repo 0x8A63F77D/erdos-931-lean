@@ -1,0 +1,40 @@
+version: v0.4
+project:
+  name: "Erdős problem 931 — equal prime support in disjoint intervals"
+  description: >-
+    For each fixed pair of lengths k ≥ l ≥ 3, only finitely many ordered
+    pairs of disjoint intervals of consecutive positive integers, with the
+    length-k interval first, have products with exactly the same prime divisors.
+    The two Lean declarations express this same finiteness statement.
+  authors:
+    - name: Wen Zhang
+      orcid: "0009-0008-7484-6662"
+  responsible_maintainers:
+    - name: Wen Zhang
+      orcid: "0009-0008-7484-6662"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N13]
+sources:
+  - title: "Erdős Problems, problem 931"
+    id: https://www.erdosproblems.com/931
+    type: other
+    relationship: independently-proves
+    note: The problem supplies the question. The positive answer is developed here. No priority claim is intended.
+related_formalizations:
+  - title: Formal Conjectures, Erdős problem 931
+    relationship: adapts
+    id: https://github.com/google-deepmind/formal-conjectures/blob/cf95275ab9c511809aadb90ee53855a2c9054188/FormalConjectures/ErdosProblems/931.lean
+    note: The target proposition follows this statement. Imports and declaration wrappers are adapted.
+  - title: OpenAI math
+    relationship: extends
+    id: https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean
+    note: The proof uses a vendored subset including joint radical bounds and results on curves, with Lean compatibility edits listed in NOTICE.
+automation:
+  methods:
+    - method: agent
+      tool_setup: AI coding agents assisted with mathematical reasoning, Lean proof development, certificate generation, debugging, migration, audit and documentation.
+review:
+  status: agent-reviewed
+  notes: See README for the scope of AI-assisted checks, earlier builds and remaining verification limits. No external approval is claimed.

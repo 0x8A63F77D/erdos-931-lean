@@ -1,0 +1,30 @@
+module
+public import GFO013Lite
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
+
+theorem ray056 : [⟨1,1,1,3,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray057 : [⟨1,1,1,3,3⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray058 : [⟨1,1,1,4,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray059 : [⟨1,1,1,4,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray060 : [⟨1,1,1,4,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray061 : [⟨1,1,1,5,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray062 : [⟨1,1,1,5,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray063 : [⟨1,1,1,6,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+
+theorem packed056To063 : [
+  ⟨1,1,1,3,2⟩,
+  ⟨1,1,1,3,3⟩,
+  ⟨1,1,1,4,0⟩,
+  ⟨1,1,1,4,1⟩,
+  ⟨1,1,1,4,2⟩,
+  ⟨1,1,1,5,0⟩,
+  ⟨1,1,1,5,1⟩,
+  ⟨1,1,1,6,0⟩].all (check I J base (top :: terms)) = true := by
+  have joined := (all_append _ _ _ ray056 (all_append _ _ _ ray057 (all_append _ _ _ ray058 (all_append _ _ _ ray059 (all_append _ _ _ ray060 (all_append _ _ _ ray061 (all_append _ _ _ ray062 ray063)))))))
+  exact joined
+
+end Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
+#print axioms Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013.packed056To063

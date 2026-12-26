@@ -1,0 +1,7 @@
+module
+public import Conjectures.Erdos.P931.IntegerMultiK6L3D2S0BKer0_kernel0Part
+public import Conjectures.Erdos.P931.IntegerMultiK6L3D2S0BKer0_kernel1Part
+public import Conjectures.Erdos.P931.IntegerMultiK6L3D2S0BKer0_kernel2Part
+public import Conjectures.Erdos.P931.IntegerMultiK6L3D2S0BKer0_kernel3Part
+
+@[expose] public section

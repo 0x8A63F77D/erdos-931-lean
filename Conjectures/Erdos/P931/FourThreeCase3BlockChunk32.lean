@@ -1,0 +1,13 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase3Block32Port0
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case3BlockChunk32 : case3RangeCheck case3BlockOk 64 2 = true :=
+  case3RangeCheck_join case3BlockOk 64 1 1 case3PortBlockOne64 case3PortBlockOne65
+
+#print axioms case3BlockChunk32
+
+end Conjectures.Erdos.P931.FourThree

@@ -1,0 +1,25 @@
+name: Palomar full advisory
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        required: true
+        type: string
+      authorization:
+        description: Enter the truthful supported authorization relationship after review
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && github.sha == inputs.commit && github.run_attempt == 1 && inputs.authorization == 'I am a responsible author or maintainer'
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: preflight931
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

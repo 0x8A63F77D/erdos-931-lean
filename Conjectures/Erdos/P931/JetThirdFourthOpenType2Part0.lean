@@ -1,0 +1,16 @@
+module
+public import Conjectures.Erdos.P931.JetThirdFourthOpenCached
+public import Conjectures.Erdos.P931.JetThirdBlockCheck
+
+@[expose] public section
+namespace Conjectures.Erdos.P931.JetThirdCore
+theorem fourthOpenT2B0S0 : blockSlice fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 0 0 0 4 = true := by decide +kernel
+theorem fourthOpenT2B0 : blockCheck fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 0 0 = true :=
+  blockCheck_of_slice fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 0 0 4 (by decide +kernel) fourthOpenT2B0S0
+#print axioms Conjectures.Erdos.P931.JetThirdCore.fourthOpenT2B0
+theorem fourthOpenT2B1S0 : blockSlice fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 1 0 0 1 = true := by decide +kernel
+theorem fourthOpenT2B1 : blockCheck fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 1 0 = true :=
+  blockCheck_of_slice fourthOpenCachedGroups ⟨0, 0, 1, 3⟩ 1 0 1 (by decide +kernel) fourthOpenT2B1S0
+#print axioms Conjectures.Erdos.P931.JetThirdCore.fourthOpenT2B1
+
+end Conjectures.Erdos.P931.JetThirdCore

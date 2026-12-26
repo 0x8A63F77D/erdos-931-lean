@@ -1,0 +1,10 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase3RowSmoke
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case3RowChunk13 : case3RowSlice 260 20 = true := case3PortSlice 260 20 (by decide)
+
+end Conjectures.Erdos.P931.FourThree

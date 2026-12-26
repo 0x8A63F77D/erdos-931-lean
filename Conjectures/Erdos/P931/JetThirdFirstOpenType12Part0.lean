@@ -1,0 +1,27 @@
+module
+public import Conjectures.Erdos.P931.JetThirdFirstOpenCached
+public import Conjectures.Erdos.P931.JetThirdBlockCheck
+@[expose] public section
+namespace Conjectures.Erdos.P931.JetThirdCore
+theorem firstOpenT12B0S0 : blockSlice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 0 0 0 7 = true := by decide +kernel
+theorem firstOpenT12B0 : blockCheck firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 0 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 0 0 7 (by decide +kernel) firstOpenT12B0S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT12B0
+theorem firstOpenT12B1S0 : blockSlice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 1 0 0 4 = true := by decide +kernel
+theorem firstOpenT12B1 : blockCheck firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 1 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 1 0 4 (by decide +kernel) firstOpenT12B1S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT12B1
+theorem firstOpenT12B2S0 : blockSlice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 2 0 0 2 = true := by decide +kernel
+theorem firstOpenT12B2 : blockCheck firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 2 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 2 0 2 (by decide +kernel) firstOpenT12B2S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT12B2
+theorem firstOpenT12B3S0 : blockSlice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 3 0 0 1 = true := by decide +kernel
+theorem firstOpenT12B3 : blockCheck firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 3 0 = true := by
+  exact blockCheck_of_slice firstOpenCachedGroups ⟨1, 0, 1, 3⟩ 3 0 1 (by decide +kernel) firstOpenT12B3S0
+
+#print axioms Conjectures.Erdos.P931.JetThirdCore.firstOpenT12B3
+
+end Conjectures.Erdos.P931.JetThirdCore

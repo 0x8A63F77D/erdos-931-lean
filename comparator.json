@@ -1,0 +1,13 @@
+{
+ "challenge_module": "Challenge",
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "solution_module": "Erdos931",
+ "theorem_names": [
+  "Erdos931.erdos_931",
+  "erdos_931"
+ ]
+}

@@ -1,0 +1,14 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase2PortSlices
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2Enum37 : case2RowBlockCheck 37 = true := by
+  unfold case2RowBlockCheck
+  rw [case2SliceAt37]
+  decide +kernel
+#print axioms case2Enum37
+
+end Conjectures.Erdos.P931.FourThree

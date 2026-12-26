@@ -1,0 +1,14 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase2BlockBase
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne26 : case2RangeCheck case2BlockOk 26 1 = true := by decide +kernel
+#print axioms case2PortBlockOne26
+
+theorem case2PortBlockOne27 : case2RangeCheck case2BlockOk 27 1 = true := by decide +kernel
+#print axioms case2PortBlockOne27
+
+end Conjectures.Erdos.P931.FourThree

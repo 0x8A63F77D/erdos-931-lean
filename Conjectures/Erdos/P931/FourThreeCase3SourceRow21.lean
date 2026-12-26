@@ -1,0 +1,19 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase3PortEnum42
+public import Conjectures.Erdos.P931.FourThreeCase3PortEnum43
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case3PortEnumRange42_1 : case3RangeCheck case3RowBlockCheck 42 1 = true := by simpa only [case3RangeCheck, List.range_one, List.all_cons, List.all_nil, Bool.and_true, Nat.add_zero] using case3Enum42
+#print axioms case3PortEnumRange42_1
+
+theorem case3PortEnumRange42_2 : case3RangeCheck case3RowBlockCheck 42 2 = true := case3RangeCheck_join case3RowBlockCheck 42 1 1 case3PortEnumRange42_1 (by simpa only [case3RangeCheck, List.range_one, List.all_cons, List.all_nil, Bool.and_true, Nat.add_zero] using case3Enum43)
+#print axioms case3PortEnumRange42_2
+
+theorem case3RowBlockChunk21 :
+    (List.range 2).all (fun j => case3RowBlockCheck (42 + j)) = true := case3PortEnumRange42_2
+
+
+end Conjectures.Erdos.P931.FourThree

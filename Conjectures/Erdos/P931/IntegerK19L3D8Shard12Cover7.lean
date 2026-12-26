@@ -1,0 +1,17 @@
+module
+public import Conjectures.Erdos.P931.IntegerK19L3D8Shard11Cover6
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.IntegerK19L3D8
+open Matrix GeneralFirstOrder IntegerHomogeneousRows IntegerCommonProjective
+open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernelLift IntegerOrdinarySmallChecks
+open IntegerFastChecks
+open scoped BigOperators
+noncomputable section
+local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : NeZero 1009 := ⟨by decide⟩
+
+theorem coverPart7 : coverChunk7.all (fun a : Need => decide (∀ j : Fin 102,(intEntry 19 3 a (cols j):ℚ)=combine (comb a) (fun i => (rowMatrix i j:ℚ)))) = true := by decide +kernel
+end
+end Conjectures.Erdos.P931.IntegerK19L3D8

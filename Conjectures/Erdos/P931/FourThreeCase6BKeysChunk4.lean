@@ -1,0 +1,14 @@
+module
+public import Conjectures.Erdos.P931.FourThreeCase6BCheckCore
+
+@[expose] public section
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6BKeyBatchNodup4 : (case6BKeyBatch 4).Nodup := by decide +kernel
+
+theorem case6BKeyCrossRow4 :
+    (List.range 9).all (case6BKeyPairOK 4) = true := by decide +kernel
+
+end Conjectures.Erdos.P931.FourThree
