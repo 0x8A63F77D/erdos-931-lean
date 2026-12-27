@@ -34,6 +34,17 @@ def checkLURowAt_3 (i : Nat) : Bool :=
   let rs := repSpecsList.getD (rpermL.getD i 195) ⟨0,0,0,0,0,0,0⟩
   checkLUSparseRowAux (intMod1009 (labelZ 21 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 21 rs.i) (tagModNat 3 rs.j) colsList rs (lRows_3.getD (i - 85) []) pivL uCols
+
+def packedRow_3 (i : Nat) : Bool :=
+  let rs := repSpecsList.getD (rpermL.getD i 195) ⟨0,0,0,0,0,0,0⟩
+  IntegerLUFast.checkRow (intMod1009 (labelZ 21 rs.i)) (intMod1009 (labelZ 3 rs.j))
+    (tagModNat 21 rs.i) (tagModNat 3 rs.j) rs (lRows_3.getD (i - 85) []) packedColumns
+
+theorem packedRow_sound_3 (i : Nat) (h : packedRow_3 i = true) :
+    checkLURowAt_3 i = true := by
+  unfold checkLURowAt_3
+  exact IntegerLUFast.checkRow_sound packedColumns_ok h
+
 def checkLRowAt_3 (i : Nat) : Bool :=
   checkLRow i (lRows_3.getD (i - 85) [])
 

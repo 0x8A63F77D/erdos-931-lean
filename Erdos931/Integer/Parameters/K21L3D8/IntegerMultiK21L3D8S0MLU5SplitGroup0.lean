@@ -12,7 +12,8 @@ namespace SplitLU5Helpers
 theorem lChk_5_0 :
     ((List.range 4).all fun off => checkLRowAt_5 (116 + off)) = true := by decide +kernel
 theorem luChk_5_0 :
-    ((List.range 4).all fun off => checkLURowAt_5 (116 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_5 (116 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_5 116 4 (by decide +kernel)
 
 
 end SplitLU5Helpers

@@ -4,11 +4,11 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem fourthOpenT10B1S0 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 0 12 = true := by decide +kernel
-theorem fourthOpenT10B1S12 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 12 12 = true := by decide +kernel
-theorem fourthOpenT10B1S24 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 24 12 = true := by decide +kernel
-theorem fourthOpenT10B1S36 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 36 12 = true := by decide +kernel
-theorem fourthOpenT10B1S48 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 48 5 = true := by decide +kernel
+theorem fourthOpenT10B1S0 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 0 12 = true := Specialized.fourthOpen.fastProj (by decide) (by decide +kernel)
+theorem fourthOpenT10B1S12 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 12 12 = true := Specialized.fourthOpen.fastProj (by decide) (by decide +kernel)
+theorem fourthOpenT10B1S24 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 24 12 = true := Specialized.fourthOpen.fastProj (by decide) (by decide +kernel)
+theorem fourthOpenT10B1S36 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 36 12 = true := Specialized.fourthOpen.fastProj (by decide) (by decide +kernel)
+theorem fourthOpenT10B1S48 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 48 5 = true := Specialized.fourthOpen.fastProj (by decide) (by decide +kernel)
 theorem fourthOpenT10B1J24 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 0 24 = true :=
   blockSlice_join fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 0 12 12 fourthOpenT10B1S0 fourthOpenT10B1S12
 theorem fourthOpenT10B1J36 : blockSlice fourthOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 1 0 36 = true :=

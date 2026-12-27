@@ -27,28 +27,43 @@ private def checkLURowAt_8 (i : Nat) : Bool :=
   let rs := repSpecsList.getD (rpermL.getD i 228) ⟨0,0,0,0,0,0,0⟩
   checkLUSparseRowAux (intMod1009 (labelZ 24 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 24 rs.i) (tagModNat 3 rs.j) colsList rs (lRows_8.getD (i - 199) []) pivL uCols
+
+private def packedRow_8 (i : Nat) : Bool :=
+  let rs := repSpecsList.getD (rpermL.getD i 228) ⟨0,0,0,0,0,0,0⟩
+  IntegerLUFast.checkRow (intMod1009 (labelZ 24 rs.i)) (intMod1009 (labelZ 3 rs.j))
+    (tagModNat 24 rs.i) (tagModNat 3 rs.j) rs (lRows_8.getD (i - 199) []) packedColumns
+
+private theorem packedRow_sound_8 (i : Nat) (h : packedRow_8 i = true) :
+    checkLURowAt_8 i = true := by
+  unfold checkLURowAt_8
+  exact IntegerLUFast.checkRow_sound packedColumns_ok h
+
 private def checkLRowAt_8 (i : Nat) : Bool :=
   checkLRow i (lRows_8.getD (i - 199) [])
 
 private theorem lChk_8_0 :
     ((List.range 4).all fun off => checkLRowAt_8 (199 + off)) = true := by decide +kernel
 private theorem luChk_8_0 :
-    ((List.range 4).all fun off => checkLURowAt_8 (199 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_8 (199 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_8 199 4 (by decide +kernel)
 
 private theorem lChk_8_1 :
     ((List.range 4).all fun off => checkLRowAt_8 (203 + off)) = true := by decide +kernel
 private theorem luChk_8_1 :
-    ((List.range 4).all fun off => checkLURowAt_8 (203 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_8 (203 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_8 203 4 (by decide +kernel)
 
 private theorem lChk_8_2 :
     ((List.range 4).all fun off => checkLRowAt_8 (207 + off)) = true := by decide +kernel
 private theorem luChk_8_2 :
-    ((List.range 4).all fun off => checkLURowAt_8 (207 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_8 (207 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_8 207 4 (by decide +kernel)
 
 private theorem lChk_8_3 :
     ((List.range 2).all fun off => checkLRowAt_8 (211 + off)) = true := by decide +kernel
 private theorem luChk_8_3 :
-    ((List.range 2).all fun off => checkLURowAt_8 (211 + off)) = true := by decide +kernel
+    ((List.range 2).all fun off => checkLURowAt_8 (211 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_8 211 2 (by decide +kernel)
 
 theorem lOk_8 (i : Fin 228) (_hlo : 199 ≤ i.val) (_hhi : i.val < 213) :
     checkLRow i.val (lRows_8.getD (i.val - 199) []) = true := by

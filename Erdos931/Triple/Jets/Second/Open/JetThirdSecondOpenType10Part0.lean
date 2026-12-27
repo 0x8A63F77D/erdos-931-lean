@@ -4,13 +4,13 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem secondOpenT10B0S0 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 0 12 = true := by decide +kernel
-theorem secondOpenT10B0S12 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 12 12 = true := by decide +kernel
-theorem secondOpenT10B0S24 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 24 12 = true := by decide +kernel
-theorem secondOpenT10B0S36 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 36 12 = true := by decide +kernel
-theorem secondOpenT10B0S48 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 48 12 = true := by decide +kernel
-theorem secondOpenT10B0S60 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 60 12 = true := by decide +kernel
-theorem secondOpenT10B0S72 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 72 11 = true := by decide +kernel
+theorem secondOpenT10B0S0 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 0 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S12 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 12 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S24 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 24 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S36 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 36 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S48 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 48 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S60 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 60 12 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
+theorem secondOpenT10B0S72 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 72 11 = true := Specialized.secondOpen.fastProj (by decide) (by decide +kernel)
 theorem secondOpenT10B0J24 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 0 24 = true :=
   blockSlice_join secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 0 12 12 secondOpenT10B0S0 secondOpenT10B0S12
 theorem secondOpenT10B0J36 : blockSlice secondOpenCachedGroups ⟨1, 0, 1, 1⟩ 0 0 0 36 = true :=

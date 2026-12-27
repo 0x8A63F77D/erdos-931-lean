@@ -4,10 +4,10 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem firstEndpointT4B13S0 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 0 12 = true := by decide +kernel
-theorem firstEndpointT4B13S12 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 12 12 = true := by decide +kernel
-theorem firstEndpointT4B13S24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 24 12 = true := by decide +kernel
-theorem firstEndpointT4B13S36 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 36 5 = true := by decide +kernel
+theorem firstEndpointT4B13S0 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 0 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT4B13S12 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 12 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT4B13S24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 24 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT4B13S36 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 36 5 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
 theorem firstEndpointT4B13J24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 0 24 = true :=
   blockSlice_join firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 0 12 12 firstEndpointT4B13S0 firstEndpointT4B13S12
 theorem firstEndpointT4B13J36 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 0 36 = true :=
@@ -17,9 +17,9 @@ theorem firstEndpointT4B13J41 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1,
 theorem firstEndpointT4B13 : blockCheck firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 = true :=
   blockCheck_of_slice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 1 41 (by decide +kernel) firstEndpointT4B13J41
 #print axioms Conjectures.Erdos.P931.JetThirdCore.firstEndpointT4B13
-theorem firstEndpointT4B14S0 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 0 12 = true := by decide +kernel
-theorem firstEndpointT4B14S12 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 12 12 = true := by decide +kernel
-theorem firstEndpointT4B14S24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 24 7 = true := by decide +kernel
+theorem firstEndpointT4B14S0 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 0 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT4B14S12 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 12 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT4B14S24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 24 7 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
 theorem firstEndpointT4B14J24 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 0 24 = true :=
   blockSlice_join firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 0 12 12 firstEndpointT4B14S0 firstEndpointT4B14S12
 theorem firstEndpointT4B14J31 : blockSlice firstEndpointCachedGroups ⟨0, 1, 1, 1⟩ 1 2 0 31 = true :=

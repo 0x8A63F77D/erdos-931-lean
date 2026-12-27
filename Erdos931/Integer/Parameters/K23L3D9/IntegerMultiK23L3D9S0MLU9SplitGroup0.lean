@@ -12,7 +12,8 @@ namespace SplitLU9Helpers
 theorem lChk_9_0 :
     ((List.range 4).all fun off => checkLRowAt_9 (155 + off)) = true := by decide +kernel
 theorem luChk_9_0 :
-    ((List.range 4).all fun off => checkLURowAt_9 (155 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_9 (155 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_9 155 4 (by decide +kernel)
 
 
 end SplitLU9Helpers

@@ -12,7 +12,8 @@ namespace SplitLU6Helpers
 theorem lChk_6_1 :
     ((List.range 4).all fun off => checkLRowAt_6 (133 + off)) = true := by decide +kernel
 theorem luChk_6_1 :
-    ((List.range 4).all fun off => checkLURowAt_6 (133 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_6 (133 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_6 133 4 (by decide +kernel)
 
 
 end SplitLU6Helpers

@@ -4,11 +4,11 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem secondEndpointT17B0S0 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 0 12 = true := by decide +kernel
-theorem secondEndpointT17B0S12 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 12 12 = true := by decide +kernel
-theorem secondEndpointT17B0S24 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 24 12 = true := by decide +kernel
-theorem secondEndpointT17B0S36 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 36 12 = true := by decide +kernel
-theorem secondEndpointT17B0S48 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 48 5 = true := by decide +kernel
+theorem secondEndpointT17B0S0 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 0 12 = true := Specialized.secondEndpoint.fastProj (by decide) (by decide +kernel)
+theorem secondEndpointT17B0S12 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 12 12 = true := Specialized.secondEndpoint.fastProj (by decide) (by decide +kernel)
+theorem secondEndpointT17B0S24 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 24 12 = true := Specialized.secondEndpoint.fastProj (by decide) (by decide +kernel)
+theorem secondEndpointT17B0S36 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 36 12 = true := Specialized.secondEndpoint.fastProj (by decide) (by decide +kernel)
+theorem secondEndpointT17B0S48 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 48 5 = true := Specialized.secondEndpoint.fastProj (by decide) (by decide +kernel)
 theorem secondEndpointT17B0J24 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 0 24 = true :=
   blockSlice_join secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 0 12 12 secondEndpointT17B0S0 secondEndpointT17B0S12
 theorem secondEndpointT17B0J36 : blockSlice secondEndpointCachedGroups ⟨1, 1, 1, 2⟩ 0 0 0 36 = true :=

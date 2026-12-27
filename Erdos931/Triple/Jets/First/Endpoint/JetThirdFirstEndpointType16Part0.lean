@@ -4,12 +4,12 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem firstEndpointT16B0S0 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 = true := by decide +kernel
-theorem firstEndpointT16B0S12 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 12 12 = true := by decide +kernel
-theorem firstEndpointT16B0S24 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 24 12 = true := by decide +kernel
-theorem firstEndpointT16B0S36 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 36 12 = true := by decide +kernel
-theorem firstEndpointT16B0S48 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 48 12 = true := by decide +kernel
-theorem firstEndpointT16B0S60 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 60 7 = true := by decide +kernel
+theorem firstEndpointT16B0S0 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT16B0S12 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 12 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT16B0S24 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 24 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT16B0S36 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 36 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT16B0S48 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 48 12 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
+theorem firstEndpointT16B0S60 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 60 7 = true := Specialized.firstEndpoint.fastProj (by decide) (by decide +kernel)
 theorem firstEndpointT16B0J24 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 24 = true :=
   blockSlice_join firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 12 firstEndpointT16B0S0 firstEndpointT16B0S12
 theorem firstEndpointT16B0J36 : blockSlice firstEndpointCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 36 = true :=

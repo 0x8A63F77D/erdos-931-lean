@@ -22,23 +22,37 @@ private def checkLURowAt_3 (i : Nat) : Bool :=
   let rs := repSpecsList.getD (rpermL.getD i 132) ⟨0,0,0,0,0,0,0⟩
   checkLUSparseRowAux (intMod1009 (labelZ 22 rs.i)) (intMod1009 (labelZ 4 rs.j))
     (tagModNat 22 rs.i) (tagModNat 4 rs.j) colsList rs (lRows_3.getD (i - 57) []) pivL uCols
+
+private def packedRow_3 (i : Nat) : Bool :=
+  let rs := repSpecsList.getD (rpermL.getD i 132) ⟨0,0,0,0,0,0,0⟩
+  IntegerLUFast.checkRow (intMod1009 (labelZ 22 rs.i)) (intMod1009 (labelZ 4 rs.j))
+    (tagModNat 22 rs.i) (tagModNat 4 rs.j) rs (lRows_3.getD (i - 57) []) packedColumns
+
+private theorem packedRow_sound_3 (i : Nat) (h : packedRow_3 i = true) :
+    checkLURowAt_3 i = true := by
+  unfold checkLURowAt_3
+  exact IntegerLUFast.checkRow_sound packedColumns_ok h
+
 private def checkLRowAt_3 (i : Nat) : Bool :=
   checkLRow i (lRows_3.getD (i - 57) [])
 
 private theorem lChk_3_0 :
     ((List.range 4).all fun off => checkLRowAt_3 (57 + off)) = true := by decide +kernel
 private theorem luChk_3_0 :
-    ((List.range 4).all fun off => checkLURowAt_3 (57 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_3 (57 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_3 57 4 (by decide +kernel)
 
 private theorem lChk_3_1 :
     ((List.range 4).all fun off => checkLRowAt_3 (61 + off)) = true := by decide +kernel
 private theorem luChk_3_1 :
-    ((List.range 4).all fun off => checkLURowAt_3 (61 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_3 (61 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_3 61 4 (by decide +kernel)
 
 private theorem lChk_3_2 :
     ((List.range 1).all fun off => checkLRowAt_3 (65 + off)) = true := by decide +kernel
 private theorem luChk_3_2 :
-    ((List.range 1).all fun off => checkLURowAt_3 (65 + off)) = true := by decide +kernel
+    ((List.range 1).all fun off => checkLURowAt_3 (65 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_3 65 1 (by decide +kernel)
 
 theorem lOk_3 (i : Fin 132) (_hlo : 57 ≤ i.val) (_hhi : i.val < 66) :
     checkLRow i.val (lRows_3.getD (i.val - 57) []) = true := by

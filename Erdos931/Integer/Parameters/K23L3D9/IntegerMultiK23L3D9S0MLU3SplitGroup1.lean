@@ -12,7 +12,8 @@ namespace SplitLU3Helpers
 theorem lChk_3_1 :
     ((List.range 4).all fun off => checkLRowAt_3 (89 + off)) = true := by decide +kernel
 theorem luChk_3_1 :
-    ((List.range 4).all fun off => checkLURowAt_3 (89 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_3 (89 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_3 89 4 (by decide +kernel)
 
 
 end SplitLU3Helpers

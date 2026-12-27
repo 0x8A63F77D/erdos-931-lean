@@ -12,7 +12,8 @@ namespace SplitLU8Helpers
 theorem lChk_8_0 :
     ((List.range 4).all fun off => checkLRowAt_8 (147 + off)) = true := by decide +kernel
 theorem luChk_8_0 :
-    ((List.range 4).all fun off => checkLURowAt_8 (147 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_8 (147 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_8 147 4 (by decide +kernel)
 
 
 end SplitLU8Helpers

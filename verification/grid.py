@@ -1,19 +1,25 @@
+"""Generate two fixed-column sums. Lean compares each with its original for every ray."""
 from pathlib import Path
 import re
+import sys
+
+assert __debug__
+
 def unroll(s):
- n=re.search(r'def top : Term (\d+)',s)[1]
- vals=re.findall(r'⟨⟨(\d+),(\d+),(\d+),by decide⟩,(-?\d+)⟩',s)
- assert len(vals)==s.count('⟨⟨')
- z=['','']
- for start in reversed(range(0,len(vals),32)):
-  us=vals[start:start+32]
-  for i,tag in enumerate(['bound','sum']):
-   tail=f'{tag}{start+32} a' if start+32<len(vals) else '0'
-   ty=['ℕ','ℤ'][i]
-   op=['Nat.add','Int.add'][i]
-   name=['wt','pt'][i]
-   z[i]=f'def {tag}{start} (a : Ray) : {ty} :=\n'+''.join(f'  {op} ({name} a {u} {v} {w} ({c})) (\n' for u,v,w,c in us)+'    '+tail+')'*len(us)+'\n'+z[i]
- return f'''
+    n = re.search(r'def top : Term (\d+)',s)[1]
+    vals = re.findall(r'⟨⟨(\d+),(\d+),(\d+),by decide⟩,(-?\d+)⟩',s)
+    assert len(vals) == s.count('⟨⟨') > 0
+    chunks = ''
+    for tag,ty,op,name in [('bound','ℕ','Nat.add','wt'),('sum','ℤ','Int.add','pt')]:
+        tail = '0'
+        for start in reversed(range(0,len(vals),32)):
+            terms = vals[start:start+32]
+            chunks += f'def {tag}{start} (a : Ray) : {ty} :=\n'
+            for u,v,w,c in terms:
+                chunks += f'  {op} ({name} a {u} {v} {w} ({c})) (\n'
+            chunks += '    '+tail+')'*len(terms)+'\n'
+            tail = f'{tag}{start} a'
+    return f'''
 section
 set_option maxRecDepth 20000
 set_option maxHeartbeats 4000000
@@ -26,7 +32,7 @@ def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
   fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
     pack (base ^ I.pts.length) (moment (v-a.d) ({n}-s)) J.pts
 
-''' + ''.join(''.join(reversed(re.findall(r'def .*?\n.*?(?=def |\Z)',t,re.S))) for t in z) + '''
+''' + chunks + '''
 def quick (a : Ray) : Bool := decide (bound0 a < base) && (sum0 a == 0)
 theorem quick_eq (a : Ray) : quick a = check I J base (top :: terms) a := by
   have b : bound0 a = upper I J a (top :: terms) := by rfl
@@ -37,7 +43,7 @@ theorem verify {xs : List Ray} (h : xs.all quick = true) :
     xs.all (check I J base (top :: terms)) = true := by rwa [← funext quick_eq]
 end
 '''
-import sys
+
 root = Path(sys.argv[1])/'Erdos931/Grid/Cells'
 count = 0
 for path in sorted(root.glob('*/*Data.lean')):

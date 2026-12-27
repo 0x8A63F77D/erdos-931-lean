@@ -164,3 +164,71 @@ end Conjectures.Erdos.P931.JetThirdCore
 #print axioms Conjectures.Erdos.P931.JetThirdCore.proj_eq_fast
 #print axioms Conjectures.Erdos.P931.JetThirdCore.blockSlice_join
 #print axioms Conjectures.Erdos.P931.JetThirdCore.allTaylor_blocks
+
+namespace Conjectures.Erdos.P931.JetThirdCore.Specialized
+
+/- Keep both folds polymorphic in the combining operation. This lets the
+kernel check the literal arguments once per data set. The computation proof
+then instantiates the operation at the required Taylor type and coordinate. -/
+def evalLabel (i j a b u v : ℕ) (c r : ℤ) : ℤ :=
+  let m := Nat.mul (lowLabel i u a) (lowLabel j v b)
+  bif Nat.beq m 0 then r else Int.add (Int.mul c (.ofNat m)) r
+def applyLabel (f : ℕ → ℕ → ℤ → ℤ → ℤ) : List ZXYTerm → ℤ
+  | [] => 0
+  | t :: ts => f t.a t.b t.coefficient (applyLabel f ts)
+theorem smallBlock_apply (i j a b : ℕ) (ts : List ZXYTerm) :
+    smallBlock i j a b ts = applyLabel (evalLabel i j a b) ts := by
+  induction ts with
+  | nil => rfl
+  | cons t ts ih =>
+    rw [smallBlock, applyLabel, ← ih]
+    unfold evalLabel
+    dsimp only
+    cases h : Nat.beq (Nat.mul (lowLabel i t.a a) (lowLabel j t.b b)) 0 with
+    | true => rw [ite_eq_left (show (lowLabel i t.a a * lowLabel j t.b b == 0) = true from h)]; rfl
+    | false => rw [ite_eq_right (Bool.eq_false_iff.mp (show (lowLabel i t.a a * lowLabel j t.b b == 0) = false from h))]; rfl
+
+def stepSpec (t : TaylorType) (a b : ℕ) (z : Coord) (e : JetExp) (k : (ℕ → ℕ → ℤ → ℤ → ℤ) → ℤ) (v : ℕ) (r : ℤ) :=
+  let x := packedEntry v z
+  if x = 0 then r else k (evalLabel t.i t.j a b) *
+    clearedJetScale e t.p12 t.r12 * x + r
+def step (t : TaylorType) (a b : ℕ) (z : Coord) (e : JetExp) (k : (ℕ → ℕ → ℤ → ℤ → ℤ) → ℤ) (v : ℕ) (r : ℤ) :=
+  let j := Nat.mul 18 (Nat.add (Nat.add z.a (Nat.mul 12 z.b)) (Nat.mul 72 z.c))
+  let y := Nat.mod (Nat.shiftRight v j) 262144
+  bif Nat.beq y 131072 then r else
+    Int.add (Int.mul (Int.mul (k (evalLabel t.i t.j a b)) (clearedJetScale e t.p12 t.r12))
+      (Int.sub (.ofNat y) 131072)) r
+
+theorem step_eq (t : TaylorType) (a b : ℕ) (z : Coord) (e : JetExp)
+    (k : (ℕ → ℕ → ℤ → ℤ → ℤ) → ℤ) (v : ℕ) (r : ℤ) :
+    step t a b z e k v r = stepSpec t a b z e k v r := by
+  unfold step stepSpec packedEntry
+  let y := v >>> (18 * (z.a + 12*z.b + 72*z.c)) % 262144
+  change (bif Nat.beq y 131072 then r else
+    k (evalLabel t.i t.j a b) * clearedJetScale e t.p12 t.r12 * ((y:ℤ) - 131072) + r) =
+    if (y:ℤ) - 131072 = 0 then r else _
+  cases h : Nat.beq y 131072 with
+  | true =>
+    have := Nat.beq_eq.mp h
+    rw [ite_eq_left (by omega : (y:ℤ) - 131072 = 0)]
+    rfl
+  | false =>
+    have hne : y ≠ 131072 := fun h' => Bool.noConfusion ((Nat.beq_eq.mpr h').symm.trans h)
+    rw [ite_eq_right (by omega : ¬ (y:ℤ) - 131072 = 0)]
+    rfl
+
+def folded (f : JetExp → ((ℕ → ℕ → ℤ → ℤ → ℤ) → ℤ) → ℕ → ℤ → ℤ) : List CachedZGroup → ℤ
+  | [] => 0
+  | g :: gs => f g.source.exponent (fun op => applyLabel op g.source.terms) g.table.packed (folded f gs)
+
+theorem step_spec (t : TaylorType) (a b : ℕ) (z : Coord) (gs : List CachedZGroup) (hb : t.i ≤ 1 ∧ t.j ≤ 1) :
+    projectionValue (blockProjection gs t a b) z = folded (step t a b z) gs := by
+  induction gs with
+  | nil => rfl
+  | cons g gs ih =>
+    rw [folded, ← ih]
+    change projectionValue (⟨blockLabel g.source.terms t.i t.j a b * clearedJetScale g.source.exponent t.p12 t.r12, g.table.packed⟩ :: blockProjection gs t a b) z = _
+    rw [blockLabel, ite_eq_left hb, smallBlock_apply, step_eq]
+    rfl
+
+end Conjectures.Erdos.P931.JetThirdCore.Specialized

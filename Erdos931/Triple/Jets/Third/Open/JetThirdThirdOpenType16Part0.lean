@@ -4,12 +4,12 @@ public import Erdos931.Triple.Jets.JetThirdBlockCheck
 
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
-theorem thirdOpenT16B0S0 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 = true := by decide +kernel
-theorem thirdOpenT16B0S12 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 12 12 = true := by decide +kernel
-theorem thirdOpenT16B0S24 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 24 12 = true := by decide +kernel
-theorem thirdOpenT16B0S36 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 36 12 = true := by decide +kernel
-theorem thirdOpenT16B0S48 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 48 12 = true := by decide +kernel
-theorem thirdOpenT16B0S60 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 60 7 = true := by decide +kernel
+theorem thirdOpenT16B0S0 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
+theorem thirdOpenT16B0S12 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 12 12 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
+theorem thirdOpenT16B0S24 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 24 12 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
+theorem thirdOpenT16B0S36 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 36 12 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
+theorem thirdOpenT16B0S48 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 48 12 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
+theorem thirdOpenT16B0S60 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 60 7 = true := Specialized.thirdOpen.fastProj (by decide) (by decide +kernel)
 theorem thirdOpenT16B0J24 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 24 = true :=
   blockSlice_join thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 12 12 thirdOpenT16B0S0 thirdOpenT16B0S12
 theorem thirdOpenT16B0J36 : blockSlice thirdOpenCachedGroups ⟨1, 1, 1, 1⟩ 0 0 0 36 = true :=

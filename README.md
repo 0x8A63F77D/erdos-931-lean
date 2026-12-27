@@ -142,8 +142,9 @@ Run the preceding directory migration check at commit
 `39b8982bf9e5ee37fb534ca0e59d4d1323b40332`, before the optimization.
 With that commit available locally, run `python3 verification/replay.py`
 from the candidate checkout. This reconstructs all generated changes in a
-temporary directory, checks the frozen inputs and identifies two files for direct review,
-[IntegerFastChecks](Erdos931/Integer/IntegerFastChecks.lean) and
+temporary directory, checks the frozen inputs and identifies three files for direct review,
+[IntegerFastChecks](Erdos931/Integer/IntegerFastChecks.lean),
+[IntegerLUFast](Erdos931/Integer/IntegerLUFast.lean) and
 [IntegerMultiChecks](Erdos931/Integer/IntegerMultiChecks.lean).
 [Proof groups](verification/groups.tsv) maps each grouped source to its
 destination in concatenation order. Unlisted files keep their paths.
@@ -154,12 +155,16 @@ destination in concatenation order. Unlisted files keep their paths.
   reuse each individual row theorem.
 * The Jet tables retain their original validity checks. Lean checks the new
   indexed lookup against the sparse list on the full coordinate domain.
+  Two specialized folds expose literal inputs for reuse across coordinates.
+  Each data set proves the fold equality for an arbitrary combining function.
 * Grid proofs check the two specialized sums against the original definitions
   for a symbolic ray before applying them to individual rays.
 * FourThree uses a shared lemma to evaluate rows after each certified table lookup.
 * Integer checks use a recursive dot product and a structural transpose.
   The transpose proof establishes the dimensions and each entry equality.
   The sparse dot product is proved equal to the original recursion with sufficient fuel.
+  For fixed LU systems a digit of a natural product recovers the sparse dot
+  product. Lean checks bounds, the supplied columns and each original row condition.
 
 The Python tools are for provenance only. Neither the build nor the
 independent kernels depend on their execution.

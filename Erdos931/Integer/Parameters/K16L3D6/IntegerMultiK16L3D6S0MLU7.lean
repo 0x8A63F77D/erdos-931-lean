@@ -23,23 +23,37 @@ private def checkLURowAt_7 (i : Nat) : Bool :=
   let rs := repSpecsList.getD (rpermL.getD i 152) ⟨0,0,0,0,0,0,0⟩
   checkLUSparseRowAux (intMod1009 (labelZ 16 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 16 rs.i) (tagModNat 3 rs.j) colsList rs (lRows_7.getD (i - 142) []) pivL uCols
+
+private def packedRow_7 (i : Nat) : Bool :=
+  let rs := repSpecsList.getD (rpermL.getD i 152) ⟨0,0,0,0,0,0,0⟩
+  IntegerLUFast.checkRow (intMod1009 (labelZ 16 rs.i)) (intMod1009 (labelZ 3 rs.j))
+    (tagModNat 16 rs.i) (tagModNat 3 rs.j) rs (lRows_7.getD (i - 142) []) packedColumns
+
+private theorem packedRow_sound_7 (i : Nat) (h : packedRow_7 i = true) :
+    checkLURowAt_7 i = true := by
+  unfold checkLURowAt_7
+  exact IntegerLUFast.checkRow_sound packedColumns_ok h
+
 private def checkLRowAt_7 (i : Nat) : Bool :=
   checkLRow i (lRows_7.getD (i - 142) [])
 
 private theorem lChk_7_0 :
     ((List.range 4).all fun off => checkLRowAt_7 (142 + off)) = true := by decide +kernel
 private theorem luChk_7_0 :
-    ((List.range 4).all fun off => checkLURowAt_7 (142 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_7 (142 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_7 142 4 (by decide +kernel)
 
 private theorem lChk_7_1 :
     ((List.range 4).all fun off => checkLRowAt_7 (146 + off)) = true := by decide +kernel
 private theorem luChk_7_1 :
-    ((List.range 4).all fun off => checkLURowAt_7 (146 + off)) = true := by decide +kernel
+    ((List.range 4).all fun off => checkLURowAt_7 (146 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_7 146 4 (by decide +kernel)
 
 private theorem lChk_7_2 :
     ((List.range 2).all fun off => checkLRowAt_7 (150 + off)) = true := by decide +kernel
 private theorem luChk_7_2 :
-    ((List.range 2).all fun off => checkLURowAt_7 (150 + off)) = true := by decide +kernel
+    ((List.range 2).all fun off => checkLURowAt_7 (150 + off)) = true :=
+  IntegerLUFast.chunk packedRow_sound_7 150 2 (by decide +kernel)
 
 theorem lOk_7 (i : Fin 152) (_hlo : 142 ≤ i.val) (_hhi : i.val < 152) :
     checkLRow i.val (lRows_7.getD (i.val - 142) []) = true := by
