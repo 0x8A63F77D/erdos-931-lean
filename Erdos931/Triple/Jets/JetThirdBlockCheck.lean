@@ -10,18 +10,68 @@ window theorem is composed by proof, rather than re-evaluated.
 @[expose] public section
 namespace Conjectures.Erdos.P931.JetThirdCore
 
+/-- Small natural multipliers for the two centered labels. -/
+def lowLabel (i a u : ℕ) : ℕ :=
+  if i == 0 then if a == u then 1 else 0 else a.choose u
+
+theorem lowLabel_eq (i a u : ℕ) (hi : i ≤ 1) :
+    (lowLabel i a u : ℤ) = labelFactorFast i a u := by
+  rcases show i = 0 ∨ i = 1 by omega with rfl | rfl
+  · by_cases h : a = u <;> simp [lowLabel, labelFactorFast, h]
+  · simp [lowLabel, labelFactorFast]
+
+def smallBlock (i j a₀ b₀ : ℕ) : List ZXYTerm → ℤ
+  | [] => 0
+  | t :: ts =>
+    let v := lowLabel i t.a a₀ * lowLabel j t.b b₀
+    let rest := smallBlock i j a₀ b₀ ts
+    if v == 0 then rest else t.coefficient * v + rest
+
+theorem smallBlock_eq (i j a₀ b₀ : ℕ) (ts : List ZXYTerm) (hi : i ≤ 1) (hj : j ≤ 1) :
+    smallBlock i j a₀ b₀ ts = labelBlockZ ts i j a₀ b₀ := by
+  induction ts with
+  | nil => rfl
+  | cons t ts ih =>
+    have h (v : ℕ) (x : ℤ) : (if v == 0 then x else t.coefficient * v + x) =
+        t.coefficient * v + x := by
+      by_cases hv : v = 0 <;> simp [hv]
+    change _ = labelCoeffZ t i j a₀ b₀ + labelBlockZ ts i j a₀ b₀
+    simp only [smallBlock, h, ih]
+    simp only [Nat.cast_mul, lowLabel_eq _ _ _ hi, lowLabel_eq _ _ _ hj,
+      labelFactorFast_sound, labelCoeffZ]
+    ring
+
+def blockLabel (ts : List ZXYTerm) (i j a₀ b₀ : ℕ) : ℤ :=
+  if i ≤ 1 ∧ j ≤ 1 then smallBlock i j a₀ b₀ ts else labelBlockZFast ts i j a₀ b₀
+
+theorem blockLabel_eq (ts : List ZXYTerm) (i j a₀ b₀ : ℕ) :
+    blockLabel ts i j a₀ b₀ = labelBlockZ ts i j a₀ b₀ := by
+  unfold blockLabel
+  split
+  · next h => exact smallBlock_eq i j a₀ b₀ ts h.1 h.2
+  · exact labelBlockZFast_sound ts i j a₀ b₀
+
 structure ProjectionTerm where
   weight : ℤ
-  rows : List Entry
+  packed : ℕ
   deriving Repr
 
 def blockProjection (gs : List CachedZGroup) (t : TaylorType) (a₀ b₀ : ℕ) :
     List ProjectionTerm :=
-  gs.map (fun g => ⟨labelBlockZFast g.source.terms t.i t.j a₀ b₀ *
-    clearedJetScale g.source.exponent t.p12 t.r12, g.table.rows⟩)
+  gs.map (fun g => ⟨blockLabel g.source.terms t.i t.j a₀ b₀ *
+    clearedJetScale g.source.exponent t.p12 t.r12, g.table.packed⟩)
 
-def projectionValue (ps : List ProjectionTerm) (z : Coord) : ℤ :=
-  (ps.map (fun p => if p.weight = 0 then 0 else p.weight*lookupEntry p.rows z)).sum
+def projectionValue : List ProjectionTerm → Coord → ℤ
+  | [], _ => 0
+  | p :: ps, z =>
+    let v := packedEntry p.packed z
+    let rest := projectionValue ps z
+    if v = 0 then rest else p.weight * v + rest
+
+theorem projectionValue_cons (p : ProjectionTerm) (ps : List ProjectionTerm) (z : Coord) :
+    projectionValue (p :: ps) z =
+      p.weight * packedEntry p.packed z + projectionValue ps z := by
+  by_cases h : packedEntry p.packed z = 0 <;> simp [projectionValue, h]
 
 theorem proj_eq_fast (gs : List CachedZGroup) (t : TaylorType) (a₀ b₀ : ℕ) (z : Coord) :
     projectionValue (blockProjection gs t a₀ b₀) z =
@@ -29,20 +79,13 @@ theorem proj_eq_fast (gs : List CachedZGroup) (t : TaylorType) (a₀ b₀ : ℕ)
   induction gs with
   | nil => rfl
   | cons g gs ih =>
-    change (if labelBlockZFast g.source.terms t.i t.j a₀ b₀ *
-      clearedJetScale g.source.exponent t.p12 t.r12 = 0 then 0 else
-        (labelBlockZFast g.source.terms t.i t.j a₀ b₀ *
-          clearedJetScale g.source.exponent t.p12 t.r12)*lookupEntry g.table.rows z) +
-      projectionValue (blockProjection gs t a₀ b₀) z =
+    change projectionValue (⟨blockLabel g.source.terms t.i t.j a₀ b₀ *
+      clearedJetScale g.source.exponent t.p12 t.r12, g.table.packed⟩ ::
+      blockProjection gs t a₀ b₀) z =
       fastTermZ g t.i t.j t.p12 t.r12 a₀ b₀ z +
         fastRowZ gs t.i t.j t.p12 t.r12 a₀ b₀ z
-    rw [ih, fastTermZ_sound]
-    have h (w v : ℤ) : (if w = 0 then 0 else w*v) = w*v := by
-      split_ifs with hw
-      · simp [hw]
-      · rfl
-    rw [h, labelBlockZFast_sound]
-    ring
+    rw [projectionValue_cons, ih, fastTermZ_sound]
+    simp only [blockLabel_eq, mul_assoc]
 
 def blockCoordAt (t : TaylorType) (a₀ b₀ i : ℕ) : Coord :=
   (weightedCoords (t.blockHeight a₀ b₀))[i]?.getD ⟨0,0,0⟩

@@ -1,16 +1,6 @@
 module
 public import Mathlib.Data.List.GetD
 public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk1
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk2
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk3
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk4
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk5
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk6
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk7
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk8
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk9
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk10
-public import Erdos931.FourThree.First.Row.FourThreeFirstRowChunk11
 
 @[expose] public section
 

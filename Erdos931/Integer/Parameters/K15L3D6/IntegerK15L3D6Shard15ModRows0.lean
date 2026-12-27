@@ -3,6 +3,7 @@ public import Erdos931.Integer.Parameters.K15L3D6.IntegerK15L3D6Shard14ModData
 
 @[expose] public section
 
+
 namespace Conjectures.Erdos.P931.IntegerK15L3D6
 open Matrix GeneralFirstOrder IntegerHomogeneousRows IntegerCommonProjective
 open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernelLift IntegerOrdinarySmallChecks
@@ -37,5 +38,52 @@ theorem uRow21_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨21, by decide⟩ =
 theorem uRow22_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨22, by decide⟩ = uRowsMod.getD 22 [] := by decide +kernel
 theorem uRow23_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨23, by decide⟩ = uRowsMod.getD 23 [] := by decide +kernel
 theorem uRow24_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨24, by decide⟩ = uRowsMod.getD 24 [] := by decide +kernel
+
+theorem uRow25_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨25, by decide⟩ = uRowsMod.getD 25 [] := by decide +kernel
+theorem uRow26_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨26, by decide⟩ = uRowsMod.getD 26 [] := by decide +kernel
+theorem uRow27_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨27, by decide⟩ = uRowsMod.getD 27 [] := by decide +kernel
+theorem uRow28_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨28, by decide⟩ = uRowsMod.getD 28 [] := by decide +kernel
+theorem uRow29_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨29, by decide⟩ = uRowsMod.getD 29 [] := by decide +kernel
+theorem uRow30_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨30, by decide⟩ = uRowsMod.getD 30 [] := by decide +kernel
+theorem uRow31_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨31, by decide⟩ = uRowsMod.getD 31 [] := by decide +kernel
+theorem uRow32_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨32, by decide⟩ = uRowsMod.getD 32 [] := by decide +kernel
+theorem uRow33_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨33, by decide⟩ = uRowsMod.getD 33 [] := by decide +kernel
+theorem uRow34_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨34, by decide⟩ = uRowsMod.getD 34 [] := by decide +kernel
+theorem uRow35_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨35, by decide⟩ = uRowsMod.getD 35 [] := by decide +kernel
+theorem uRow36_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨36, by decide⟩ = uRowsMod.getD 36 [] := by decide +kernel
+theorem uRow37_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨37, by decide⟩ = uRowsMod.getD 37 [] := by decide +kernel
+theorem uRow38_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨38, by decide⟩ = uRowsMod.getD 38 [] := by decide +kernel
+theorem uRow39_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨39, by decide⟩ = uRowsMod.getD 39 [] := by decide +kernel
+theorem uRow40_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨40, by decide⟩ = uRowsMod.getD 40 [] := by decide +kernel
+theorem uRow41_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨41, by decide⟩ = uRowsMod.getD 41 [] := by decide +kernel
+theorem uRow42_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨42, by decide⟩ = uRowsMod.getD 42 [] := by decide +kernel
+theorem uRow43_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨43, by decide⟩ = uRowsMod.getD 43 [] := by decide +kernel
+theorem uRow44_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨44, by decide⟩ = uRowsMod.getD 44 [] := by decide +kernel
+theorem uRow45_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨45, by decide⟩ = uRowsMod.getD 45 [] := by decide +kernel
+theorem uRow46_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨46, by decide⟩ = uRowsMod.getD 46 [] := by decide +kernel
+theorem uRow47_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨47, by decide⟩ = uRowsMod.getD 47 [] := by decide +kernel
+theorem uRow48_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨48, by decide⟩ = uRowsMod.getD 48 [] := by decide +kernel
+theorem uRow49_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨49, by decide⟩ = uRowsMod.getD 49 [] := by decide +kernel
+
+theorem uRow50_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨50, by decide⟩ = uRowsMod.getD 50 [] := by decide +kernel
+theorem uRow51_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨51, by decide⟩ = uRowsMod.getD 51 [] := by decide +kernel
+theorem uRow52_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨52, by decide⟩ = uRowsMod.getD 52 [] := by decide +kernel
+theorem uRow53_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨53, by decide⟩ = uRowsMod.getD 53 [] := by decide +kernel
+theorem uRow54_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨54, by decide⟩ = uRowsMod.getD 54 [] := by decide +kernel
+theorem uRow55_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨55, by decide⟩ = uRowsMod.getD 55 [] := by decide +kernel
+theorem uRow56_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨56, by decide⟩ = uRowsMod.getD 56 [] := by decide +kernel
+theorem uRow57_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨57, by decide⟩ = uRowsMod.getD 57 [] := by decide +kernel
+theorem uRow58_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨58, by decide⟩ = uRowsMod.getD 58 [] := by decide +kernel
+theorem uRow59_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨59, by decide⟩ = uRowsMod.getD 59 [] := by decide +kernel
+theorem uRow60_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨60, by decide⟩ = uRowsMod.getD 60 [] := by decide +kernel
+theorem uRow61_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨61, by decide⟩ = uRowsMod.getD 61 [] := by decide +kernel
+theorem uRow62_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨62, by decide⟩ = uRowsMod.getD 62 [] := by decide +kernel
+theorem uRow63_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨63, by decide⟩ = uRowsMod.getD 63 [] := by decide +kernel
+theorem uRow64_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨64, by decide⟩ = uRowsMod.getD 64 [] := by decide +kernel
+theorem uRow65_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨65, by decide⟩ = uRowsMod.getD 65 [] := by decide +kernel
+theorem uRow66_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨66, by decide⟩ = uRowsMod.getD 66 [] := by decide +kernel
+theorem uRow67_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨67, by decide⟩ = uRowsMod.getD 67 [] := by decide +kernel
+theorem uRow68_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨68, by decide⟩ = uRowsMod.getD 68 [] := by decide +kernel
+theorem uRow69_ok : rowValsRect (reduceMat 1009 rowMatrix) ⟨69, by decide⟩ = uRowsMod.getD 69 [] := by decide +kernel
 end
 end Conjectures.Erdos.P931.IntegerK15L3D6

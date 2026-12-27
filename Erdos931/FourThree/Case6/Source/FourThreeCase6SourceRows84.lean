@@ -91,3 +91,215 @@ theorem case6SourceBlock84Keys :
   exact List.all_eq_true.mp case6SourceBlock84KeysPart0 p hp
 
 end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6SourceBlock85Enum :
+    case6RangeCheck case6RowBlockCheck 85 1 = true := by decide +kernel
+
+theorem case6SourceBlock85RowsPart0Item0 : case6RowOk ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry118 case6BEntryMem118
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock85KeysPart0Item0 : decide (((85,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry118 case6BEntryMem118 (by decide))
+
+theorem case6SourceBlock85RowsPart0Item1 : case6RowOk ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry119 case6BEntryMem119
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock85KeysPart0Item1 : decide (((85,⟨3,0,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry119 case6BEntryMem119 (by decide))
+
+theorem case6SourceBlock85RowsPart0Item2 : case6RowOk ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry120 case6BEntryMem120
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock85KeysPart0Item2 : decide (((85,⟨3,0,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry120 case6BEntryMem120 (by decide))
+
+theorem case6SourceBlock85RowsPart0Item3 : case6RowOk ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry128 case6BEntryMem128
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock85KeysPart0Item3 : decide (((85,⟨3,0,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry128 case6BEntryMem128 (by decide))
+
+theorem case6SourceBlock85RowsPart0 : case6RowsForBlock85Part0.all case6RowOk = true := by
+  simp only [case6RowsForBlock85Part0, List.all_cons, List.all_nil, case6SourceBlock85RowsPart0Item0, case6SourceBlock85RowsPart0Item1, case6SourceBlock85RowsPart0Item2, case6SourceBlock85RowsPart0Item3, Bool.true_and]
+
+theorem case6SourceBlock85KeysPart0 :
+    case6RowsForBlock85Part0.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true := by
+  change (decide (((85,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && true)))) = true
+  exact (case6BoolAndTrue case6SourceBlock85KeysPart0Item0 (case6BoolAndTrue case6SourceBlock85KeysPart0Item1 (case6BoolAndTrue case6SourceBlock85KeysPart0Item2 (case6BoolAndTrue case6SourceBlock85KeysPart0Item3 rfl))))
+
+theorem case6SourceBlock85Rows :
+    case6RangeCheck case6ActualBlockRowsOK 85 1 = true := by
+  apply case6RangeCheck_one
+  change (case6RowsForBlock85.all case6RowOk) = true
+  exact case6SourceBlock85RowsPart0
+
+theorem case6SourceBlock85Keys :
+    case6RangeCheck case6ActualBlockKeysOK 85 1 = true := by
+  apply case6RangeCheck_one
+  change case6RowsForBlock85.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true
+  exact case6SourceBlock85KeysPart0
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6SourceBlock86Enum :
+    case6RangeCheck case6RowBlockCheck 86 1 = true := by decide +kernel
+
+theorem case6SourceBlock86RowsPart0Item0 : case6RowOk ((86,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((86,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry118 case6BEntryMem118
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock86KeysPart0Item0 : decide (((86,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((86,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry118 case6BEntryMem118 (by decide))
+
+theorem case6SourceBlock86RowsPart0 : case6RowsForBlock86Part0.all case6RowOk = true := by
+  simp only [case6RowsForBlock86Part0, List.all_cons, List.all_nil, case6SourceBlock86RowsPart0Item0, Bool.true_and]
+
+theorem case6SourceBlock86KeysPart0 :
+    case6RowsForBlock86Part0.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true := by
+  change (decide (((86,⟨3,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && true) = true
+  exact (case6BoolAndTrue case6SourceBlock86KeysPart0Item0 rfl)
+
+theorem case6SourceBlock86Rows :
+    case6RangeCheck case6ActualBlockRowsOK 86 1 = true := by
+  apply case6RangeCheck_one
+  change (case6RowsForBlock86.all case6RowOk) = true
+  exact case6SourceBlock86RowsPart0
+
+theorem case6SourceBlock86Keys :
+    case6RangeCheck case6ActualBlockKeysOK 86 1 = true := by
+  apply case6RangeCheck_one
+  change case6RowsForBlock86.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true
+  exact case6SourceBlock86KeysPart0
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6SourceBlock87Enum :
+    case6RangeCheck case6RowBlockCheck 87 1 = true := by decide +kernel
+
+theorem case6SourceBlock87RowsPart0Item0 : case6RowOk ((87,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((87,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock87KeysPart0Item0 : decide (((87,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((87,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177 (by decide))
+
+theorem case6SourceBlock87RowsPart0 : case6RowsForBlock87Part0.all case6RowOk = true := by
+  simp only [case6RowsForBlock87Part0, List.all_cons, List.all_nil, case6SourceBlock87RowsPart0Item0, Bool.true_and]
+
+theorem case6SourceBlock87KeysPart0 :
+    case6RowsForBlock87Part0.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true := by
+  change (decide (((87,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && true) = true
+  exact (case6BoolAndTrue case6SourceBlock87KeysPart0Item0 rfl)
+
+theorem case6SourceBlock87Rows :
+    case6RangeCheck case6ActualBlockRowsOK 87 1 = true := by
+  apply case6RangeCheck_one
+  change (case6RowsForBlock87.all case6RowOk) = true
+  exact case6SourceBlock87RowsPart0
+
+theorem case6SourceBlock87Keys :
+    case6RangeCheck case6ActualBlockKeysOK 87 1 = true := by
+  apply case6RangeCheck_one
+  change case6RowsForBlock87.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true
+  exact case6SourceBlock87KeysPart0
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6SourceBlock88Enum :
+    case6RangeCheck case6RowBlockCheck 88 1 = true := by decide +kernel
+
+theorem case6SourceBlock88RowsPart0Item0 : case6RowOk ((88,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((88,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock88KeysPart0Item0 : decide (((88,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((88,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177 (by decide))
+
+theorem case6SourceBlock88RowsPart0Item1 : case6RowOk ((88,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((88,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry178 case6BEntryMem178
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock88KeysPart0Item1 : decide (((88,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((88,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry178 case6BEntryMem178 (by decide))
+
+theorem case6SourceBlock88RowsPart0 : case6RowsForBlock88Part0.all case6RowOk = true := by
+  simp only [case6RowsForBlock88Part0, List.all_cons, List.all_nil, case6SourceBlock88RowsPart0Item0, case6SourceBlock88RowsPart0Item1, Bool.true_and]
+
+theorem case6SourceBlock88KeysPart0 :
+    case6RowsForBlock88Part0.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true := by
+  change (decide (((88,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((88,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && true)) = true
+  exact (case6BoolAndTrue case6SourceBlock88KeysPart0Item0 (case6BoolAndTrue case6SourceBlock88KeysPart0Item1 rfl))
+
+theorem case6SourceBlock88Rows :
+    case6RangeCheck case6ActualBlockRowsOK 88 1 = true := by
+  apply case6RangeCheck_one
+  change (case6RowsForBlock88.all case6RowOk) = true
+  exact case6SourceBlock88RowsPart0
+
+theorem case6SourceBlock88Keys :
+    case6RangeCheck case6ActualBlockKeysOK 88 1 = true := by
+  apply case6RangeCheck_one
+  change case6RowsForBlock88.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true
+  exact case6SourceBlock88KeysPart0
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+
+theorem case6SourceBlock89Enum :
+    case6RangeCheck case6RowBlockCheck 89 1 = true := by decide +kernel
+
+theorem case6SourceBlock89RowsPart0Item0 : case6RowOk ((89,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((89,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock89KeysPart0Item0 : decide (((89,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((89,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177 (by decide))
+
+theorem case6SourceBlock89RowsPart0Item1 : case6RowOk ((89,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((89,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry178 case6BEntryMem178
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock89KeysPart0Item1 : decide (((89,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((89,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry178 case6BEntryMem178 (by decide))
+
+theorem case6SourceBlock89RowsPart0Item2 : case6RowOk ((89,⟨3,1,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((89,⟨3,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry179 case6BEntryMem179
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock89KeysPart0Item2 : decide (((89,⟨3,1,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((89,⟨3,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry179 case6BEntryMem179 (by decide))
+
+theorem case6SourceBlock89RowsPart0Item3 : case6RowOk ((89,⟨3,1,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
+  case6RowOK_of_entry ((89,⟨3,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry183 case6BEntryMem183
+    (by decide) (by decide +kernel)
+theorem case6SourceBlock89KeysPart0Item3 : decide (((89,⟨3,1,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
+  decide_eq_true (case6RowKeyMem_of_entry ((89,⟨3,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry183 case6BEntryMem183 (by decide))
+
+theorem case6SourceBlock89RowsPart0 : case6RowsForBlock89Part0.all case6RowOk = true := by
+  simp only [case6RowsForBlock89Part0, List.all_cons, List.all_nil, case6SourceBlock89RowsPart0Item0, case6SourceBlock89RowsPart0Item1, case6SourceBlock89RowsPart0Item2, case6SourceBlock89RowsPart0Item3, Bool.true_and]
+
+theorem case6SourceBlock89KeysPart0 :
+    case6RowsForBlock89Part0.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true := by
+  change (decide (((89,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((89,⟨3,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((89,⟨3,1,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && (decide (((89,⟨3,1,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) && true)))) = true
+  exact (case6BoolAndTrue case6SourceBlock89KeysPart0Item0 (case6BoolAndTrue case6SourceBlock89KeysPart0Item1 (case6BoolAndTrue case6SourceBlock89KeysPart0Item2 (case6BoolAndTrue case6SourceBlock89KeysPart0Item3 rfl))))
+
+theorem case6SourceBlock89Rows :
+    case6RangeCheck case6ActualBlockRowsOK 89 1 = true := by
+  apply case6RangeCheck_one
+  change (case6RowsForBlock89.all case6RowOk) = true
+  exact case6SourceBlock89RowsPart0
+
+theorem case6SourceBlock89Keys :
+    case6RangeCheck case6ActualBlockKeysOK 89 1 = true := by
+  apply case6RangeCheck_one
+  change case6RowsForBlock89.all (fun p => decide (p.2 ∈ case6BTable.map Prod.fst)) = true
+  exact case6SourceBlock89KeysPart0
+
+end Conjectures.Erdos.P931.FourThree

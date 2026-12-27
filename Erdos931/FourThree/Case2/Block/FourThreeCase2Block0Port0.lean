@@ -15,3 +15,68 @@ theorem case2PortBlockOne2 : case2RangeCheck case2BlockOk 2 1 = true := by decid
 #print axioms case2PortBlockOne2
 
 end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne14 : case2RangeCheck case2BlockOk 14 1 = true := by decide +kernel
+#print axioms case2PortBlockOne14
+
+theorem case2PortBlockOne15 : case2RangeCheck case2BlockOk 15 1 = true := by decide +kernel
+#print axioms case2PortBlockOne15
+
+theorem case2PortBlockOne16 : case2RangeCheck case2BlockOk 16 1 = true := by decide +kernel
+#print axioms case2PortBlockOne16
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne28 : case2RangeCheck case2BlockOk 28 1 = true := by decide +kernel
+#print axioms case2PortBlockOne28
+
+theorem case2PortBlockOne29 : case2RangeCheck case2BlockOk 29 1 = true := by decide +kernel
+#print axioms case2PortBlockOne29
+
+theorem case2PortBlockOne30 : case2RangeCheck case2BlockOk 30 1 = true := by decide +kernel
+#print axioms case2PortBlockOne30
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne42 : case2RangeCheck case2BlockOk 42 1 = true := by decide +kernel
+#print axioms case2PortBlockOne42
+
+theorem case2PortBlockOne43 : case2RangeCheck case2BlockOk 43 1 = true := by decide +kernel
+#print axioms case2PortBlockOne43
+
+theorem case2PortBlockOne44 : case2RangeCheck case2BlockOk 44 1 = true := by decide +kernel
+#print axioms case2PortBlockOne44
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne56 : case2RangeCheck case2BlockOk 56 1 = true := by decide +kernel
+#print axioms case2PortBlockOne56
+
+theorem case2PortBlockOne57 : case2RangeCheck case2BlockOk 57 1 = true := by decide +kernel
+#print axioms case2PortBlockOne57
+
+theorem case2PortBlockOne58 : case2RangeCheck case2BlockOk 58 1 = true := by decide +kernel
+#print axioms case2PortBlockOne58
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem case2PortBlockOne70 : case2RangeCheck case2BlockOk 70 1 = true := by decide +kernel
+#print axioms case2PortBlockOne70
+
+theorem case2PortBlockOne71 : case2RangeCheck case2BlockOk 71 1 = true := by decide +kernel
+#print axioms case2PortBlockOne71
+
+theorem case2PortBlockOne72 : case2RangeCheck case2BlockOk 72 1 = true := by decide +kernel
+#print axioms case2PortBlockOne72
+
+end Conjectures.Erdos.P931.FourThree

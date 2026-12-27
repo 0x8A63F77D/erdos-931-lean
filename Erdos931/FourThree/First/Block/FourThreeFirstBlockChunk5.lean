@@ -1,7 +1,5 @@
 module
-public import Erdos931.FourThree.First.Block.FourThreeFirstBlockPart70
-public import Erdos931.FourThree.First.Block.FourThreeFirstBlockPart75
-public import Erdos931.FourThree.First.Block.FourThreeFirstBlockPart80
+public import Erdos931.FourThree.First.Block.FourThreeFirstBlockPart56
 
 @[expose] public section
 

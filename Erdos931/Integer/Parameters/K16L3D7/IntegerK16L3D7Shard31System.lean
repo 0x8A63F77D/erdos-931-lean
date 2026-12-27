@@ -1,5 +1,5 @@
 module
-public import Erdos931.Integer.Parameters.K16L3D7.IntegerK16L3D7Shard30Kernel11
+public import Erdos931.Integer.Parameters.K16L3D7.IntegerK16L3D7Shard27Kernel8
 
 @[expose] public section
 

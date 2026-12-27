@@ -1,17 +1,6 @@
 module
 public import Mathlib.Data.List.GetD
 public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk1
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk2
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk3
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk4
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk5
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk6
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk7
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk8
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk9
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk10
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk11
-public import Erdos931.FourThree.Case2.Row.FourThreeCase2RowChunk12
 
 @[expose] public section
 

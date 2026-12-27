@@ -1,6 +1,5 @@
 module
-public import Erdos931.FourThree.Case3.PortEnum.FourThreeCase3PortEnum34
-public import Erdos931.FourThree.Case3.PortEnum.FourThreeCase3PortEnum35
+public import Erdos931.FourThree.Case3.PortEnum.FourThreeCase3PortEnum32
 
 @[expose] public section
 

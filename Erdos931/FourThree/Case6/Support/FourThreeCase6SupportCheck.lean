@@ -1,24 +1,6 @@
 module
 public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart0
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart1
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart2
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart3
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart4
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart5
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart6
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart7
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart8
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart9
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart10
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart11
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart12
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart13
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart14
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart15
 public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart16
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart17
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart18
-public import Erdos931.FourThree.Case6.Support.FourThreeCase6SupportPart19
 
 @[expose] public section
 

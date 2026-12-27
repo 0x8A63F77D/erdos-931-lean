@@ -1,7 +1,5 @@
 module
 public import Erdos931.Grid.Cells.C071To080.GFO072R000To010
-public import Erdos931.Grid.Cells.C071To080.GFO072R011To021
-public import Erdos931.Grid.Cells.C071To080.GFO072R022To032
 public import Erdos931.Grid.Cells.C071To080.GFO072R033To038
 
 @[expose] public section

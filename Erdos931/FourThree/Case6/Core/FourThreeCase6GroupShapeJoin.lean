@@ -1,24 +1,8 @@
 module
 public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape0
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape1
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape2
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape3
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape4
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape5
 public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape6
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape7
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape8
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape9
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape10
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape11
 public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape12
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape13
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape14
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape15
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape16
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape17
 public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape18
-public import Erdos931.FourThree.Case6.Core.FourThreeCase6GroupShape19
 
 @[expose] public section
 

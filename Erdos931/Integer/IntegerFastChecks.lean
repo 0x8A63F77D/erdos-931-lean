@@ -15,8 +15,8 @@ accelerates certificate verification in Lean's default kernel by:
    every `rowScale r` is a proved nonzero unit in `ZMod 1009`, eliminating all
    70+ digit integer reductions during inverse and kernel checks.
 3. Checking matrix inverses, kernel equations, top-column extraction, and
-   Horner polynomial coverage via pure `Nat` structural recursion with zero
-   short-circuiting and bounded row chunks.
+   Horner polynomial coverage via pure `Nat` structural recursion with
+   bounded row chunks.
 
 Only standard axioms (`propext`, `Classical.choice`, `Quot.sound`) are used;
 no `sorry`, no `native_decide`, and no `maxRecDepth` / `maxHeartbeats` increase.
@@ -556,12 +556,10 @@ theorem checkScaledRow_sound (i0 j0 tK tL : Nat) (cs : List (Col 3)) (vs : List 
       | zero => simpa using h.1.symm
       | succ j => exact ih vs h.2 j (by simpa using hj)
 
-/-! ### 4. Zero-short-circuit `dotNat` and chunked matrix/kernel checks -/
+/-! ### 4. Direct recursive `dotNat` and chunked matrix/kernel checks -/
 
 def dotNat : List Nat → List Nat → Nat
-  | a :: as, b :: bs =>
-    if Nat.beq a 0 || Nat.beq b 0 then dotNat as bs
-    else a * b + dotNat as bs
+  | a :: as, b :: bs => Nat.add (Nat.mul a b) (dotNat as bs)
   | _, _ => 0
 
 theorem dotNat_sound_len {R : ℕ} (as bs : List Nat) (ha : as.length = R) (hb : bs.length = R) :
@@ -587,24 +585,8 @@ theorem dotNat_sound_len {R : ℕ} (as bs : List Nat) (ha : as.length = R) (hb :
         rw [Fin.sum_univ_succ]
         simp only [Fin.val_zero, List.getD_cons_zero, Fin.val_succ, List.getD_cons_succ]
         rw [← ih as bs ha' hb']
-        by_cases h0 : a = 0 ∨ b = 0
-        · rcases h0 with rfl | rfl
-          · have hbt : (Nat.beq 0 0 || Nat.beq b 0) = true := by simp
-            change ((if (Nat.beq 0 0 || Nat.beq b 0) = true then dotNat as bs else 0 * b + dotNat as bs : Nat) : ZMod 1009) = _
-            rw [hbt]; simp
-          · have hbt : (Nat.beq a 0 || Nat.beq 0 0) = true := by simp
-            change ((if (Nat.beq a 0 || Nat.beq 0 0) = true then dotNat as bs else a * 0 + dotNat as bs : Nat) : ZMod 1009) = _
-            rw [hbt]; simp
-        · have hne : a ≠ 0 ∧ b ≠ 0 := not_or.mp h0
-          have hbf : (Nat.beq a 0 || Nat.beq b 0) = false := by
-            cases ha0 : Nat.beq a 0
-            · cases hb0 : Nat.beq b 0
-              · rfl
-              · exact absurd (Nat.beq_eq.mp hb0) hne.2
-            · exact absurd (Nat.beq_eq.mp ha0) hne.1
-          change ((if (Nat.beq a 0 || Nat.beq b 0) = true then dotNat as bs else a * b + dotNat as bs : Nat) : ZMod 1009) = _
-          rw [hbf]; simp only [Bool.false_eq_true, ite_false]
-          rw [Nat.cast_add, Nat.cast_mul]
+        change ((a * b + dotNat as bs : Nat) : ZMod 1009) = _
+        rw [Nat.cast_add, Nat.cast_mul]
 
 /-- Check row `i` of `inv * piv = 1` using transposed columns `pivCols`. -/
 def checkInvRow (invRow : List Nat) : List (List Nat) → Nat → Nat → Bool
@@ -657,31 +639,48 @@ def extractRowPrefix : Nat → List Nat → List Nat
   | _ + 1, [] => []
   | n + 1, x :: xs => x :: extractRowPrefix n xs
 
+def firstCols : Nat → List (List Nat) → List (List Nat)
+  | 0, _ => []
+  | n+1, rows => rows.map (fun r => r.getD 0 0) :: firstCols n (rows.map List.tail)
+
+private theorem firstCols_length (n : Nat) (rows : List (List Nat)) :
+    (firstCols n rows).length = n := by
+  induction n generalizing rows with
+  | zero => rfl
+  | succ n ih => simp [firstCols, ih]
+
+private theorem firstCols_get {j n : Nat} (hj : j < n) (rows : List (List Nat)) :
+    (firstCols n rows).getD j [] = rows.map (fun r => r.getD j 0) := by
+  induction j generalizing rows n with
+  | zero =>
+    cases n with
+    | zero => omega
+    | succ => rfl
+  | succ j ih =>
+    cases n with
+    | zero => omega
+    | succ n =>
+      rw [firstCols, List.getD_cons_succ, ih (Nat.lt_of_succ_lt_succ hj), List.map_map]
+      congr 1
+      funext r
+      cases r <;> rfl
+
 def checkColTranspose (R : Nat) (scaledRows : List (List Nat)) (pivCols : List (List Nat)) : Bool :=
-  Nat.beq (scaledRows.length) R &&
-  Nat.beq (pivCols.length) R &&
-  (List.range R).all fun j =>
-    Nat.beq (pivCols.getD j []).length R &&
-    (List.range R).all fun i =>
-      Nat.beq ((pivCols.getD j []).getD i 0) ((scaledRows.getD i []).getD j 0)
+  Nat.beq scaledRows.length R && (pivCols == firstCols R scaledRows)
 
 theorem checkColTranspose_sound {R : ℕ} (scaledRows pivCols : List (List Nat))
     (h : checkColTranspose R scaledRows pivCols = true) :
     pivCols.length = R ∧
     (∀ j < R, (pivCols.getD j []).length = R) ∧
     (∀ j < R, ∀ i < R, (pivCols.getD j []).getD i 0 = (scaledRows.getD i []).getD j 0) := by
-  simp only [checkColTranspose, Bool.and_eq_true, Nat.beq_eq] at h
-  obtain ⟨⟨_, hplen⟩, hall⟩ := h
-  refine ⟨hplen, ?_, ?_⟩
+  simp only [checkColTranspose, Bool.and_eq_true, Nat.beq_eq, beq_iff_eq] at h
+  obtain ⟨hlen, rfl⟩ := h
+  refine ⟨firstCols_length _ _, ?_, ?_⟩
   · intro j hj
-    have hjh := List.all_eq_true.mp hall j (List.mem_range.mpr hj)
-    simp only [Bool.and_eq_true, Nat.beq_eq] at hjh
-    exact hjh.1
+    rw [firstCols_get hj, List.length_map, hlen]
   · intro j hj i hi
-    have hjh := List.all_eq_true.mp hall j (List.mem_range.mpr hj)
-    simp only [Bool.and_eq_true, Nat.beq_eq] at hjh
-    have hih := List.all_eq_true.mp hjh.2 i (List.mem_range.mpr hi)
-    exact (Nat.beq_eq.mp hih)
+    rw [firstCols_get hj, List.getD_eq_getElem _ _ (by simpa [hlen] using hi),
+      List.getElem_map, List.getD_eq_getElem scaledRows [] (by simpa [hlen] using hi)]
 
 /-- Check a chunk of kernel vectors against all scaled rows. -/
 def checkKernelVec (scaledRows : List (List Nat)) (z : List Nat) : Bool :=
@@ -1080,7 +1079,7 @@ section GenericModChecks
 variable {p : ℕ}
 
 def dotZ : List ℕ → List ℕ → ℕ
-  | a :: as, b :: bs => a * b + dotZ as bs
+  | a :: as, b :: bs => Nat.add (Nat.mul a b) (dotZ as bs)
   | _, _ => 0
 
 theorem dotZ_zipWith (xs ys : List ℕ) :

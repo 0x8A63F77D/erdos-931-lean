@@ -1,5 +1,5 @@
 module
-public import Erdos931.Integer.Parameters.K21L3D9.IntegerK21L3D9Shard22PivotCols3
+public import Erdos931.Integer.Parameters.K21L3D9.IntegerK21L3D9Shard19PivotCols0
 
 @[expose] public section
 

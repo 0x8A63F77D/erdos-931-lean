@@ -1,18 +1,5 @@
 module
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum98
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum99
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum100
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum101
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum102
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum103
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum104
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum105
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum106
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum107
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum108
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum109
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum110
-public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum111
+public import Erdos931.FourThree.First.PortEnum.FourThreeFirstPortEnum96
 
 @[expose] public section
 

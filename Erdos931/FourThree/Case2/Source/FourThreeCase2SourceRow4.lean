@@ -1,18 +1,6 @@
 module
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum56
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum57
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum58
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum59
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum60
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum61
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum62
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum63
+public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum48
 public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum64
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum65
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum66
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum67
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum68
-public import Erdos931.FourThree.Case2.PortEnum.FourThreeCase2PortEnum69
 
 @[expose] public section
 

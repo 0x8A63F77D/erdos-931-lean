@@ -1,5 +1,5 @@
 module
-public import Erdos931.FourThree.Case2.Block.FourThreeCase2Block7Port0
+public import Erdos931.FourThree.Case2.Block.FourThreeCase2Block6Port0
 public import Erdos931.FourThree.Case2.Block.FourThreeCase2Block7Port3
 public import Erdos931.FourThree.Case2.Block.FourThreeCase2Block7Port6
 public import Erdos931.FourThree.Case2.Block.FourThreeCase2Block7Port9

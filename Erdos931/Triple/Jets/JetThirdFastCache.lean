@@ -42,22 +42,37 @@ theorem lookup_sparse_map (cs : List Coord) (f : Coord → ℤ) (z : Coord) :
 structure JetTable where
   exponent : JetExp
   tail : List JetMonomial
+  packed : ℕ
   rows : List Entry
   deriving Repr
 
+/-- A cached signed 18-bit value. The origin of each slot is 2^17.
+The complete table is checked against the sparse list on every coordinate
+used below. No injectivity or size assumption is needed. -/
+def packedEntry (packed : ℕ) (z : Coord) : ℤ :=
+  (((packed >>> (18 * (z.a + 12*z.b + 72*z.c))) % 262144 : ℕ) : ℤ) - 131072
+
 def tableValid (t : JetTable) : Bool :=
   decide (t.tail = compactTail t.exponent) &&
-    decide (t.rows = rawSparseRows t.exponent t.tail)
+    decide (t.rows = rawSparseRows t.exponent t.tail) &&
+    (weightedCoords 12).all (fun z => decide (packedEntry t.packed z = lookupEntry t.rows z))
 
 theorem tableLookup_sound (t : JetTable) (h : tableValid t = true)
     (z : Coord) (hz : z ∈ weightedCoords 12) :
     lookupEntry t.rows z =
       shiftedSparseCoeff t.exponent.k z.a z.b z.c (compactTail t.exponent) := by
   unfold tableValid at h
-  have hh := Bool.and_eq_true_iff.mp h
+  have hh := Bool.and_eq_true_iff.mp (Bool.and_eq_true_iff.mp h).1
   rw [of_decide_eq_true hh.2]
   unfold rawSparseRows
   rw [lookup_sparse_map, ite_eq_left hz, of_decide_eq_true hh.1]
+
+theorem packedLookup_sound (t : JetTable) (h : tableValid t = true)
+    (z : Coord) (hz : z ∈ weightedCoords 12) :
+    packedEntry t.packed z =
+      shiftedSparseCoeff t.exponent.k z.a z.b z.c (compactTail t.exponent) := by
+  have hp := List.all_eq_true.mp (Bool.and_eq_true_iff.mp h).2 z hz
+  exact (of_decide_eq_true hp).trans (tableLookup_sound t h z hz)
 
 structure CachedZGroup where
   source : ZJetGroup
@@ -125,7 +140,7 @@ theorem labelBlockZFast_sound (ts : List ZXYTerm) (i j : ℤ) (a₀ b₀ : ℕ) 
 
 def fastTermZ (g : CachedZGroup) (i j p12 r12 : ℤ)
     (a₀ b₀ : ℕ) (z : Coord) : ℤ :=
-  let v := lookupEntry g.table.rows z
+  let v := packedEntry g.table.packed z
   if v = 0 then 0 else
     labelBlockZFast g.source.terms i j a₀ b₀ * (clearedJetScale g.source.exponent p12 r12*v)
 
@@ -133,7 +148,7 @@ theorem fastTermZ_sound (g : CachedZGroup) (i j p12 r12 : ℤ)
     (a₀ b₀ : ℕ) (z : Coord) :
     fastTermZ g i j p12 r12 a₀ b₀ z =
     labelBlockZ g.source.terms i j a₀ b₀ *
-      (clearedJetScale g.source.exponent p12 r12*lookupEntry g.table.rows z) := by
+      (clearedJetScale g.source.exponent p12 r12*packedEntry g.table.packed z) := by
   unfold fastTermZ
   simp only [labelBlockZFast_sound]
   split_ifs with h
@@ -158,7 +173,7 @@ theorem fastRow_eq (gs : List CachedZGroup)
     have ht : gs.all cachedGroupValid = true := List.all_eq_true.mpr
       (fun f hf => List.all_eq_true.mp hgs f (by simp [hf]))
     have gh : g.table.exponent = g.source.exponent := of_decide_eq_true hg.1
-    have hlookup := tableLookup_sound g.table hg.2 z hz
+    have hlookup := packedLookup_sound g.table hg.2 z hz
     rw [gh] at hlookup
     change fastTermZ g i j p12 r12 a₀ b₀ z +
         fastRowZ gs i j p12 r12 a₀ b₀ z =
@@ -171,4 +186,5 @@ theorem fastRow_eq (gs : List CachedZGroup)
 end Conjectures.Erdos.P931.JetThirdCore
 #print axioms Conjectures.Erdos.P931.JetThirdCore.lookup_sparse_map
 #print axioms Conjectures.Erdos.P931.JetThirdCore.tableLookup_sound
+#print axioms Conjectures.Erdos.P931.JetThirdCore.packedLookup_sound
 #print axioms Conjectures.Erdos.P931.JetThirdCore.fastRow_eq

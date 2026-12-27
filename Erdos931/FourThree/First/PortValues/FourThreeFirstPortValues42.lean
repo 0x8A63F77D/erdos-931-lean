@@ -41,3 +41,101 @@ theorem firstPortKeys42 : firstR42.all (fun p => decide (p.2 ∈ firstBTable.map
 #print axioms firstPortKeys42
 
 end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem firstPortValues43 : firstR43.all firstRowOk = true := rfl
+#print axioms firstPortValues43
+
+theorem firstPortKeys43 : firstR43.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := rfl
+#print axioms firstPortKeys43
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem firstPortValues44 : firstR44.all firstRowOk = true := rfl
+#print axioms firstPortValues44
+
+theorem firstPortKeys44 : firstR44.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := rfl
+#print axioms firstPortKeys44
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem firstPortValues45 : firstR45.all firstRowOk = true := rfl
+#print axioms firstPortValues45
+
+theorem firstPortKeys45 : firstR45.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := rfl
+#print axioms firstPortKeys45
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem firstPortValue46_0_0 : firstRowOk ((46,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
+  change decide (firstBValue (firstLookupB firstBTable firstBEntry44.1)
+    (firstLookupBlock firstBlockCache 46) = 0) = true
+  rw [firstPortBLookup44]
+  decide +kernel
+#print axioms firstPortValue46_0_0
+
+theorem firstPortKey46_0_0 : decide (((46,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem44)
+#print axioms firstPortKey46_0_0
+
+theorem firstPortValues46Part0 : firstR46Part0.all firstRowOk = true := by
+  simp only [firstR46Part0, List.all_cons, List.all_nil, Bool.true_and, firstPortValue46_0_0]
+#print axioms firstPortValues46Part0
+
+theorem firstPortKeys46Part0 : firstR46Part0.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := by
+  simp only [firstR46Part0, List.all_cons, List.all_nil, Bool.and_eq_true]
+  exact ⟨firstPortKey46_0_0, True.intro⟩
+#print axioms firstPortKeys46Part0
+
+theorem firstPortValues46 : firstR46.all firstRowOk = true := firstPortValues46Part0
+#print axioms firstPortValues46
+
+theorem firstPortKeys46 : firstR46.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := firstPortKeys46Part0
+#print axioms firstPortKeys46
+
+end Conjectures.Erdos.P931.FourThree
+
+namespace Conjectures.Erdos.P931.FourThree
+
+theorem firstPortValue47_0_0 : firstRowOk ((47,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
+  change decide (firstBValue (firstLookupB firstBTable firstBEntry44.1)
+    (firstLookupBlock firstBlockCache 47) = 0) = true
+  rw [firstPortBLookup44]
+  decide +kernel
+#print axioms firstPortValue47_0_0
+
+theorem firstPortKey47_0_0 : decide (((47,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem44)
+#print axioms firstPortKey47_0_0
+
+theorem firstPortValue47_0_1 : firstRowOk ((47,⟨1,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true := by
+  change decide (firstBValue (firstLookupB firstBTable firstBEntry45.1)
+    (firstLookupBlock firstBlockCache 47) = 0) = true
+  rw [firstPortBLookup45]
+  decide +kernel
+#print axioms firstPortValue47_0_1
+
+theorem firstPortKey47_0_1 : decide (((47,⟨1,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem45)
+#print axioms firstPortKey47_0_1
+
+theorem firstPortValues47Part0 : firstR47Part0.all firstRowOk = true := by
+  simp only [firstR47Part0, List.all_cons, List.all_nil, Bool.true_and, firstPortValue47_0_0, firstPortValue47_0_1]
+#print axioms firstPortValues47Part0
+
+theorem firstPortKeys47Part0 : firstR47Part0.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := by
+  simp only [firstR47Part0, List.all_cons, List.all_nil, Bool.and_eq_true]
+  exact ⟨firstPortKey47_0_0, firstPortKey47_0_1, True.intro⟩
+#print axioms firstPortKeys47Part0
+
+theorem firstPortValues47 : firstR47.all firstRowOk = true := firstPortValues47Part0
+#print axioms firstPortValues47
+
+theorem firstPortKeys47 : firstR47.all (fun p => decide (p.2 ∈ firstBTable.map Prod.fst)) = true := firstPortKeys47Part0
+#print axioms firstPortKeys47
+
+end Conjectures.Erdos.P931.FourThree

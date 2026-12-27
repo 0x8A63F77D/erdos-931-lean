@@ -23,7 +23,7 @@ for the arithmetic input, and [Geometry](Erdos931/Geometry/) and
 [Bounds](Erdos931/Bounds/) for the exclusions. The certificate families are
 [Integer](Erdos931/Integer/), [Triple](Erdos931/Triple/),
 [FourThree](Erdos931/FourThree/), [FiveThree](Erdos931/FiveThree/) and
-[Grid](Erdos931/Grid/). File basenames are preserved. The vendored
+[Grid](Erdos931/Grid/). The original directory migration preserved file basenames. The vendored
 [OAI](OAI/) hierarchy is unchanged.
 
 ## How the argument fits together
@@ -135,3 +135,28 @@ on PATH and a clean checkout of commit
 The script compares source bytes after rewriting import names only and uses
 Lean's import parser to compare both graphs, including visibility flags.
 This structural check does not compile the proofs.
+
+## Replay optimization
+
+Run the preceding directory migration check at commit
+`39b8982bf9e5ee37fb534ca0e59d4d1323b40332`, before the optimization.
+With that commit available locally, run `python3 verification/replay.py`
+from the candidate checkout. This reconstructs all generated changes in a
+temporary directory, checks the frozen inputs and identifies the hand-edited
+[integer checks](Erdos931/Integer/IntegerFastChecks.lean) for direct review.
+[Proof groups](verification/groups.tsv) maps each grouped source to its
+destination in concatenation order. Unlisted files keep their paths.
+
+* The FiveThree generator round-trips the packed inverse data and compares
+  the old matrix literals to their defining entries. Lean checks the inverse
+  bounds, pivot order, specialization and products. The interval proofs
+  reuse each individual row theorem.
+* The Jet tables retain their original validity checks. Lean checks the new
+  indexed lookup against the sparse list on the full coordinate domain.
+* Grid proofs check the two specialized sums against the original definitions
+  for a symbolic ray before applying them to individual rays.
+* Integer checks use a recursive dot product and a structural transpose.
+  The transpose proof establishes the dimensions and each entry equality.
+
+The Python tools are for provenance only. Neither the build nor the
+independent kernels depend on their execution.

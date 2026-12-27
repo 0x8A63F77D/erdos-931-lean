@@ -5,12 +5,12 @@ public import Erdos931.Grid.Cells.C071To080.GFO072Data
 
 namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO072
 
-theorem ray033 : [⟨1,1,3,1,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray034 : [⟨1,1,4,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray035 : [⟨1,2,0,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray036 : [⟨1,2,0,0,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray037 : [⟨1,2,1,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray038 : [⟨2,1,0,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray033 : [⟨1,1,3,1,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray034 : [⟨1,1,4,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray035 : [⟨1,2,0,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray036 : [⟨1,2,0,0,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray037 : [⟨1,2,1,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray038 : [⟨2,1,0,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
 
 theorem packed033To038 : [
   ⟨1,1,3,1,0⟩,

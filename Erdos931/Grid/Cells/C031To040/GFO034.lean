@@ -1,12 +1,7 @@
 module
 public import Erdos931.Grid.Cells.C031To040.GFO034R000To008
-public import Erdos931.Grid.Cells.C031To040.GFO034R009To017
-public import Erdos931.Grid.Cells.C031To040.GFO034R018To026
 public import Erdos931.Grid.Cells.C031To040.GFO034R027To035
-public import Erdos931.Grid.Cells.C031To040.GFO034R036To044
-public import Erdos931.Grid.Cells.C031To040.GFO034R045To053
 public import Erdos931.Grid.Cells.C031To040.GFO034R054To062
-public import Erdos931.Grid.Cells.C031To040.GFO034R063To069
 
 @[expose] public section
 
