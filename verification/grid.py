@@ -47,17 +47,27 @@ end
 
 root = Path(sys.argv[1])/'Erdos931/Grid/Cells'
 count = 0
-for path in sorted(root.glob('*/*Data.lean')):
+split = sorted(root.glob('*/*Data.lean')) + [root/'C011To020/GFO013Lite.lean']
+for path in split:
     s = path.read_text()
     assert 'def quick' not in s and '\ntheorem leftBound' in s
     path.write_text(s.replace('\ntheorem leftBound',unroll(s)+'\ntheorem leftBound'))
     for p in path.parent.glob(path.stem[:-4]+'R*To*.lean'):
         text, hits = re.subn(r'^(theorem ray.* := )by decide \+kernel$',r'\1verify (by decide +kernel)',
                              p.read_text(), flags=re.M)
+        if p.stem == 'GFO013R000To007':
+            # This group wraps the eight singleton equations in GFO013Eight.
+            assert hits == 0 and text.count('simp only [List.all_cons,ray') == 8
+            continue
         assert hits
         count += hits
         p.write_text(text)
-print(count, 'specialized ray proofs')
+eight = root/'C011To020/GFO013Eight.lean'
+text, hits = re.subn(r'^(theorem ray\d+ : .* := )by decide \+kernel$',
+                     r'\1by rw [← quick_eq]; decide +kernel', eight.read_text(), flags=re.M)
+assert hits == 8
+eight.write_text(text)
+print(count + hits, 'specialized ray proofs')
 
 
 def expand(s):
@@ -85,7 +95,7 @@ def work(n, a, b):
 
 
 cells = rays = 0
-for path in sorted(root.glob('*/*Data.lean')):
+for path in split:
     path.write_text(expand(path.read_text()))
 for path in sorted(root.glob('*/GFO???.lean')):
     s = path.read_text()

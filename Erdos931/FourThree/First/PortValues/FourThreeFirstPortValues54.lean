@@ -5,8 +5,11 @@ public import Erdos931.FourThree.First.Core.FourThreeFirstPortBJoin
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue54_0_0_batch :
+    (sparseRow (firstLookupBlock firstBlockCache 54) firstBEntry44.2) = true := by decide +kernel
+
 theorem firstPortValue54_0_0 : firstRowOk ((54,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 54 firstBEntry44 firstPortBLookup44 (by decide +kernel)
+  firstPortEval 54 firstBEntry44 firstPortBLookup44 (decide_eq_true (sparseRow_zero firstPortValue54_0_0_batch))
 #print axioms firstPortValue54_0_0
 
 theorem firstPortKey54_0_0 : decide (((54,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem44)
@@ -31,15 +34,18 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue55_0_0_batch :
+    ((sparseRow (firstLookupBlock firstBlockCache 55) firstBEntry44.2) && (sparseRow (firstLookupBlock firstBlockCache 55) firstBEntry45.2)) = true := by decide +kernel
+
 theorem firstPortValue55_0_0 : firstRowOk ((55,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 55 firstBEntry44 firstPortBLookup44 (by decide +kernel)
+  firstPortEval 55 firstBEntry44 firstPortBLookup44 (decide_eq_true (sparseRow_zero (sparseRow_split firstPortValue55_0_0_batch).1))
 #print axioms firstPortValue55_0_0
 
 theorem firstPortKey55_0_0 : decide (((55,⟨1,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem44)
 #print axioms firstPortKey55_0_0
 
 theorem firstPortValue55_0_1 : firstRowOk ((55,⟨1,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 55 firstBEntry45 firstPortBLookup45 (by decide +kernel)
+  firstPortEval 55 firstBEntry45 firstPortBLookup45 (decide_eq_true (sparseRow_zero (sparseRow_split firstPortValue55_0_0_batch).2))
 #print axioms firstPortValue55_0_1
 
 theorem firstPortKey55_0_1 : decide (((55,⟨1,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem45)

@@ -1,4 +1,5 @@
 module
+public import Erdos931.Integer.Parameters.K22L3D9.IntegerMultiK22L3D9S0JKerProducts
 public import Erdos931.Integer.Parameters.K22L3D9.IntegerMultiK22L3D9S0JBase
 
 @[expose] public section
@@ -15,11 +16,16 @@ private def checkKerAt_13 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 22 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 22 rs.i) (tagModNat 3 rs.j) rs colsList kernel13List % 1009) 0
-private theorem ker13_c0 : ((List.range 20).all fun off => checkKerAt_13 (0 + off)) = true := by decide +kernel
-private theorem ker13_c1 : ((List.range 20).all fun off => checkKerAt_13 (20 + off)) = true := by decide +kernel
-private theorem ker13_c2 : ((List.range 20).all fun off => checkKerAt_13 (40 + off)) = true := by decide +kernel
-private theorem ker13_c3 : ((List.range 20).all fun off => checkKerAt_13 (60 + off)) = true := by decide +kernel
-private theorem ker13_c4 : ((List.range 19).all fun off => checkKerAt_13 (80 + off)) = true := by decide +kernel
+private theorem ker13_c0 : ((List.range 20).all fun off => checkKerAt_13 (0 + off)) = true :=
+  kernelBlock0 13 (by decide)
+private theorem ker13_c1 : ((List.range 20).all fun off => checkKerAt_13 (20 + off)) = true :=
+  kernelBlock1 13 (by decide)
+private theorem ker13_c2 : ((List.range 20).all fun off => checkKerAt_13 (40 + off)) = true :=
+  kernelBlock2 13 (by decide)
+private theorem ker13_c3 : ((List.range 20).all fun off => checkKerAt_13 (60 + off)) = true :=
+  kernelBlock3 13 (by decide)
+private theorem ker13_c4 : ((List.range 19).all fun off => checkKerAt_13 (80 + off)) = true :=
+  kernelBlock4 13 (by decide)
 theorem kernel13_ok : reduceMat 1009 rowMatrix *ᵥ kernel13 = 0 := by
   apply kernel_of_checkKernelSpec 22 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel13List kernel13List_len
   intro i

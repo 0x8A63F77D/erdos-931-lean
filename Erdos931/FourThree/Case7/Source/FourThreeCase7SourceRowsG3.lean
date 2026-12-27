@@ -8,29 +8,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case7SourceBlock4Enum :
-    case7RangeCheck case7RowBlockCheck 4 1 = true := by decide +kernel
+    case7RangeCheck case7RowBlockCheck 4 1 = true :=
+  case7BoundedRows_check 4 (by decide +kernel)
+
+private theorem case7SourceBlock4RowsPart0Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry0.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry1.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry2.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry11.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry65.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry66.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry67.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry68.2)))) = true := by decide +kernel
 
 theorem case7SourceBlock4RowsPart0Item0 : case7RowOk ((4,⟨1,0,1,1,0,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,0,1,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry0 case7BEntryMem0
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart0Item0 : decide (((4,⟨1,0,1,1,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,0,1,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry0 case7BEntryMem0 (by decide))
 
 theorem case7SourceBlock4RowsPart0Item1 : case7RowOk ((4,⟨1,0,1,1,1,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,0,1,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry1 case7BEntryMem1
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart0Item1 : decide (((4,⟨1,0,1,1,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,0,1,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry1 case7BEntryMem1 (by decide))
 
 theorem case7SourceBlock4RowsPart0Item2 : case7RowOk ((4,⟨1,0,1,1,2,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,0,1,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry2 case7BEntryMem2
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart0Item2 : decide (((4,⟨1,0,1,1,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,0,1,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry2 case7BEntryMem2 (by decide))
 
 theorem case7SourceBlock4RowsPart0Item3 : case7RowOk ((4,⟨1,0,1,1,0,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,0,1,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry11 case7BEntryMem11
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart0Item3 : decide (((4,⟨1,0,1,1,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,0,1,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry11 case7BEntryMem11 (by decide))
 
@@ -44,25 +48,25 @@ theorem case7SourceBlock4KeysPart0 :
 
 theorem case7SourceBlock4RowsPart1Item0 : case7RowOk ((4,⟨1,1,1,1,0,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry65 case7BEntryMem65
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart1Item0 : decide (((4,⟨1,1,1,1,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry65 case7BEntryMem65 (by decide))
 
 theorem case7SourceBlock4RowsPart1Item1 : case7RowOk ((4,⟨1,1,1,1,1,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry66 case7BEntryMem66
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart1Item1 : decide (((4,⟨1,1,1,1,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry66 case7BEntryMem66 (by decide))
 
 theorem case7SourceBlock4RowsPart1Item2 : case7RowOk ((4,⟨1,1,1,1,2,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry67 case7BEntryMem67
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart1Item2 : decide (((4,⟨1,1,1,1,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry67 case7BEntryMem67 (by decide))
 
 theorem case7SourceBlock4RowsPart1Item3 : case7RowOk ((4,⟨1,1,1,1,3,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,3,0⟩) : ℕ × Case7RowKey) case7BEntry68 case7BEntryMem68
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart0Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart1Item3 : decide (((4,⟨1,1,1,1,3,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,3,0⟩) : ℕ × Case7RowKey) case7BEntry68 case7BEntryMem68 (by decide))
 
@@ -74,27 +78,30 @@ theorem case7SourceBlock4KeysPart1 :
   change (decide (((4,⟨1,1,1,1,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,3,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart1Item0 (case7BoolAndTrue case7SourceBlock4KeysPart1Item1 (case7BoolAndTrue case7SourceBlock4KeysPart1Item2 (case7BoolAndTrue case7SourceBlock4KeysPart1Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart2Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry69.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry70.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry71.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry82.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry88.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry98.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry110.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry72.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart2Item0 : case7RowOk ((4,⟨1,1,1,1,4,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,4,0⟩) : ℕ × Case7RowKey) case7BEntry69 case7BEntryMem69
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart2Item0 : decide (((4,⟨1,1,1,1,4,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,4,0⟩) : ℕ × Case7RowKey) case7BEntry69 case7BEntryMem69 (by decide))
 
 theorem case7SourceBlock4RowsPart2Item1 : case7RowOk ((4,⟨1,1,1,1,5,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,5,0⟩) : ℕ × Case7RowKey) case7BEntry70 case7BEntryMem70
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart2Item1 : decide (((4,⟨1,1,1,1,5,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,5,0⟩) : ℕ × Case7RowKey) case7BEntry70 case7BEntryMem70 (by decide))
 
 theorem case7SourceBlock4RowsPart2Item2 : case7RowOk ((4,⟨1,1,1,1,6,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,6,0⟩) : ℕ × Case7RowKey) case7BEntry71 case7BEntryMem71
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart2Item2 : decide (((4,⟨1,1,1,1,6,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,6,0⟩) : ℕ × Case7RowKey) case7BEntry71 case7BEntryMem71 (by decide))
 
 theorem case7SourceBlock4RowsPart2Item3 : case7RowOk ((4,⟨1,1,1,1,7,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,7,0⟩) : ℕ × Case7RowKey) case7BEntry82 case7BEntryMem82
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart2Item3 : decide (((4,⟨1,1,1,1,7,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,7,0⟩) : ℕ × Case7RowKey) case7BEntry82 case7BEntryMem82 (by decide))
 
@@ -108,25 +115,25 @@ theorem case7SourceBlock4KeysPart2 :
 
 theorem case7SourceBlock4RowsPart3Item0 : case7RowOk ((4,⟨1,1,1,1,8,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,8,0⟩) : ℕ × Case7RowKey) case7BEntry88 case7BEntryMem88
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart3Item0 : decide (((4,⟨1,1,1,1,8,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,8,0⟩) : ℕ × Case7RowKey) case7BEntry88 case7BEntryMem88 (by decide))
 
 theorem case7SourceBlock4RowsPart3Item1 : case7RowOk ((4,⟨1,1,1,1,9,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,9,0⟩) : ℕ × Case7RowKey) case7BEntry98 case7BEntryMem98
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart3Item1 : decide (((4,⟨1,1,1,1,9,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,9,0⟩) : ℕ × Case7RowKey) case7BEntry98 case7BEntryMem98 (by decide))
 
 theorem case7SourceBlock4RowsPart3Item2 : case7RowOk ((4,⟨1,1,1,1,10,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,10,0⟩) : ℕ × Case7RowKey) case7BEntry110 case7BEntryMem110
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart3Item2 : decide (((4,⟨1,1,1,1,10,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,10,0⟩) : ℕ × Case7RowKey) case7BEntry110 case7BEntryMem110 (by decide))
 
 theorem case7SourceBlock4RowsPart3Item3 : case7RowOk ((4,⟨1,1,1,1,0,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry72 case7BEntryMem72
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart2Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart3Item3 : decide (((4,⟨1,1,1,1,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry72 case7BEntryMem72 (by decide))
 
@@ -138,27 +145,30 @@ theorem case7SourceBlock4KeysPart3 :
   change (decide (((4,⟨1,1,1,1,8,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,9,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,10,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart3Item0 (case7BoolAndTrue case7SourceBlock4KeysPart3Item1 (case7BoolAndTrue case7SourceBlock4KeysPart3Item2 (case7BoolAndTrue case7SourceBlock4KeysPart3Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart4Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry73.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry74.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry75.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry76.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry83.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry89.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry99.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry111.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart4Item0 : case7RowOk ((4,⟨1,1,1,1,1,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,1,1⟩) : ℕ × Case7RowKey) case7BEntry73 case7BEntryMem73
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart4Item0 : decide (((4,⟨1,1,1,1,1,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,1,1⟩) : ℕ × Case7RowKey) case7BEntry73 case7BEntryMem73 (by decide))
 
 theorem case7SourceBlock4RowsPart4Item1 : case7RowOk ((4,⟨1,1,1,1,2,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,2,1⟩) : ℕ × Case7RowKey) case7BEntry74 case7BEntryMem74
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart4Item1 : decide (((4,⟨1,1,1,1,2,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,2,1⟩) : ℕ × Case7RowKey) case7BEntry74 case7BEntryMem74 (by decide))
 
 theorem case7SourceBlock4RowsPart4Item2 : case7RowOk ((4,⟨1,1,1,1,3,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,3,1⟩) : ℕ × Case7RowKey) case7BEntry75 case7BEntryMem75
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart4Item2 : decide (((4,⟨1,1,1,1,3,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,3,1⟩) : ℕ × Case7RowKey) case7BEntry75 case7BEntryMem75 (by decide))
 
 theorem case7SourceBlock4RowsPart4Item3 : case7RowOk ((4,⟨1,1,1,1,4,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,4,1⟩) : ℕ × Case7RowKey) case7BEntry76 case7BEntryMem76
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart4Item3 : decide (((4,⟨1,1,1,1,4,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,4,1⟩) : ℕ × Case7RowKey) case7BEntry76 case7BEntryMem76 (by decide))
 
@@ -172,25 +182,25 @@ theorem case7SourceBlock4KeysPart4 :
 
 theorem case7SourceBlock4RowsPart5Item0 : case7RowOk ((4,⟨1,1,1,1,5,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,5,1⟩) : ℕ × Case7RowKey) case7BEntry83 case7BEntryMem83
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart5Item0 : decide (((4,⟨1,1,1,1,5,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,5,1⟩) : ℕ × Case7RowKey) case7BEntry83 case7BEntryMem83 (by decide))
 
 theorem case7SourceBlock4RowsPart5Item1 : case7RowOk ((4,⟨1,1,1,1,6,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,6,1⟩) : ℕ × Case7RowKey) case7BEntry89 case7BEntryMem89
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart5Item1 : decide (((4,⟨1,1,1,1,6,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,6,1⟩) : ℕ × Case7RowKey) case7BEntry89 case7BEntryMem89 (by decide))
 
 theorem case7SourceBlock4RowsPart5Item2 : case7RowOk ((4,⟨1,1,1,1,7,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,7,1⟩) : ℕ × Case7RowKey) case7BEntry99 case7BEntryMem99
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart5Item2 : decide (((4,⟨1,1,1,1,7,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,7,1⟩) : ℕ × Case7RowKey) case7BEntry99 case7BEntryMem99 (by decide))
 
 theorem case7SourceBlock4RowsPart5Item3 : case7RowOk ((4,⟨1,1,1,1,8,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,8,1⟩) : ℕ × Case7RowKey) case7BEntry111 case7BEntryMem111
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart4Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart5Item3 : decide (((4,⟨1,1,1,1,8,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,8,1⟩) : ℕ × Case7RowKey) case7BEntry111 case7BEntryMem111 (by decide))
 
@@ -202,27 +212,30 @@ theorem case7SourceBlock4KeysPart5 :
   change (decide (((4,⟨1,1,1,1,5,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,6,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,7,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,8,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart5Item0 (case7BoolAndTrue case7SourceBlock4KeysPart5Item1 (case7BoolAndTrue case7SourceBlock4KeysPart5Item2 (case7BoolAndTrue case7SourceBlock4KeysPart5Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart6Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry77.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry78.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry79.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry84.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry90.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry100.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry112.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry80.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart6Item0 : case7RowOk ((4,⟨1,1,1,1,0,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,2⟩) : ℕ × Case7RowKey) case7BEntry77 case7BEntryMem77
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart6Item0 : decide (((4,⟨1,1,1,1,0,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,2⟩) : ℕ × Case7RowKey) case7BEntry77 case7BEntryMem77 (by decide))
 
 theorem case7SourceBlock4RowsPart6Item1 : case7RowOk ((4,⟨1,1,1,1,1,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,1,2⟩) : ℕ × Case7RowKey) case7BEntry78 case7BEntryMem78
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart6Item1 : decide (((4,⟨1,1,1,1,1,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,1,2⟩) : ℕ × Case7RowKey) case7BEntry78 case7BEntryMem78 (by decide))
 
 theorem case7SourceBlock4RowsPart6Item2 : case7RowOk ((4,⟨1,1,1,1,2,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,2,2⟩) : ℕ × Case7RowKey) case7BEntry79 case7BEntryMem79
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart6Item2 : decide (((4,⟨1,1,1,1,2,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,2,2⟩) : ℕ × Case7RowKey) case7BEntry79 case7BEntryMem79 (by decide))
 
 theorem case7SourceBlock4RowsPart6Item3 : case7RowOk ((4,⟨1,1,1,1,3,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,3,2⟩) : ℕ × Case7RowKey) case7BEntry84 case7BEntryMem84
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart6Item3 : decide (((4,⟨1,1,1,1,3,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,3,2⟩) : ℕ × Case7RowKey) case7BEntry84 case7BEntryMem84 (by decide))
 
@@ -236,25 +249,25 @@ theorem case7SourceBlock4KeysPart6 :
 
 theorem case7SourceBlock4RowsPart7Item0 : case7RowOk ((4,⟨1,1,1,1,4,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,4,2⟩) : ℕ × Case7RowKey) case7BEntry90 case7BEntryMem90
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart7Item0 : decide (((4,⟨1,1,1,1,4,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,4,2⟩) : ℕ × Case7RowKey) case7BEntry90 case7BEntryMem90 (by decide))
 
 theorem case7SourceBlock4RowsPart7Item1 : case7RowOk ((4,⟨1,1,1,1,5,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,5,2⟩) : ℕ × Case7RowKey) case7BEntry100 case7BEntryMem100
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart7Item1 : decide (((4,⟨1,1,1,1,5,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,5,2⟩) : ℕ × Case7RowKey) case7BEntry100 case7BEntryMem100 (by decide))
 
 theorem case7SourceBlock4RowsPart7Item2 : case7RowOk ((4,⟨1,1,1,1,6,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,6,2⟩) : ℕ × Case7RowKey) case7BEntry112 case7BEntryMem112
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart7Item2 : decide (((4,⟨1,1,1,1,6,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,6,2⟩) : ℕ × Case7RowKey) case7BEntry112 case7BEntryMem112 (by decide))
 
 theorem case7SourceBlock4RowsPart7Item3 : case7RowOk ((4,⟨1,1,1,1,0,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,3⟩) : ℕ × Case7RowKey) case7BEntry80 case7BEntryMem80
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart6Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart7Item3 : decide (((4,⟨1,1,1,1,0,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,3⟩) : ℕ × Case7RowKey) case7BEntry80 case7BEntryMem80 (by decide))
 
@@ -266,27 +279,30 @@ theorem case7SourceBlock4KeysPart7 :
   change (decide (((4,⟨1,1,1,1,4,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,5,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,6,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,0,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart7Item0 (case7BoolAndTrue case7SourceBlock4KeysPart7Item1 (case7BoolAndTrue case7SourceBlock4KeysPart7Item2 (case7BoolAndTrue case7SourceBlock4KeysPart7Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart8Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry85.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry91.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry101.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry113.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry92.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry102.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry114.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry115.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart8Item0 : case7RowOk ((4,⟨1,1,1,1,1,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,1,3⟩) : ℕ × Case7RowKey) case7BEntry85 case7BEntryMem85
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart8Item0 : decide (((4,⟨1,1,1,1,1,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,1,3⟩) : ℕ × Case7RowKey) case7BEntry85 case7BEntryMem85 (by decide))
 
 theorem case7SourceBlock4RowsPart8Item1 : case7RowOk ((4,⟨1,1,1,1,2,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,2,3⟩) : ℕ × Case7RowKey) case7BEntry91 case7BEntryMem91
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart8Item1 : decide (((4,⟨1,1,1,1,2,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,2,3⟩) : ℕ × Case7RowKey) case7BEntry91 case7BEntryMem91 (by decide))
 
 theorem case7SourceBlock4RowsPart8Item2 : case7RowOk ((4,⟨1,1,1,1,3,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,3,3⟩) : ℕ × Case7RowKey) case7BEntry101 case7BEntryMem101
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart8Item2 : decide (((4,⟨1,1,1,1,3,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,3,3⟩) : ℕ × Case7RowKey) case7BEntry101 case7BEntryMem101 (by decide))
 
 theorem case7SourceBlock4RowsPart8Item3 : case7RowOk ((4,⟨1,1,1,1,4,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,4,3⟩) : ℕ × Case7RowKey) case7BEntry113 case7BEntryMem113
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart8Item3 : decide (((4,⟨1,1,1,1,4,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,4,3⟩) : ℕ × Case7RowKey) case7BEntry113 case7BEntryMem113 (by decide))
 
@@ -300,25 +316,25 @@ theorem case7SourceBlock4KeysPart8 :
 
 theorem case7SourceBlock4RowsPart9Item0 : case7RowOk ((4,⟨1,1,1,1,0,4⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,4⟩) : ℕ × Case7RowKey) case7BEntry92 case7BEntryMem92
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart9Item0 : decide (((4,⟨1,1,1,1,0,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,4⟩) : ℕ × Case7RowKey) case7BEntry92 case7BEntryMem92 (by decide))
 
 theorem case7SourceBlock4RowsPart9Item1 : case7RowOk ((4,⟨1,1,1,1,1,4⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,1,4⟩) : ℕ × Case7RowKey) case7BEntry102 case7BEntryMem102
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart9Item1 : decide (((4,⟨1,1,1,1,1,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,1,4⟩) : ℕ × Case7RowKey) case7BEntry102 case7BEntryMem102 (by decide))
 
 theorem case7SourceBlock4RowsPart9Item2 : case7RowOk ((4,⟨1,1,1,1,2,4⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,2,4⟩) : ℕ × Case7RowKey) case7BEntry114 case7BEntryMem114
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart9Item2 : decide (((4,⟨1,1,1,1,2,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,2,4⟩) : ℕ × Case7RowKey) case7BEntry114 case7BEntryMem114 (by decide))
 
 theorem case7SourceBlock4RowsPart9Item3 : case7RowOk ((4,⟨1,1,1,1,0,5⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,1,0,5⟩) : ℕ × Case7RowKey) case7BEntry115 case7BEntryMem115
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart8Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart9Item3 : decide (((4,⟨1,1,1,1,0,5⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,1,0,5⟩) : ℕ × Case7RowKey) case7BEntry115 case7BEntryMem115 (by decide))
 
@@ -330,27 +346,30 @@ theorem case7SourceBlock4KeysPart9 :
   change (decide (((4,⟨1,1,1,1,0,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,1,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,2,4⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,1,0,5⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart9Item0 (case7BoolAndTrue case7SourceBlock4KeysPart9Item1 (case7BoolAndTrue case7SourceBlock4KeysPart9Item2 (case7BoolAndTrue case7SourceBlock4KeysPart9Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart10Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry86.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry93.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry94.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry103.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry104.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry116.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry117.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry95.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart10Item0 : case7RowOk ((4,⟨1,1,1,2,0,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,0,0⟩) : ℕ × Case7RowKey) case7BEntry86 case7BEntryMem86
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart10Item0 : decide (((4,⟨1,1,1,2,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,0,0⟩) : ℕ × Case7RowKey) case7BEntry86 case7BEntryMem86 (by decide))
 
 theorem case7SourceBlock4RowsPart10Item1 : case7RowOk ((4,⟨1,1,1,2,1,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,1,0⟩) : ℕ × Case7RowKey) case7BEntry93 case7BEntryMem93
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart10Item1 : decide (((4,⟨1,1,1,2,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,1,0⟩) : ℕ × Case7RowKey) case7BEntry93 case7BEntryMem93 (by decide))
 
 theorem case7SourceBlock4RowsPart10Item2 : case7RowOk ((4,⟨1,1,1,2,2,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,2,0⟩) : ℕ × Case7RowKey) case7BEntry94 case7BEntryMem94
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart10Item2 : decide (((4,⟨1,1,1,2,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,2,0⟩) : ℕ × Case7RowKey) case7BEntry94 case7BEntryMem94 (by decide))
 
 theorem case7SourceBlock4RowsPart10Item3 : case7RowOk ((4,⟨1,1,1,2,3,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,3,0⟩) : ℕ × Case7RowKey) case7BEntry103 case7BEntryMem103
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart10Item3 : decide (((4,⟨1,1,1,2,3,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,3,0⟩) : ℕ × Case7RowKey) case7BEntry103 case7BEntryMem103 (by decide))
 
@@ -364,25 +383,25 @@ theorem case7SourceBlock4KeysPart10 :
 
 theorem case7SourceBlock4RowsPart11Item0 : case7RowOk ((4,⟨1,1,1,2,4,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,4,0⟩) : ℕ × Case7RowKey) case7BEntry104 case7BEntryMem104
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart11Item0 : decide (((4,⟨1,1,1,2,4,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,4,0⟩) : ℕ × Case7RowKey) case7BEntry104 case7BEntryMem104 (by decide))
 
 theorem case7SourceBlock4RowsPart11Item1 : case7RowOk ((4,⟨1,1,1,2,5,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,5,0⟩) : ℕ × Case7RowKey) case7BEntry116 case7BEntryMem116
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart11Item1 : decide (((4,⟨1,1,1,2,5,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,5,0⟩) : ℕ × Case7RowKey) case7BEntry116 case7BEntryMem116 (by decide))
 
 theorem case7SourceBlock4RowsPart11Item2 : case7RowOk ((4,⟨1,1,1,2,6,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,6,0⟩) : ℕ × Case7RowKey) case7BEntry117 case7BEntryMem117
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart11Item2 : decide (((4,⟨1,1,1,2,6,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,6,0⟩) : ℕ × Case7RowKey) case7BEntry117 case7BEntryMem117 (by decide))
 
 theorem case7SourceBlock4RowsPart11Item3 : case7RowOk ((4,⟨1,1,1,2,0,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,0,1⟩) : ℕ × Case7RowKey) case7BEntry95 case7BEntryMem95
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart10Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart11Item3 : decide (((4,⟨1,1,1,2,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,0,1⟩) : ℕ × Case7RowKey) case7BEntry95 case7BEntryMem95 (by decide))
 
@@ -394,27 +413,30 @@ theorem case7SourceBlock4KeysPart11 :
   change (decide (((4,⟨1,1,1,2,4,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,5,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,6,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart11Item0 (case7BoolAndTrue case7SourceBlock4KeysPart11Item1 (case7BoolAndTrue case7SourceBlock4KeysPart11Item2 (case7BoolAndTrue case7SourceBlock4KeysPart11Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart12Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry105.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry106.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry118.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry119.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry107.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry120.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry121.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry122.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart12Item0 : case7RowOk ((4,⟨1,1,1,2,1,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,1,1⟩) : ℕ × Case7RowKey) case7BEntry105 case7BEntryMem105
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart12Item0 : decide (((4,⟨1,1,1,2,1,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,1,1⟩) : ℕ × Case7RowKey) case7BEntry105 case7BEntryMem105 (by decide))
 
 theorem case7SourceBlock4RowsPart12Item1 : case7RowOk ((4,⟨1,1,1,2,2,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,2,1⟩) : ℕ × Case7RowKey) case7BEntry106 case7BEntryMem106
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart12Item1 : decide (((4,⟨1,1,1,2,2,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,2,1⟩) : ℕ × Case7RowKey) case7BEntry106 case7BEntryMem106 (by decide))
 
 theorem case7SourceBlock4RowsPart12Item2 : case7RowOk ((4,⟨1,1,1,2,3,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,3,1⟩) : ℕ × Case7RowKey) case7BEntry118 case7BEntryMem118
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart12Item2 : decide (((4,⟨1,1,1,2,3,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,3,1⟩) : ℕ × Case7RowKey) case7BEntry118 case7BEntryMem118 (by decide))
 
 theorem case7SourceBlock4RowsPart12Item3 : case7RowOk ((4,⟨1,1,1,2,4,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,4,1⟩) : ℕ × Case7RowKey) case7BEntry119 case7BEntryMem119
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart12Item3 : decide (((4,⟨1,1,1,2,4,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,4,1⟩) : ℕ × Case7RowKey) case7BEntry119 case7BEntryMem119 (by decide))
 
@@ -428,25 +450,25 @@ theorem case7SourceBlock4KeysPart12 :
 
 theorem case7SourceBlock4RowsPart13Item0 : case7RowOk ((4,⟨1,1,1,2,0,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,0,2⟩) : ℕ × Case7RowKey) case7BEntry107 case7BEntryMem107
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart13Item0 : decide (((4,⟨1,1,1,2,0,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,0,2⟩) : ℕ × Case7RowKey) case7BEntry107 case7BEntryMem107 (by decide))
 
 theorem case7SourceBlock4RowsPart13Item1 : case7RowOk ((4,⟨1,1,1,2,1,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,1,2⟩) : ℕ × Case7RowKey) case7BEntry120 case7BEntryMem120
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart13Item1 : decide (((4,⟨1,1,1,2,1,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,1,2⟩) : ℕ × Case7RowKey) case7BEntry120 case7BEntryMem120 (by decide))
 
 theorem case7SourceBlock4RowsPart13Item2 : case7RowOk ((4,⟨1,1,1,2,2,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,2,2⟩) : ℕ × Case7RowKey) case7BEntry121 case7BEntryMem121
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart13Item2 : decide (((4,⟨1,1,1,2,2,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,2,2⟩) : ℕ × Case7RowKey) case7BEntry121 case7BEntryMem121 (by decide))
 
 theorem case7SourceBlock4RowsPart13Item3 : case7RowOk ((4,⟨1,1,1,2,0,3⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,2,0,3⟩) : ℕ × Case7RowKey) case7BEntry122 case7BEntryMem122
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart12Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart13Item3 : decide (((4,⟨1,1,1,2,0,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,2,0,3⟩) : ℕ × Case7RowKey) case7BEntry122 case7BEntryMem122 (by decide))
 
@@ -458,27 +480,30 @@ theorem case7SourceBlock4KeysPart13 :
   change (decide (((4,⟨1,1,1,2,0,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,1,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,2,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,1,2,0,3⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart13Item0 (case7BoolAndTrue case7SourceBlock4KeysPart13Item1 (case7BoolAndTrue case7SourceBlock4KeysPart13Item2 (case7BoolAndTrue case7SourceBlock4KeysPart13Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart14Item0_batch :
+    ((((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry123.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry124.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry125.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry126.2))) && (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry81.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry87.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry96.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry108.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart14Item0 : case7RowOk ((4,⟨1,1,1,3,0,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,3,0,0⟩) : ℕ × Case7RowKey) case7BEntry123 case7BEntryMem123
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).1).1).1)
 theorem case7SourceBlock4KeysPart14Item0 : decide (((4,⟨1,1,1,3,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,3,0,0⟩) : ℕ × Case7RowKey) case7BEntry123 case7BEntryMem123 (by decide))
 
 theorem case7SourceBlock4RowsPart14Item1 : case7RowOk ((4,⟨1,1,1,3,1,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,3,1,0⟩) : ℕ × Case7RowKey) case7BEntry124 case7BEntryMem124
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).1).1).2)
 theorem case7SourceBlock4KeysPart14Item1 : decide (((4,⟨1,1,1,3,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,3,1,0⟩) : ℕ × Case7RowKey) case7BEntry124 case7BEntryMem124 (by decide))
 
 theorem case7SourceBlock4RowsPart14Item2 : case7RowOk ((4,⟨1,1,1,3,2,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,3,2,0⟩) : ℕ × Case7RowKey) case7BEntry125 case7BEntryMem125
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).1).2).1)
 theorem case7SourceBlock4KeysPart14Item2 : decide (((4,⟨1,1,1,3,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,3,2,0⟩) : ℕ × Case7RowKey) case7BEntry125 case7BEntryMem125 (by decide))
 
 theorem case7SourceBlock4RowsPart14Item3 : case7RowOk ((4,⟨1,1,1,3,0,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,1,3,0,1⟩) : ℕ × Case7RowKey) case7BEntry126 case7BEntryMem126
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).1).2).2)
 theorem case7SourceBlock4KeysPart14Item3 : decide (((4,⟨1,1,1,3,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,1,3,0,1⟩) : ℕ × Case7RowKey) case7BEntry126 case7BEntryMem126 (by decide))
 
@@ -492,25 +517,25 @@ theorem case7SourceBlock4KeysPart14 :
 
 theorem case7SourceBlock4RowsPart15Item0 : case7RowOk ((4,⟨1,1,2,1,0,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry81 case7BEntryMem81
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).2).1).1)
 theorem case7SourceBlock4KeysPart15Item0 : decide (((4,⟨1,1,2,1,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,0,0⟩) : ℕ × Case7RowKey) case7BEntry81 case7BEntryMem81 (by decide))
 
 theorem case7SourceBlock4RowsPart15Item1 : case7RowOk ((4,⟨1,1,2,1,1,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry87 case7BEntryMem87
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).2).1).2)
 theorem case7SourceBlock4KeysPart15Item1 : decide (((4,⟨1,1,2,1,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,1,0⟩) : ℕ × Case7RowKey) case7BEntry87 case7BEntryMem87 (by decide))
 
 theorem case7SourceBlock4RowsPart15Item2 : case7RowOk ((4,⟨1,1,2,1,2,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry96 case7BEntryMem96
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart15Item2 : decide (((4,⟨1,1,2,1,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,2,0⟩) : ℕ × Case7RowKey) case7BEntry96 case7BEntryMem96 (by decide))
 
 theorem case7SourceBlock4RowsPart15Item3 : case7RowOk ((4,⟨1,1,2,1,3,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,3,0⟩) : ℕ × Case7RowKey) case7BEntry108 case7BEntryMem108
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart14Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart15Item3 : decide (((4,⟨1,1,2,1,3,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,3,0⟩) : ℕ × Case7RowKey) case7BEntry108 case7BEntryMem108 (by decide))
 
@@ -522,27 +547,30 @@ theorem case7SourceBlock4KeysPart15 :
   change (decide (((4,⟨1,1,2,1,0,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,2,1,1,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,2,1,2,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && (decide (((4,⟨1,1,2,1,3,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) && true)))) = true
   exact (case7BoolAndTrue case7SourceBlock4KeysPart15Item0 (case7BoolAndTrue case7SourceBlock4KeysPart15Item1 (case7BoolAndTrue case7SourceBlock4KeysPart15Item2 (case7BoolAndTrue case7SourceBlock4KeysPart15Item3 rfl))))
 
+private theorem case7SourceBlock4RowsPart16Item0_batch :
+    (((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry127.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry97.2)) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry109.2) && ((sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry128.2) && (sparseRow (case7LookupBlock case7BlockCache 4) case7BEntry129.2)))) = true := by decide +kernel
+
 theorem case7SourceBlock4RowsPart16Item0 : case7RowOk ((4,⟨1,1,2,1,4,0⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,4,0⟩) : ℕ × Case7RowKey) case7BEntry127 case7BEntryMem127
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart16Item0_batch).1).1)
 theorem case7SourceBlock4KeysPart16Item0 : decide (((4,⟨1,1,2,1,4,0⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,4,0⟩) : ℕ × Case7RowKey) case7BEntry127 case7BEntryMem127 (by decide))
 
 theorem case7SourceBlock4RowsPart16Item1 : case7RowOk ((4,⟨1,1,2,1,0,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry97 case7BEntryMem97
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart16Item0_batch).1).2)
 theorem case7SourceBlock4KeysPart16Item1 : decide (((4,⟨1,1,2,1,0,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,0,1⟩) : ℕ × Case7RowKey) case7BEntry97 case7BEntryMem97 (by decide))
 
 theorem case7SourceBlock4RowsPart16Item2 : case7RowOk ((4,⟨1,1,2,1,1,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,1,1⟩) : ℕ × Case7RowKey) case7BEntry109 case7BEntryMem109
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart16Item0_batch).2).1)
 theorem case7SourceBlock4KeysPart16Item2 : decide (((4,⟨1,1,2,1,1,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,1,1⟩) : ℕ × Case7RowKey) case7BEntry109 case7BEntryMem109 (by decide))
 
 theorem case7SourceBlock4RowsPart16Item3 : case7RowOk ((4,⟨1,1,2,1,2,1⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,2,1⟩) : ℕ × Case7RowKey) case7BEntry128 case7BEntryMem128
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart16Item0_batch).2).2).1)
 theorem case7SourceBlock4KeysPart16Item3 : decide (((4,⟨1,1,2,1,2,1⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,2,1⟩) : ℕ × Case7RowKey) case7BEntry128 case7BEntryMem128 (by decide))
 
@@ -556,7 +584,7 @@ theorem case7SourceBlock4KeysPart16 :
 
 theorem case7SourceBlock4RowsPart17Item0 : case7RowOk ((4,⟨1,1,2,1,0,2⟩) : ℕ × Case7RowKey) = true :=
   case7RowOK_of_entry ((4,⟨1,1,2,1,0,2⟩) : ℕ × Case7RowKey) case7BEntry129 case7BEntryMem129
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case7SourceBlock4RowsPart16Item0_batch).2).2).2)
 theorem case7SourceBlock4KeysPart17Item0 : decide (((4,⟨1,1,2,1,0,2⟩) : ℕ × Case7RowKey).2 ∈ case7BTable.map Prod.fst) = true :=
   decide_eq_true (case7RowKeyMem_of_entry ((4,⟨1,1,2,1,0,2⟩) : ℕ × Case7RowKey) case7BEntry129 case7BEntryMem129 (by decide))
 

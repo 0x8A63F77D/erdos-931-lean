@@ -5,8 +5,11 @@ public import Erdos931.FourThree.Case3.Core.FourThreeCase3PortBJoin
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem case3PortValue126_0_0_batch :
+    (sparseRow (case3LookupBlock case3BlockCache 126) case3BEntry138.2) = true := by decide +kernel
+
 theorem case3PortValue126_0_0 : case3RowOk ((126,⟨3,0,1,1,0,0⟩) : ℕ × Case3RowKey) = true :=
-  case3PortEval 126 case3BEntry138 case3PortBLookup138 (by decide +kernel)
+  case3PortEval 126 case3BEntry138 case3PortBLookup138 (decide_eq_true (sparseRow_zero case3PortValue126_0_0_batch))
 #print axioms case3PortValue126_0_0
 
 theorem case3PortKey126_0_0 : decide (((126,⟨3,0,1,1,0,0⟩) : ℕ × Case3RowKey).2 ∈ case3BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case3PortBMem138)
@@ -71,11 +74,11 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3PortValue131_0_0 : case3RowOk ((131,⟨3,1,1,1,0,0⟩) : ℕ × Case3RowKey) = true := by
-  unfold case3RowOk case3RowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,0,0⟩ : Case3RowKey) = case3BEntry207.1 from rfl, case3PortBLookup207]
-  decide +kernel
+private theorem case3PortValue131_0_0_batch :
+    (sparseRow (case3LookupBlock case3BlockCache 131) case3BEntry207.2) = true := by decide +kernel
+
+theorem case3PortValue131_0_0 : case3RowOk ((131,⟨3,1,1,1,0,0⟩) : ℕ × Case3RowKey) = true :=
+  case3PortEval 131 case3BEntry207 case3PortBLookup207 (decide_eq_true (sparseRow_zero case3PortValue131_0_0_batch))
 #print axioms case3PortValue131_0_0
 
 theorem case3PortKey131_0_0 : decide (((131,⟨3,1,1,1,0,0⟩) : ℕ × Case3RowKey).2 ∈ case3BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case3PortBMem207)

@@ -62,4 +62,32 @@ def case6BKeyBatch (k : ℕ) : List Case6RowKey :=
 def case6BKeyBatchNodup (k : ℕ) : Bool :=
   decide (case6BKeyBatch k).Nodup
 
+
+def case6BoundedRows (bi : ℕ) : List (ℕ × Case6RowKey) :=
+  let p := case6BlockParam bi
+  let i := p.1
+  let r := p.2.1
+  let m := p.2.2
+  ([true, false] : List Bool).flatMap fun mid =>
+    (List.range 3).flatMap fun x =>
+      (List.range 5).flatMap fun y =>
+        boundedBlockRows ((i = 1 ∨ i = 3) ∧ r < 10 ∧ m < 5 ∧ 0 < x ∧ 0 < y ∧ Nat.gcd x y = 1)
+          5 10 19 (fun f => 2 * f + (6 + r) * x + (3 + (if mid then 2 * m + 0 else 4 - m)) * y)
+          (fun f c => (case6BlockIndex i r m,
+            ⟨i, case6Branch mid, x, y, c, f⟩))
+
+theorem case6BoundedRows_eq (bi : ℕ) : case6GenRowsBlock bi = case6BoundedRows bi := by
+  simp only [case6GenRowsBlock, case6BoundedRows, boundedBlockRows_eq, case6IsRow, and_assoc, Nat.add_assoc]
+
+theorem case6BoundedRows_check (bi : ℕ)
+    (h : decide (case6ActualRowsBlock bi = case6BoundedRows bi) = true) :
+    case6RangeCheck case6RowBlockCheck bi 1 = true := by
+  change (case6RowBlockCheck bi && true) = true
+  rw [Bool.and_true]
+  unfold case6RowBlockCheck
+  rw [case6BoundedRows_eq]
+  exact h
+
+#print axioms case6BoundedRows_check
+
 end Conjectures.Erdos.P931.FourThree

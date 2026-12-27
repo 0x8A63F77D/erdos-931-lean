@@ -23,6 +23,9 @@ The exact characteristic-zero tied-sum zero is still a distinct
 geometric hypothesis, to be proved by the tied divisor argument.
 -/
 namespace Conjectures.Erdos.P931.IntegerKernelLift
+
+theorem prime1009 : Nat.Prime 1009 := by decide +kernel
+
 open Polynomial ProjectiveTransport IntegerProjectiveLeadingTest
 open Matrix
 open scoped BigOperators Matrix
@@ -277,3 +280,4 @@ end Conjectures.Erdos.P931.IntegerKernelLift
 #print axioms Conjectures.Erdos.P931.IntegerKernelLift.homogeneousTopLinear_smul
 #print axioms Conjectures.Erdos.P931.IntegerKernelLift.all_mod_kernel_top_zero
 #print axioms Conjectures.Erdos.P931.IntegerKernelLift.actual_projective_all_kernel_test_input
+#print axioms Conjectures.Erdos.P931.IntegerKernelLift.prime1009

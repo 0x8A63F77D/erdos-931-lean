@@ -6,85 +6,88 @@ public import Erdos931.FourThree.Case6.Core.FourThreeCase6AllBlockCore
 namespace Conjectures.Erdos.P931.FourThree
 
 
+private theorem case6Block96FastCheck : case6BlockOk 96 = true :=
+  case6FastBlock_sound 96 (by decide +kernel)
+
 theorem case6Block96CoordChunk0 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 0 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 0 4 = true :=
+  case6Coordinates_of_block 96 0 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk1 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 4 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 4 4 = true :=
+  case6Coordinates_of_block 96 4 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk2 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 8 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 8 4 = true :=
+  case6Coordinates_of_block 96 8 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk3 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 12 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 12 4 = true :=
+  case6Coordinates_of_block 96 12 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk4 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 16 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 16 4 = true :=
+  case6Coordinates_of_block 96 16 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk5 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 20 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 20 4 = true :=
+  case6Coordinates_of_block 96 20 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk6 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 24 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 24 4 = true :=
+  case6Coordinates_of_block 96 24 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk7 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 28 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 28 4 = true :=
+  case6Coordinates_of_block 96 28 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk8 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 32 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 32 4 = true :=
+  case6Coordinates_of_block 96 32 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk9 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 36 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 36 4 = true :=
+  case6Coordinates_of_block 96 36 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk10 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 40 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 40 4 = true :=
+  case6Coordinates_of_block 96 40 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk11 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 44 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 44 4 = true :=
+  case6Coordinates_of_block 96 44 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk12 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 48 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 48 4 = true :=
+  case6Coordinates_of_block 96 48 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk13 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 52 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 52 4 = true :=
+  case6Coordinates_of_block 96 52 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk14 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 56 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 56 4 = true :=
+  case6Coordinates_of_block 96 56 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk15 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 60 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 60 4 = true :=
+  case6Coordinates_of_block 96 60 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk16 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 64 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 64 4 = true :=
+  case6Coordinates_of_block 96 64 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk17 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 68 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 68 4 = true :=
+  case6Coordinates_of_block 96 68 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk18 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 72 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 72 4 = true :=
+  case6Coordinates_of_block 96 72 4 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordChunk19 :
-    case6RangeCheck (case6BlockCoordinateOK 96) 76 1 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 96) 76 1 = true :=
+  case6Coordinates_of_block 96 76 1 case6Block96FastCheck (by decide)
 
 theorem case6Block96CoordinatesPrefix8 :
     case6RangeCheck (case6BlockCoordinateOK 96) 0 8 = true :=
@@ -173,85 +176,88 @@ end Conjectures.Erdos.P931.FourThree
 namespace Conjectures.Erdos.P931.FourThree
 
 
+private theorem case6Block97FastCheck : case6BlockOk 97 = true :=
+  case6FastBlock_sound 97 (by decide +kernel)
+
 theorem case6Block97CoordChunk0 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 0 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 0 4 = true :=
+  case6Coordinates_of_block 97 0 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk1 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 4 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 4 4 = true :=
+  case6Coordinates_of_block 97 4 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk2 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 8 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 8 4 = true :=
+  case6Coordinates_of_block 97 8 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk3 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 12 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 12 4 = true :=
+  case6Coordinates_of_block 97 12 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk4 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 16 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 16 4 = true :=
+  case6Coordinates_of_block 97 16 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk5 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 20 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 20 4 = true :=
+  case6Coordinates_of_block 97 20 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk6 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 24 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 24 4 = true :=
+  case6Coordinates_of_block 97 24 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk7 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 28 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 28 4 = true :=
+  case6Coordinates_of_block 97 28 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk8 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 32 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 32 4 = true :=
+  case6Coordinates_of_block 97 32 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk9 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 36 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 36 4 = true :=
+  case6Coordinates_of_block 97 36 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk10 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 40 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 40 4 = true :=
+  case6Coordinates_of_block 97 40 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk11 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 44 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 44 4 = true :=
+  case6Coordinates_of_block 97 44 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk12 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 48 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 48 4 = true :=
+  case6Coordinates_of_block 97 48 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk13 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 52 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 52 4 = true :=
+  case6Coordinates_of_block 97 52 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk14 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 56 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 56 4 = true :=
+  case6Coordinates_of_block 97 56 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk15 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 60 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 60 4 = true :=
+  case6Coordinates_of_block 97 60 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk16 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 64 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 64 4 = true :=
+  case6Coordinates_of_block 97 64 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk17 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 68 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 68 4 = true :=
+  case6Coordinates_of_block 97 68 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk18 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 72 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 72 4 = true :=
+  case6Coordinates_of_block 97 72 4 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordChunk19 :
-    case6RangeCheck (case6BlockCoordinateOK 97) 76 1 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 97) 76 1 = true :=
+  case6Coordinates_of_block 97 76 1 case6Block97FastCheck (by decide)
 
 theorem case6Block97CoordinatesPrefix8 :
     case6RangeCheck (case6BlockCoordinateOK 97) 0 8 = true :=
@@ -340,85 +346,88 @@ end Conjectures.Erdos.P931.FourThree
 namespace Conjectures.Erdos.P931.FourThree
 
 
+private theorem case6Block98FastCheck : case6BlockOk 98 = true :=
+  case6FastBlock_sound 98 (by decide +kernel)
+
 theorem case6Block98CoordChunk0 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 0 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 0 4 = true :=
+  case6Coordinates_of_block 98 0 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk1 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 4 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 4 4 = true :=
+  case6Coordinates_of_block 98 4 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk2 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 8 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 8 4 = true :=
+  case6Coordinates_of_block 98 8 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk3 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 12 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 12 4 = true :=
+  case6Coordinates_of_block 98 12 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk4 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 16 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 16 4 = true :=
+  case6Coordinates_of_block 98 16 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk5 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 20 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 20 4 = true :=
+  case6Coordinates_of_block 98 20 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk6 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 24 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 24 4 = true :=
+  case6Coordinates_of_block 98 24 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk7 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 28 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 28 4 = true :=
+  case6Coordinates_of_block 98 28 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk8 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 32 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 32 4 = true :=
+  case6Coordinates_of_block 98 32 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk9 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 36 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 36 4 = true :=
+  case6Coordinates_of_block 98 36 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk10 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 40 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 40 4 = true :=
+  case6Coordinates_of_block 98 40 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk11 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 44 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 44 4 = true :=
+  case6Coordinates_of_block 98 44 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk12 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 48 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 48 4 = true :=
+  case6Coordinates_of_block 98 48 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk13 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 52 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 52 4 = true :=
+  case6Coordinates_of_block 98 52 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk14 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 56 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 56 4 = true :=
+  case6Coordinates_of_block 98 56 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk15 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 60 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 60 4 = true :=
+  case6Coordinates_of_block 98 60 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk16 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 64 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 64 4 = true :=
+  case6Coordinates_of_block 98 64 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk17 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 68 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 68 4 = true :=
+  case6Coordinates_of_block 98 68 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk18 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 72 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 72 4 = true :=
+  case6Coordinates_of_block 98 72 4 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordChunk19 :
-    case6RangeCheck (case6BlockCoordinateOK 98) 76 1 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 98) 76 1 = true :=
+  case6Coordinates_of_block 98 76 1 case6Block98FastCheck (by decide)
 
 theorem case6Block98CoordinatesPrefix8 :
     case6RangeCheck (case6BlockCoordinateOK 98) 0 8 = true :=
@@ -507,85 +516,88 @@ end Conjectures.Erdos.P931.FourThree
 namespace Conjectures.Erdos.P931.FourThree
 
 
+private theorem case6Block99FastCheck : case6BlockOk 99 = true :=
+  case6FastBlock_sound 99 (by decide +kernel)
+
 theorem case6Block99CoordChunk0 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 0 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 0 4 = true :=
+  case6Coordinates_of_block 99 0 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk1 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 4 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 4 4 = true :=
+  case6Coordinates_of_block 99 4 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk2 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 8 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 8 4 = true :=
+  case6Coordinates_of_block 99 8 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk3 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 12 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 12 4 = true :=
+  case6Coordinates_of_block 99 12 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk4 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 16 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 16 4 = true :=
+  case6Coordinates_of_block 99 16 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk5 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 20 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 20 4 = true :=
+  case6Coordinates_of_block 99 20 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk6 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 24 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 24 4 = true :=
+  case6Coordinates_of_block 99 24 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk7 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 28 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 28 4 = true :=
+  case6Coordinates_of_block 99 28 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk8 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 32 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 32 4 = true :=
+  case6Coordinates_of_block 99 32 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk9 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 36 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 36 4 = true :=
+  case6Coordinates_of_block 99 36 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk10 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 40 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 40 4 = true :=
+  case6Coordinates_of_block 99 40 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk11 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 44 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 44 4 = true :=
+  case6Coordinates_of_block 99 44 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk12 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 48 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 48 4 = true :=
+  case6Coordinates_of_block 99 48 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk13 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 52 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 52 4 = true :=
+  case6Coordinates_of_block 99 52 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk14 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 56 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 56 4 = true :=
+  case6Coordinates_of_block 99 56 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk15 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 60 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 60 4 = true :=
+  case6Coordinates_of_block 99 60 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk16 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 64 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 64 4 = true :=
+  case6Coordinates_of_block 99 64 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk17 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 68 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 68 4 = true :=
+  case6Coordinates_of_block 99 68 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk18 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 72 4 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 72 4 = true :=
+  case6Coordinates_of_block 99 72 4 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordChunk19 :
-    case6RangeCheck (case6BlockCoordinateOK 99) 76 1 = true := by
-  decide +kernel
+    case6RangeCheck (case6BlockCoordinateOK 99) 76 1 = true :=
+  case6Coordinates_of_block 99 76 1 case6Block99FastCheck (by decide)
 
 theorem case6Block99CoordinatesPrefix8 :
     case6RangeCheck (case6BlockCoordinateOK 99) 0 8 = true :=

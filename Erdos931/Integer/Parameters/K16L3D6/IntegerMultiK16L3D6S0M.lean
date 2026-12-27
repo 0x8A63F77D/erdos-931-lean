@@ -17,7 +17,7 @@ open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernel
 open IntegerOrdinarySmallChecks IntegerFastChecks IntegerMultiChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 def lRowsCombined : List (List (Nat × Nat)) := (List.range 152).map fun i =>
   if i < 102 then

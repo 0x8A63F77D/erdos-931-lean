@@ -71,4 +71,30 @@ def firstBKeyBatch (k : ℕ) : List FirstRowKey :=
 def firstBKeyBatchNodup (k : ℕ) : Bool :=
   decide (firstBKeyBatch k).Nodup
 
+
+def firstBoundedRows (bi : ℕ) : List (ℕ × FirstRowKey) :=
+  let p := firstBlockParam bi
+  let i := p.1
+  let r := p.2.1
+  let m := p.2.2
+  ([true, false] : List Bool).flatMap fun mid =>
+    (List.range 6).flatMap fun x =>
+      (List.range 4).flatMap fun y =>
+        boundedBlockRows ((i = 1 ∨ i = 3) ∧ r < 9 ∧ m < 7 ∧ 0 < x ∧ 0 < y ∧ Nat.gcd x y = 1)
+          5 9 15 (fun f => 2 * f + (2 + r) * x + (4 + (if mid then 2 * m + 1 else 6 - m)) * y)
+          (fun f c => (firstBlockIndex i r m,
+            ⟨i, firstBranch mid, x, y, c, f⟩))
+
+theorem firstBoundedRows_eq (bi : ℕ) : firstGenRowsBlock bi = firstBoundedRows bi := by
+  simp only [firstGenRowsBlock, firstBoundedRows, boundedBlockRows_eq, firstIsRow, and_assoc, Nat.add_assoc]
+
+theorem firstBoundedRows_check (bi : ℕ) {xs : List (ℕ × FirstRowKey)}
+    (e : firstRowBlockSlice bi = xs)
+    (h : decide (xs = firstBoundedRows bi) = true) : firstRowBlockCheck bi = true := by
+  unfold firstRowBlockCheck
+  rw [e, firstBoundedRows_eq]
+  exact h
+
+#print axioms firstBoundedRows_check
+
 end Conjectures.Erdos.P931.FourThree

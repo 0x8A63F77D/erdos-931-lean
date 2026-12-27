@@ -39,4 +39,23 @@ theorem case6BlockOK_of_coords (bi : ℕ)
     exact hc.trans hraw.symm
 
 #print axioms case6BlockOK_of_coords
+
+theorem case6Coordinates_of_block (bi start count : ℕ) (h : case6BlockOk bi = true)
+    (bound : start + count ≤ 77) :
+    case6RangeCheck (case6BlockCoordinateOK bi) start count = true := by
+  let p := case6BlockParam bi
+  have eq : case6LookupBlock case6BlockCache bi = case6RawBlock p.1 p.2.1 p.2.2 := of_decide_eq_true h
+  apply List.all_eq_true.mpr
+  intro j hj
+  have lt : start + j < case6Groups.length := by
+    rw [case6GroupsLength]
+    exact lt_of_lt_of_le (Nat.add_lt_add_left (List.mem_range.mp hj) start) bound
+  change decide ((case6LookupBlock case6BlockCache bi).getD (start+j) 0 =
+    case6GroupBlock p.1 p.2.1 p.2.2 (case6Groups.getD (start+j) ⟨0,0,[]⟩)) = true
+  apply decide_eq_true
+  rw [eq]
+  exact case6RawBlock_getD_nat p.1 p.2.1 p.2.2 (start+j) lt
+
+#print axioms case6Coordinates_of_block
+
 end Conjectures.Erdos.P931.FourThree

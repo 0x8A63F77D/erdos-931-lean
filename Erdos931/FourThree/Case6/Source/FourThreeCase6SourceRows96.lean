@@ -8,7 +8,8 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock96Enum :
-    case6RangeCheck case6RowBlockCheck 96 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 96 1 = true :=
+  case6BoundedRows_check 96 (by decide +kernel)
 
 theorem case6SourceBlock96RowsPart0 : case6RowsForBlock96Part0.all case6RowOk = true := by simp [case6RowsForBlock96Part0]
 theorem case6SourceBlock96KeysPart0 :
@@ -33,7 +34,8 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock97Enum :
-    case6RangeCheck case6RowBlockCheck 97 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 97 1 = true :=
+  case6BoundedRows_check 97 (by decide +kernel)
 
 theorem case6SourceBlock97RowsPart0 : case6RowsForBlock97Part0.all case6RowOk = true := by simp [case6RowsForBlock97Part0]
 theorem case6SourceBlock97KeysPart0 :
@@ -58,7 +60,8 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock98Enum :
-    case6RangeCheck case6RowBlockCheck 98 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 98 1 = true :=
+  case6BoundedRows_check 98 (by decide +kernel)
 
 theorem case6SourceBlock98RowsPart0 : case6RowsForBlock98Part0.all case6RowOk = true := by simp [case6RowsForBlock98Part0]
 theorem case6SourceBlock98KeysPart0 :
@@ -83,11 +86,15 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock99Enum :
-    case6RangeCheck case6RowBlockCheck 99 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 99 1 = true :=
+  case6BoundedRows_check 99 (by decide +kernel)
+
+private theorem case6SourceBlock99RowsPart0Item0_batch :
+    (sparseRow (case6LookupBlock case6BlockCache 99) case6BEntry177.2) = true := by decide +kernel
 
 theorem case6SourceBlock99RowsPart0Item0 : case6RowOk ((99,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((99,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero case6SourceBlock99RowsPart0Item0_batch)
 theorem case6SourceBlock99KeysPart0Item0 : decide (((99,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((99,⟨3,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry177 case6BEntryMem177 (by decide))
 

@@ -62,4 +62,32 @@ def case4BKeyBatch (k : ℕ) : List Case4RowKey :=
 def case4BKeyBatchNodup (k : ℕ) : Bool :=
   decide (case4BKeyBatch k).Nodup
 
+
+def case4BoundedRows (bi : ℕ) : List (ℕ × Case4RowKey) :=
+  let p := case4BlockParam bi
+  let i := p.1
+  let r := p.2.1
+  let m := p.2.2
+  ([true, false] : List Bool).flatMap fun mid =>
+    (List.range 4).flatMap fun x =>
+      (List.range 4).flatMap fun y =>
+        boundedBlockRows ((i = 1 ∨ i = 3) ∧ r < 12 ∧ m < 6 ∧ 0 < x ∧ 0 < y ∧ Nat.gcd x y = 1)
+          6 12 21 (fun f => 2 * f + (5 + r) * x + (4 + (if mid then 2 * m + 1 else 5 - m)) * y)
+          (fun f c => (case4BlockIndex i r m,
+            ⟨i, case4Branch mid, x, y, c, f⟩))
+
+theorem case4BoundedRows_eq (bi : ℕ) : case4GenRowsBlock bi = case4BoundedRows bi := by
+  simp only [case4GenRowsBlock, case4BoundedRows, boundedBlockRows_eq, case4IsRow, and_assoc, Nat.add_assoc]
+
+theorem case4BoundedRows_check (bi : ℕ)
+    (h : decide (case4ActualRowsBlock bi = case4BoundedRows bi) = true) :
+    case4RangeCheck case4RowBlockCheck bi 1 = true := by
+  change (case4RowBlockCheck bi && true) = true
+  rw [Bool.and_true]
+  unfold case4RowBlockCheck
+  rw [case4BoundedRows_eq]
+  exact h
+
+#print axioms case4BoundedRows_check
+
 end Conjectures.Erdos.P931.FourThree

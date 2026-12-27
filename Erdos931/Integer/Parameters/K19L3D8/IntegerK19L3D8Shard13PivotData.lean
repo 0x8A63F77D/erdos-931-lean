@@ -9,7 +9,7 @@ open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernel
 open IntegerFastChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 local instance : NeZero 1009 := ⟨by decide⟩
 
 theorem exactCover_ok : homogeneousCoverCheck 19 3 2 1 cols rowMatrix comb=true := by

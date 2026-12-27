@@ -9,6 +9,28 @@ BASE = '39b8982bf9e5ee37fb534ca0e59d4d1323b40332'
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 
+# New general lemmas and changes made outside the generators.
+INTEGER = Path('Erdos931/Integer')
+NEW = {INTEGER / f for f in (
+    'IntegerLUFast.lean', 'IntegerDense.lean', 'IntegerShardCover.lean',
+    'Ordinary/IntegerOrdinaryProducts.lean', 'IntegerMultiProducts.lean',
+    'Ordinary/IntegerOrdinaryCover.lean',
+)}
+MANUAL = {INTEGER / f for f in (
+    'IntegerFastChecks.lean', 'IntegerMultiChecks.lean', 'IntegerKernelLift.lean',
+)}
+
+
+def generate(work):
+    for name in (
+        'group', 'grid', 'port', 'jet', 'jetfold', 'lu', 'five', 'ranges',
+        'thirty', 'cache30', 'factors', 'tables', 'ordinary',
+        'fourrows', 'fourblocks', 'fourenum', 'shards', 'shardcover', 'products', 'cover', 'multi', 'prime',
+    ):
+        args = [work, work] if name in ('five', 'ranges', 'thirty', 'cache30') else [work]
+        sp.run([sys.executable, HERE / (name + '.py'), *args], check=True)
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
@@ -16,22 +38,15 @@ def main():
                       stdout=sp.PIPE) as p:
             sp.run(['tar', '-x', '-C', tmp], stdin=p.stdout, check=True)
         assert p.returncode == 0
-        for name, args in [('group', [work]), ('grid', [work]), ('port', [work]), ('jet', [work]),
-                           ('jetfold', [work]), ('lu', [work]),
-                           ('five', [work, work]), ('ranges', [work, work]),
-                           ('thirty', [work, work]), ('cache30', [work, work]),
-                           ('factors', [work]), ('tables', [work]), ('ordinary', [work])]:
-            sp.run([sys.executable, HERE / (name + '.py'), *args], check=True)
+        generate(work)
         def sources(tree):
             return {p.relative_to(tree) for p in (tree/'Erdos931').rglob('*.lean')}
         paths = sources(work)
-        new = {Path('Erdos931/Integer') / f for f in ('IntegerLUFast.lean', 'IntegerDense.lean')}
-        assert paths | new == sources(ROOT)
+        assert paths.isdisjoint(NEW) and paths | NEW == sources(ROOT)
         paths.add(Path('verification/groups.tsv'))
-        manual = {Path('Erdos931/Integer') / f for f in ('IntegerFastChecks.lean', 'IntegerMultiChecks.lean')}
-        for path in sorted(paths - manual):
+        for path in sorted(paths - MANUAL):
             assert (work/path).read_bytes() == (ROOT/path).read_bytes(), path
-        print('Generated changes reproduced. Inspect separately with git diff', BASE, '--', *sorted(manual | new))
+        print('Generated changes reproduced. Inspect separately with git diff', BASE, '--', *sorted(MANUAL | NEW))
         sp.run(['git','diff','--exit-code',BASE,'--','OAI','Challenge.lean','Erdos931.lean',
                 '.github','lakefile.toml','lean-toolchain','lake-manifest.json',
                 'comparator.json','formalization.yaml','NOTICE','LICENSE'],cwd=ROOT,check=True)

@@ -8,29 +8,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case5SourceBlock84Enum :
-    case5RangeCheck case5RowBlockCheck 84 1 = true := by decide +kernel
+    case5RangeCheck case5RowBlockCheck 84 1 = true :=
+  case5BoundedRows_check 84 (by decide +kernel)
+
+private theorem case5SourceBlock84RowsPart0Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry176.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry177.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry178.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry179.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry180.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry181.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry182.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry183.2)))) = true := by decide +kernel
 
 theorem case5SourceBlock84RowsPart0Item0 : case5RowOk ((84,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry176 case5BEntryMem176
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart0Item0 : decide (((84,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry176 case5BEntryMem176 (by decide))
 
 theorem case5SourceBlock84RowsPart0Item1 : case5RowOk ((84,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry177 case5BEntryMem177
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart0Item1 : decide (((84,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry177 case5BEntryMem177 (by decide))
 
 theorem case5SourceBlock84RowsPart0Item2 : case5RowOk ((84,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry178 case5BEntryMem178
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart0Item2 : decide (((84,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry178 case5BEntryMem178 (by decide))
 
 theorem case5SourceBlock84RowsPart0Item3 : case5RowOk ((84,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry179 case5BEntryMem179
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart0Item3 : decide (((84,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry179 case5BEntryMem179 (by decide))
 
@@ -44,25 +48,25 @@ theorem case5SourceBlock84KeysPart0 :
 
 theorem case5SourceBlock84RowsPart1Item0 : case5RowOk ((84,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry180 case5BEntryMem180
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart1Item0 : decide (((84,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry180 case5BEntryMem180 (by decide))
 
 theorem case5SourceBlock84RowsPart1Item1 : case5RowOk ((84,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) case5BEntry181 case5BEntryMem181
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart1Item1 : decide (((84,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) case5BEntry181 case5BEntryMem181 (by decide))
 
 theorem case5SourceBlock84RowsPart1Item2 : case5RowOk ((84,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) case5BEntry182 case5BEntryMem182
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart1Item2 : decide (((84,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) case5BEntry182 case5BEntryMem182 (by decide))
 
 theorem case5SourceBlock84RowsPart1Item3 : case5RowOk ((84,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) case5BEntry183 case5BEntryMem183
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart0Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart1Item3 : decide (((84,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) case5BEntry183 case5BEntryMem183 (by decide))
 
@@ -74,27 +78,30 @@ theorem case5SourceBlock84KeysPart1 :
   change (decide (((84,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart1Item0 (case5BoolAndTrue case5SourceBlock84KeysPart1Item1 (case5BoolAndTrue case5SourceBlock84KeysPart1Item2 (case5BoolAndTrue case5SourceBlock84KeysPart1Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart2Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry184.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry185.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry187.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry188.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry189.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry190.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry191.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry192.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart2Item0 : case5RowOk ((84,⟨3,0,1,1,8,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,8,0⟩) : ℕ × Case5RowKey) case5BEntry184 case5BEntryMem184
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart2Item0 : decide (((84,⟨3,0,1,1,8,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,8,0⟩) : ℕ × Case5RowKey) case5BEntry184 case5BEntryMem184 (by decide))
 
 theorem case5SourceBlock84RowsPart2Item1 : case5RowOk ((84,⟨3,0,1,1,9,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,9,0⟩) : ℕ × Case5RowKey) case5BEntry185 case5BEntryMem185
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart2Item1 : decide (((84,⟨3,0,1,1,9,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,9,0⟩) : ℕ × Case5RowKey) case5BEntry185 case5BEntryMem185 (by decide))
 
 theorem case5SourceBlock84RowsPart2Item2 : case5RowOk ((84,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry187 case5BEntryMem187
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart2Item2 : decide (((84,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry187 case5BEntryMem187 (by decide))
 
 theorem case5SourceBlock84RowsPart2Item3 : case5RowOk ((84,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry188 case5BEntryMem188
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart2Item3 : decide (((84,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry188 case5BEntryMem188 (by decide))
 
@@ -108,25 +115,25 @@ theorem case5SourceBlock84KeysPart2 :
 
 theorem case5SourceBlock84RowsPart3Item0 : case5RowOk ((84,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry189 case5BEntryMem189
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart3Item0 : decide (((84,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry189 case5BEntryMem189 (by decide))
 
 theorem case5SourceBlock84RowsPart3Item1 : case5RowOk ((84,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) case5BEntry190 case5BEntryMem190
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart3Item1 : decide (((84,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) case5BEntry190 case5BEntryMem190 (by decide))
 
 theorem case5SourceBlock84RowsPart3Item2 : case5RowOk ((84,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) case5BEntry191 case5BEntryMem191
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart3Item2 : decide (((84,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) case5BEntry191 case5BEntryMem191 (by decide))
 
 theorem case5SourceBlock84RowsPart3Item3 : case5RowOk ((84,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) case5BEntry192 case5BEntryMem192
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart2Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart3Item3 : decide (((84,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) case5BEntry192 case5BEntryMem192 (by decide))
 
@@ -138,27 +145,30 @@ theorem case5SourceBlock84KeysPart3 :
   change (decide (((84,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart3Item0 (case5BoolAndTrue case5SourceBlock84KeysPart3Item1 (case5BoolAndTrue case5SourceBlock84KeysPart3Item2 (case5BoolAndTrue case5SourceBlock84KeysPart3Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart4Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry193.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry194.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry196.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry197.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry198.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry199.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry200.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry201.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart4Item0 : case5RowOk ((84,⟨3,0,1,1,6,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,6,1⟩) : ℕ × Case5RowKey) case5BEntry193 case5BEntryMem193
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart4Item0 : decide (((84,⟨3,0,1,1,6,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,6,1⟩) : ℕ × Case5RowKey) case5BEntry193 case5BEntryMem193 (by decide))
 
 theorem case5SourceBlock84RowsPart4Item1 : case5RowOk ((84,⟨3,0,1,1,7,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,7,1⟩) : ℕ × Case5RowKey) case5BEntry194 case5BEntryMem194
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart4Item1 : decide (((84,⟨3,0,1,1,7,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,7,1⟩) : ℕ × Case5RowKey) case5BEntry194 case5BEntryMem194 (by decide))
 
 theorem case5SourceBlock84RowsPart4Item2 : case5RowOk ((84,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry196 case5BEntryMem196
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart4Item2 : decide (((84,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry196 case5BEntryMem196 (by decide))
 
 theorem case5SourceBlock84RowsPart4Item3 : case5RowOk ((84,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) case5BEntry197 case5BEntryMem197
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart4Item3 : decide (((84,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) case5BEntry197 case5BEntryMem197 (by decide))
 
@@ -172,25 +182,25 @@ theorem case5SourceBlock84KeysPart4 :
 
 theorem case5SourceBlock84RowsPart5Item0 : case5RowOk ((84,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) case5BEntry198 case5BEntryMem198
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart5Item0 : decide (((84,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) case5BEntry198 case5BEntryMem198 (by decide))
 
 theorem case5SourceBlock84RowsPart5Item1 : case5RowOk ((84,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) case5BEntry199 case5BEntryMem199
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart5Item1 : decide (((84,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) case5BEntry199 case5BEntryMem199 (by decide))
 
 theorem case5SourceBlock84RowsPart5Item2 : case5RowOk ((84,⟨3,0,1,1,4,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,4,2⟩) : ℕ × Case5RowKey) case5BEntry200 case5BEntryMem200
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart5Item2 : decide (((84,⟨3,0,1,1,4,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,4,2⟩) : ℕ × Case5RowKey) case5BEntry200 case5BEntryMem200 (by decide))
 
 theorem case5SourceBlock84RowsPart5Item3 : case5RowOk ((84,⟨3,0,1,1,5,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,5,2⟩) : ℕ × Case5RowKey) case5BEntry201 case5BEntryMem201
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart4Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart5Item3 : decide (((84,⟨3,0,1,1,5,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,5,2⟩) : ℕ × Case5RowKey) case5BEntry201 case5BEntryMem201 (by decide))
 
@@ -202,27 +212,30 @@ theorem case5SourceBlock84KeysPart5 :
   change (decide (((84,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,4,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,5,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart5Item0 (case5BoolAndTrue case5SourceBlock84KeysPart5Item1 (case5BoolAndTrue case5SourceBlock84KeysPart5Item2 (case5BoolAndTrue case5SourceBlock84KeysPart5Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart6Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry203.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry204.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry205.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry206.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry208.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry209.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry212.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry213.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart6Item0 : case5RowOk ((84,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) case5BEntry203 case5BEntryMem203
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart6Item0 : decide (((84,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) case5BEntry203 case5BEntryMem203 (by decide))
 
 theorem case5SourceBlock84RowsPart6Item1 : case5RowOk ((84,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) case5BEntry204 case5BEntryMem204
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart6Item1 : decide (((84,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) case5BEntry204 case5BEntryMem204 (by decide))
 
 theorem case5SourceBlock84RowsPart6Item2 : case5RowOk ((84,⟨3,0,1,1,2,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,2,3⟩) : ℕ × Case5RowKey) case5BEntry205 case5BEntryMem205
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart6Item2 : decide (((84,⟨3,0,1,1,2,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,2,3⟩) : ℕ × Case5RowKey) case5BEntry205 case5BEntryMem205 (by decide))
 
 theorem case5SourceBlock84RowsPart6Item3 : case5RowOk ((84,⟨3,0,1,1,3,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,3,3⟩) : ℕ × Case5RowKey) case5BEntry206 case5BEntryMem206
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart6Item3 : decide (((84,⟨3,0,1,1,3,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,3,3⟩) : ℕ × Case5RowKey) case5BEntry206 case5BEntryMem206 (by decide))
 
@@ -236,25 +249,25 @@ theorem case5SourceBlock84KeysPart6 :
 
 theorem case5SourceBlock84RowsPart7Item0 : case5RowOk ((84,⟨3,0,1,1,0,4⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,0,4⟩) : ℕ × Case5RowKey) case5BEntry208 case5BEntryMem208
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart7Item0 : decide (((84,⟨3,0,1,1,0,4⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,0,4⟩) : ℕ × Case5RowKey) case5BEntry208 case5BEntryMem208 (by decide))
 
 theorem case5SourceBlock84RowsPart7Item1 : case5RowOk ((84,⟨3,0,1,1,1,4⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,1,1,4⟩) : ℕ × Case5RowKey) case5BEntry209 case5BEntryMem209
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart7Item1 : decide (((84,⟨3,0,1,1,1,4⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,1,1,4⟩) : ℕ × Case5RowKey) case5BEntry209 case5BEntryMem209 (by decide))
 
 theorem case5SourceBlock84RowsPart7Item2 : case5RowOk ((84,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) case5BEntry212 case5BEntryMem212
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart7Item2 : decide (((84,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) case5BEntry212 case5BEntryMem212 (by decide))
 
 theorem case5SourceBlock84RowsPart7Item3 : case5RowOk ((84,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) case5BEntry213 case5BEntryMem213
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart6Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart7Item3 : decide (((84,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) case5BEntry213 case5BEntryMem213 (by decide))
 
@@ -266,27 +279,30 @@ theorem case5SourceBlock84KeysPart7 :
   change (decide (((84,⟨3,0,1,1,0,4⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,1,1,4⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart7Item0 (case5BoolAndTrue case5SourceBlock84KeysPart7Item1 (case5BoolAndTrue case5SourceBlock84KeysPart7Item2 (case5BoolAndTrue case5SourceBlock84KeysPart7Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart8Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry214.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry215.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry216.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry217.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry218.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry220.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry221.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry222.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart8Item0 : case5RowOk ((84,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) case5BEntry214 case5BEntryMem214
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart8Item0 : decide (((84,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) case5BEntry214 case5BEntryMem214 (by decide))
 
 theorem case5SourceBlock84RowsPart8Item1 : case5RowOk ((84,⟨3,0,1,2,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,3,0⟩) : ℕ × Case5RowKey) case5BEntry215 case5BEntryMem215
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart8Item1 : decide (((84,⟨3,0,1,2,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,3,0⟩) : ℕ × Case5RowKey) case5BEntry215 case5BEntryMem215 (by decide))
 
 theorem case5SourceBlock84RowsPart8Item2 : case5RowOk ((84,⟨3,0,1,2,4,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,4,0⟩) : ℕ × Case5RowKey) case5BEntry216 case5BEntryMem216
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart8Item2 : decide (((84,⟨3,0,1,2,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,4,0⟩) : ℕ × Case5RowKey) case5BEntry216 case5BEntryMem216 (by decide))
 
 theorem case5SourceBlock84RowsPart8Item3 : case5RowOk ((84,⟨3,0,1,2,5,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,5,0⟩) : ℕ × Case5RowKey) case5BEntry217 case5BEntryMem217
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart8Item3 : decide (((84,⟨3,0,1,2,5,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,5,0⟩) : ℕ × Case5RowKey) case5BEntry217 case5BEntryMem217 (by decide))
 
@@ -300,25 +316,25 @@ theorem case5SourceBlock84KeysPart8 :
 
 theorem case5SourceBlock84RowsPart9Item0 : case5RowOk ((84,⟨3,0,1,2,6,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,6,0⟩) : ℕ × Case5RowKey) case5BEntry218 case5BEntryMem218
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart9Item0 : decide (((84,⟨3,0,1,2,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,6,0⟩) : ℕ × Case5RowKey) case5BEntry218 case5BEntryMem218 (by decide))
 
 theorem case5SourceBlock84RowsPart9Item1 : case5RowOk ((84,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) case5BEntry220 case5BEntryMem220
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart9Item1 : decide (((84,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) case5BEntry220 case5BEntryMem220 (by decide))
 
 theorem case5SourceBlock84RowsPart9Item2 : case5RowOk ((84,⟨3,0,1,2,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,1,1⟩) : ℕ × Case5RowKey) case5BEntry221 case5BEntryMem221
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart9Item2 : decide (((84,⟨3,0,1,2,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,1,1⟩) : ℕ × Case5RowKey) case5BEntry221 case5BEntryMem221 (by decide))
 
 theorem case5SourceBlock84RowsPart9Item3 : case5RowOk ((84,⟨3,0,1,2,2,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,2,1⟩) : ℕ × Case5RowKey) case5BEntry222 case5BEntryMem222
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart8Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart9Item3 : decide (((84,⟨3,0,1,2,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,2,1⟩) : ℕ × Case5RowKey) case5BEntry222 case5BEntryMem222 (by decide))
 
@@ -330,27 +346,30 @@ theorem case5SourceBlock84KeysPart9 :
   change (decide (((84,⟨3,0,1,2,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart9Item0 (case5BoolAndTrue case5SourceBlock84KeysPart9Item1 (case5BoolAndTrue case5SourceBlock84KeysPart9Item2 (case5BoolAndTrue case5SourceBlock84KeysPart9Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart10Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry223.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry224.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry226.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry227.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry228.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry230.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry232.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry233.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart10Item0 : case5RowOk ((84,⟨3,0,1,2,3,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,3,1⟩) : ℕ × Case5RowKey) case5BEntry223 case5BEntryMem223
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart10Item0 : decide (((84,⟨3,0,1,2,3,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,3,1⟩) : ℕ × Case5RowKey) case5BEntry223 case5BEntryMem223 (by decide))
 
 theorem case5SourceBlock84RowsPart10Item1 : case5RowOk ((84,⟨3,0,1,2,4,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,4,1⟩) : ℕ × Case5RowKey) case5BEntry224 case5BEntryMem224
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart10Item1 : decide (((84,⟨3,0,1,2,4,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,4,1⟩) : ℕ × Case5RowKey) case5BEntry224 case5BEntryMem224 (by decide))
 
 theorem case5SourceBlock84RowsPart10Item2 : case5RowOk ((84,⟨3,0,1,2,0,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,0,2⟩) : ℕ × Case5RowKey) case5BEntry226 case5BEntryMem226
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart10Item2 : decide (((84,⟨3,0,1,2,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,0,2⟩) : ℕ × Case5RowKey) case5BEntry226 case5BEntryMem226 (by decide))
 
 theorem case5SourceBlock84RowsPart10Item3 : case5RowOk ((84,⟨3,0,1,2,1,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,1,2⟩) : ℕ × Case5RowKey) case5BEntry227 case5BEntryMem227
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart10Item3 : decide (((84,⟨3,0,1,2,1,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,1,2⟩) : ℕ × Case5RowKey) case5BEntry227 case5BEntryMem227 (by decide))
 
@@ -364,25 +383,25 @@ theorem case5SourceBlock84KeysPart10 :
 
 theorem case5SourceBlock84RowsPart11Item0 : case5RowOk ((84,⟨3,0,1,2,2,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,2,2⟩) : ℕ × Case5RowKey) case5BEntry228 case5BEntryMem228
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart11Item0 : decide (((84,⟨3,0,1,2,2,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,2,2⟩) : ℕ × Case5RowKey) case5BEntry228 case5BEntryMem228 (by decide))
 
 theorem case5SourceBlock84RowsPart11Item1 : case5RowOk ((84,⟨3,0,1,2,0,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,2,0,3⟩) : ℕ × Case5RowKey) case5BEntry230 case5BEntryMem230
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart11Item1 : decide (((84,⟨3,0,1,2,0,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,2,0,3⟩) : ℕ × Case5RowKey) case5BEntry230 case5BEntryMem230 (by decide))
 
 theorem case5SourceBlock84RowsPart11Item2 : case5RowOk ((84,⟨3,0,1,3,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,0,0⟩) : ℕ × Case5RowKey) case5BEntry232 case5BEntryMem232
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart11Item2 : decide (((84,⟨3,0,1,3,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,0,0⟩) : ℕ × Case5RowKey) case5BEntry232 case5BEntryMem232 (by decide))
 
 theorem case5SourceBlock84RowsPart11Item3 : case5RowOk ((84,⟨3,0,1,3,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,1,0⟩) : ℕ × Case5RowKey) case5BEntry233 case5BEntryMem233
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart10Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart11Item3 : decide (((84,⟨3,0,1,3,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,1,0⟩) : ℕ × Case5RowKey) case5BEntry233 case5BEntryMem233 (by decide))
 
@@ -394,27 +413,30 @@ theorem case5SourceBlock84KeysPart11 :
   change (decide (((84,⟨3,0,1,2,2,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,2,0,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,3,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,1,3,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart11Item0 (case5BoolAndTrue case5SourceBlock84KeysPart11Item1 (case5BoolAndTrue case5SourceBlock84KeysPart11Item2 (case5BoolAndTrue case5SourceBlock84KeysPart11Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart12Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry234.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry235.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry237.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry238.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry241.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry243.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry244.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry245.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart12Item0 : case5RowOk ((84,⟨3,0,1,3,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,2,0⟩) : ℕ × Case5RowKey) case5BEntry234 case5BEntryMem234
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart12Item0 : decide (((84,⟨3,0,1,3,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,2,0⟩) : ℕ × Case5RowKey) case5BEntry234 case5BEntryMem234 (by decide))
 
 theorem case5SourceBlock84RowsPart12Item1 : case5RowOk ((84,⟨3,0,1,3,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,3,0⟩) : ℕ × Case5RowKey) case5BEntry235 case5BEntryMem235
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart12Item1 : decide (((84,⟨3,0,1,3,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,3,0⟩) : ℕ × Case5RowKey) case5BEntry235 case5BEntryMem235 (by decide))
 
 theorem case5SourceBlock84RowsPart12Item2 : case5RowOk ((84,⟨3,0,1,3,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,0,1⟩) : ℕ × Case5RowKey) case5BEntry237 case5BEntryMem237
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart12Item2 : decide (((84,⟨3,0,1,3,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,0,1⟩) : ℕ × Case5RowKey) case5BEntry237 case5BEntryMem237 (by decide))
 
 theorem case5SourceBlock84RowsPart12Item3 : case5RowOk ((84,⟨3,0,1,3,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,3,1,1⟩) : ℕ × Case5RowKey) case5BEntry238 case5BEntryMem238
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart12Item3 : decide (((84,⟨3,0,1,3,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,3,1,1⟩) : ℕ × Case5RowKey) case5BEntry238 case5BEntryMem238 (by decide))
 
@@ -428,25 +450,25 @@ theorem case5SourceBlock84KeysPart12 :
 
 theorem case5SourceBlock84RowsPart13Item0 : case5RowOk ((84,⟨3,0,1,4,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,1,4,0,0⟩) : ℕ × Case5RowKey) case5BEntry241 case5BEntryMem241
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart13Item0 : decide (((84,⟨3,0,1,4,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,1,4,0,0⟩) : ℕ × Case5RowKey) case5BEntry241 case5BEntryMem241 (by decide))
 
 theorem case5SourceBlock84RowsPart13Item1 : case5RowOk ((84,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry243 case5BEntryMem243
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart13Item1 : decide (((84,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry243 case5BEntryMem243 (by decide))
 
 theorem case5SourceBlock84RowsPart13Item2 : case5RowOk ((84,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry244 case5BEntryMem244
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart13Item2 : decide (((84,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry244 case5BEntryMem244 (by decide))
 
 theorem case5SourceBlock84RowsPart13Item3 : case5RowOk ((84,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry245 case5BEntryMem245
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart12Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart13Item3 : decide (((84,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry245 case5BEntryMem245 (by decide))
 
@@ -458,27 +480,30 @@ theorem case5SourceBlock84KeysPart13 :
   change (decide (((84,⟨3,0,1,4,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart13Item0 (case5BoolAndTrue case5SourceBlock84KeysPart13Item1 (case5BoolAndTrue case5SourceBlock84KeysPart13Item2 (case5BoolAndTrue case5SourceBlock84KeysPart13Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart14Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry246.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry247.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry250.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry251.2))) && (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry252.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry255.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry264.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry265.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart14Item0 : case5RowOk ((84,⟨3,0,2,1,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry246 case5BEntryMem246
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).1).1).1)
 theorem case5SourceBlock84KeysPart14Item0 : decide (((84,⟨3,0,2,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry246 case5BEntryMem246 (by decide))
 
 theorem case5SourceBlock84RowsPart14Item1 : case5RowOk ((84,⟨3,0,2,1,4,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry247 case5BEntryMem247
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).1).1).2)
 theorem case5SourceBlock84KeysPart14Item1 : decide (((84,⟨3,0,2,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry247 case5BEntryMem247 (by decide))
 
 theorem case5SourceBlock84RowsPart14Item2 : case5RowOk ((84,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry250 case5BEntryMem250
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).1).2).1)
 theorem case5SourceBlock84KeysPart14Item2 : decide (((84,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry250 case5BEntryMem250 (by decide))
 
 theorem case5SourceBlock84RowsPart14Item3 : case5RowOk ((84,⟨3,0,2,1,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry251 case5BEntryMem251
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).1).2).2)
 theorem case5SourceBlock84KeysPart14Item3 : decide (((84,⟨3,0,2,1,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry251 case5BEntryMem251 (by decide))
 
@@ -492,25 +517,25 @@ theorem case5SourceBlock84KeysPart14 :
 
 theorem case5SourceBlock84RowsPart15Item0 : case5RowOk ((84,⟨3,0,2,1,2,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry252 case5BEntryMem252
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).2).1).1)
 theorem case5SourceBlock84KeysPart15Item0 : decide (((84,⟨3,0,2,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry252 case5BEntryMem252 (by decide))
 
 theorem case5SourceBlock84RowsPart15Item1 : case5RowOk ((84,⟨3,0,2,1,0,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,0,2,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry255 case5BEntryMem255
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).2).1).2)
 theorem case5SourceBlock84KeysPart15Item1 : decide (((84,⟨3,0,2,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,0,2,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry255 case5BEntryMem255 (by decide))
 
 theorem case5SourceBlock84RowsPart15Item2 : case5RowOk ((84,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry264 case5BEntryMem264
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).2).2).1)
 theorem case5SourceBlock84KeysPart15Item2 : decide (((84,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry264 case5BEntryMem264 (by decide))
 
 theorem case5SourceBlock84RowsPart15Item3 : case5RowOk ((84,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry265 case5BEntryMem265
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart14Item0_batch).2).2).2)
 theorem case5SourceBlock84KeysPart15Item3 : decide (((84,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry265 case5BEntryMem265 (by decide))
 
@@ -522,27 +547,30 @@ theorem case5SourceBlock84KeysPart15 :
   change (decide (((84,⟨3,0,2,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,0,2,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((84,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock84KeysPart15Item0 (case5BoolAndTrue case5SourceBlock84KeysPart15Item1 (case5BoolAndTrue case5SourceBlock84KeysPart15Item2 (case5BoolAndTrue case5SourceBlock84KeysPart15Item3 rfl))))
 
+private theorem case5SourceBlock84RowsPart16Item0_batch :
+    (((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry266.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry267.2)) && ((sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry269.2) && (sparseRow (case5LookupBlock case5BlockCache 84) case5BEntry270.2))) = true := by decide +kernel
+
 theorem case5SourceBlock84RowsPart16Item0 : case5RowOk ((84,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry266 case5BEntryMem266
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart16Item0_batch).1).1)
 theorem case5SourceBlock84KeysPart16Item0 : decide (((84,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry266 case5BEntryMem266 (by decide))
 
 theorem case5SourceBlock84RowsPart16Item1 : case5RowOk ((84,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry267 case5BEntryMem267
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart16Item0_batch).1).2)
 theorem case5SourceBlock84KeysPart16Item1 : decide (((84,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry267 case5BEntryMem267 (by decide))
 
 theorem case5SourceBlock84RowsPart16Item2 : case5RowOk ((84,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry269 case5BEntryMem269
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart16Item0_batch).2).1)
 theorem case5SourceBlock84KeysPart16Item2 : decide (((84,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry269 case5BEntryMem269 (by decide))
 
 theorem case5SourceBlock84RowsPart16Item3 : case5RowOk ((84,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((84,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry270 case5BEntryMem270
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock84RowsPart16Item0_batch).2).2)
 theorem case5SourceBlock84KeysPart16Item3 : decide (((84,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((84,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry270 case5BEntryMem270 (by decide))
 
@@ -638,29 +666,33 @@ theorem case5SourceBlock84Keys :
 
 
 theorem case5SourceBlock85Enum :
-    case5RangeCheck case5RowBlockCheck 85 1 = true := by decide +kernel
+    case5RangeCheck case5RowBlockCheck 85 1 = true :=
+  case5BoundedRows_check 85 (by decide +kernel)
+
+private theorem case5SourceBlock85RowsPart0Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry176.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry177.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry178.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry179.2))) && (((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry180.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry181.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry182.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry183.2)))) = true := by decide +kernel
 
 theorem case5SourceBlock85RowsPart0Item0 : case5RowOk ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry176 case5BEntryMem176
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).1).1).1)
 theorem case5SourceBlock85KeysPart0Item0 : decide (((85,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry176 case5BEntryMem176 (by decide))
 
 theorem case5SourceBlock85RowsPart0Item1 : case5RowOk ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry177 case5BEntryMem177
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).1).1).2)
 theorem case5SourceBlock85KeysPart0Item1 : decide (((85,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry177 case5BEntryMem177 (by decide))
 
 theorem case5SourceBlock85RowsPart0Item2 : case5RowOk ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry178 case5BEntryMem178
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).1).2).1)
 theorem case5SourceBlock85KeysPart0Item2 : decide (((85,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry178 case5BEntryMem178 (by decide))
 
 theorem case5SourceBlock85RowsPart0Item3 : case5RowOk ((85,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry179 case5BEntryMem179
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).1).2).2)
 theorem case5SourceBlock85KeysPart0Item3 : decide (((85,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry179 case5BEntryMem179 (by decide))
 
@@ -674,25 +706,25 @@ theorem case5SourceBlock85KeysPart0 :
 
 theorem case5SourceBlock85RowsPart1Item0 : case5RowOk ((85,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry180 case5BEntryMem180
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).2).1).1)
 theorem case5SourceBlock85KeysPart1Item0 : decide (((85,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry180 case5BEntryMem180 (by decide))
 
 theorem case5SourceBlock85RowsPart1Item1 : case5RowOk ((85,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) case5BEntry181 case5BEntryMem181
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).2).1).2)
 theorem case5SourceBlock85KeysPart1Item1 : decide (((85,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey) case5BEntry181 case5BEntryMem181 (by decide))
 
 theorem case5SourceBlock85RowsPart1Item2 : case5RowOk ((85,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) case5BEntry182 case5BEntryMem182
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).2).2).1)
 theorem case5SourceBlock85KeysPart1Item2 : decide (((85,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey) case5BEntry182 case5BEntryMem182 (by decide))
 
 theorem case5SourceBlock85RowsPart1Item3 : case5RowOk ((85,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) case5BEntry183 case5BEntryMem183
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart0Item0_batch).2).2).2)
 theorem case5SourceBlock85KeysPart1Item3 : decide (((85,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey) case5BEntry183 case5BEntryMem183 (by decide))
 
@@ -704,27 +736,30 @@ theorem case5SourceBlock85KeysPart1 :
   change (decide (((85,⟨3,0,1,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,5,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,6,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,7,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock85KeysPart1Item0 (case5BoolAndTrue case5SourceBlock85KeysPart1Item1 (case5BoolAndTrue case5SourceBlock85KeysPart1Item2 (case5BoolAndTrue case5SourceBlock85KeysPart1Item3 rfl))))
 
+private theorem case5SourceBlock85RowsPart2Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry187.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry188.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry189.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry190.2))) && (((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry191.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry192.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry196.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry197.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock85RowsPart2Item0 : case5RowOk ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry187 case5BEntryMem187
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).1).1).1)
 theorem case5SourceBlock85KeysPart2Item0 : decide (((85,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry187 case5BEntryMem187 (by decide))
 
 theorem case5SourceBlock85RowsPart2Item1 : case5RowOk ((85,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry188 case5BEntryMem188
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).1).1).2)
 theorem case5SourceBlock85KeysPart2Item1 : decide (((85,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry188 case5BEntryMem188 (by decide))
 
 theorem case5SourceBlock85RowsPart2Item2 : case5RowOk ((85,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry189 case5BEntryMem189
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).1).2).1)
 theorem case5SourceBlock85KeysPart2Item2 : decide (((85,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry189 case5BEntryMem189 (by decide))
 
 theorem case5SourceBlock85RowsPart2Item3 : case5RowOk ((85,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) case5BEntry190 case5BEntryMem190
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).1).2).2)
 theorem case5SourceBlock85KeysPart2Item3 : decide (((85,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,3,1⟩) : ℕ × Case5RowKey) case5BEntry190 case5BEntryMem190 (by decide))
 
@@ -738,25 +773,25 @@ theorem case5SourceBlock85KeysPart2 :
 
 theorem case5SourceBlock85RowsPart3Item0 : case5RowOk ((85,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) case5BEntry191 case5BEntryMem191
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).2).1).1)
 theorem case5SourceBlock85KeysPart3Item0 : decide (((85,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey) case5BEntry191 case5BEntryMem191 (by decide))
 
 theorem case5SourceBlock85RowsPart3Item1 : case5RowOk ((85,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) case5BEntry192 case5BEntryMem192
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).2).1).2)
 theorem case5SourceBlock85KeysPart3Item1 : decide (((85,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey) case5BEntry192 case5BEntryMem192 (by decide))
 
 theorem case5SourceBlock85RowsPart3Item2 : case5RowOk ((85,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry196 case5BEntryMem196
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).2).2).1)
 theorem case5SourceBlock85KeysPart3Item2 : decide (((85,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry196 case5BEntryMem196 (by decide))
 
 theorem case5SourceBlock85RowsPart3Item3 : case5RowOk ((85,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) case5BEntry197 case5BEntryMem197
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart2Item0_batch).2).2).2)
 theorem case5SourceBlock85KeysPart3Item3 : decide (((85,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey) case5BEntry197 case5BEntryMem197 (by decide))
 
@@ -768,27 +803,30 @@ theorem case5SourceBlock85KeysPart3 :
   change (decide (((85,⟨3,0,1,1,4,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,5,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,1,1,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock85KeysPart3Item0 (case5BoolAndTrue case5SourceBlock85KeysPart3Item1 (case5BoolAndTrue case5SourceBlock85KeysPart3Item2 (case5BoolAndTrue case5SourceBlock85KeysPart3Item3 rfl))))
 
+private theorem case5SourceBlock85RowsPart4Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry198.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry199.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry203.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry204.2))) && (((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry212.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry213.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry214.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry220.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock85RowsPart4Item0 : case5RowOk ((85,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) case5BEntry198 case5BEntryMem198
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).1).1).1)
 theorem case5SourceBlock85KeysPart4Item0 : decide (((85,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,2,2⟩) : ℕ × Case5RowKey) case5BEntry198 case5BEntryMem198 (by decide))
 
 theorem case5SourceBlock85RowsPart4Item1 : case5RowOk ((85,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) case5BEntry199 case5BEntryMem199
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).1).1).2)
 theorem case5SourceBlock85KeysPart4Item1 : decide (((85,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,3,2⟩) : ℕ × Case5RowKey) case5BEntry199 case5BEntryMem199 (by decide))
 
 theorem case5SourceBlock85RowsPart4Item2 : case5RowOk ((85,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) case5BEntry203 case5BEntryMem203
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).1).2).1)
 theorem case5SourceBlock85KeysPart4Item2 : decide (((85,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,0,3⟩) : ℕ × Case5RowKey) case5BEntry203 case5BEntryMem203 (by decide))
 
 theorem case5SourceBlock85RowsPart4Item3 : case5RowOk ((85,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) case5BEntry204 case5BEntryMem204
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).1).2).2)
 theorem case5SourceBlock85KeysPart4Item3 : decide (((85,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,1,1,3⟩) : ℕ × Case5RowKey) case5BEntry204 case5BEntryMem204 (by decide))
 
@@ -802,25 +840,25 @@ theorem case5SourceBlock85KeysPart4 :
 
 theorem case5SourceBlock85RowsPart5Item0 : case5RowOk ((85,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) case5BEntry212 case5BEntryMem212
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).2).1).1)
 theorem case5SourceBlock85KeysPart5Item0 : decide (((85,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey) case5BEntry212 case5BEntryMem212 (by decide))
 
 theorem case5SourceBlock85RowsPart5Item1 : case5RowOk ((85,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) case5BEntry213 case5BEntryMem213
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).2).1).2)
 theorem case5SourceBlock85KeysPart5Item1 : decide (((85,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey) case5BEntry213 case5BEntryMem213 (by decide))
 
 theorem case5SourceBlock85RowsPart5Item2 : case5RowOk ((85,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) case5BEntry214 case5BEntryMem214
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).2).2).1)
 theorem case5SourceBlock85KeysPart5Item2 : decide (((85,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey) case5BEntry214 case5BEntryMem214 (by decide))
 
 theorem case5SourceBlock85RowsPart5Item3 : case5RowOk ((85,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) case5BEntry220 case5BEntryMem220
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart4Item0_batch).2).2).2)
 theorem case5SourceBlock85KeysPart5Item3 : decide (((85,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey) case5BEntry220 case5BEntryMem220 (by decide))
 
@@ -832,27 +870,30 @@ theorem case5SourceBlock85KeysPart5 :
   change (decide (((85,⟨3,0,1,2,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,2,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,2,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,0,1,2,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock85KeysPart5Item0 (case5BoolAndTrue case5SourceBlock85KeysPart5Item1 (case5BoolAndTrue case5SourceBlock85KeysPart5Item2 (case5BoolAndTrue case5SourceBlock85KeysPart5Item3 rfl))))
 
+private theorem case5SourceBlock85RowsPart6Item0_batch :
+    ((((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry243.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry244.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry245.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry250.2))) && (((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry264.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry265.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry266.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry267.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock85RowsPart6Item0 : case5RowOk ((85,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry243 case5BEntryMem243
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).1).1).1)
 theorem case5SourceBlock85KeysPart6Item0 : decide (((85,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,2,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry243 case5BEntryMem243 (by decide))
 
 theorem case5SourceBlock85RowsPart6Item1 : case5RowOk ((85,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry244 case5BEntryMem244
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).1).1).2)
 theorem case5SourceBlock85KeysPart6Item1 : decide (((85,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,2,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry244 case5BEntryMem244 (by decide))
 
 theorem case5SourceBlock85RowsPart6Item2 : case5RowOk ((85,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry245 case5BEntryMem245
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).1).2).1)
 theorem case5SourceBlock85KeysPart6Item2 : decide (((85,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,2,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry245 case5BEntryMem245 (by decide))
 
 theorem case5SourceBlock85RowsPart6Item3 : case5RowOk ((85,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry250 case5BEntryMem250
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).1).2).2)
 theorem case5SourceBlock85KeysPart6Item3 : decide (((85,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,0,2,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry250 case5BEntryMem250 (by decide))
 
@@ -866,25 +907,25 @@ theorem case5SourceBlock85KeysPart6 :
 
 theorem case5SourceBlock85RowsPart7Item0 : case5RowOk ((85,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry264 case5BEntryMem264
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).2).1).1)
 theorem case5SourceBlock85KeysPart7Item0 : decide (((85,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey) case5BEntry264 case5BEntryMem264 (by decide))
 
 theorem case5SourceBlock85RowsPart7Item1 : case5RowOk ((85,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry265 case5BEntryMem265
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).2).1).2)
 theorem case5SourceBlock85KeysPart7Item1 : decide (((85,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey) case5BEntry265 case5BEntryMem265 (by decide))
 
 theorem case5SourceBlock85RowsPart7Item2 : case5RowOk ((85,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry266 case5BEntryMem266
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).2).2).1)
 theorem case5SourceBlock85KeysPart7Item2 : decide (((85,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey) case5BEntry266 case5BEntryMem266 (by decide))
 
 theorem case5SourceBlock85RowsPart7Item3 : case5RowOk ((85,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry267 case5BEntryMem267
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart6Item0_batch).2).2).2)
 theorem case5SourceBlock85KeysPart7Item3 : decide (((85,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey) case5BEntry267 case5BEntryMem267 (by decide))
 
@@ -896,27 +937,30 @@ theorem case5SourceBlock85KeysPart7 :
   change (decide (((85,⟨3,1,1,1,0,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,1,1,1,1,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,1,1,1,2,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && (decide (((85,⟨3,1,1,1,3,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) && true)))) = true
   exact (case5BoolAndTrue case5SourceBlock85KeysPart7Item0 (case5BoolAndTrue case5SourceBlock85KeysPart7Item1 (case5BoolAndTrue case5SourceBlock85KeysPart7Item2 (case5BoolAndTrue case5SourceBlock85KeysPart7Item3 rfl))))
 
+private theorem case5SourceBlock85RowsPart8Item0_batch :
+    (((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry268.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry269.2)) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry270.2) && ((sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry271.2) && (sparseRow (case5LookupBlock case5BlockCache 85) case5BEntry272.2)))) = true := by decide +kernel
+
 theorem case5SourceBlock85RowsPart8Item0 : case5RowOk ((85,⟨3,1,1,1,4,0⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry268 case5BEntryMem268
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart8Item0_batch).1).1)
 theorem case5SourceBlock85KeysPart8Item0 : decide (((85,⟨3,1,1,1,4,0⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,4,0⟩) : ℕ × Case5RowKey) case5BEntry268 case5BEntryMem268 (by decide))
 
 theorem case5SourceBlock85RowsPart8Item1 : case5RowOk ((85,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry269 case5BEntryMem269
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart8Item0_batch).1).2)
 theorem case5SourceBlock85KeysPart8Item1 : decide (((85,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,0,1⟩) : ℕ × Case5RowKey) case5BEntry269 case5BEntryMem269 (by decide))
 
 theorem case5SourceBlock85RowsPart8Item2 : case5RowOk ((85,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry270 case5BEntryMem270
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart8Item0_batch).2).1)
 theorem case5SourceBlock85KeysPart8Item2 : decide (((85,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,1,1⟩) : ℕ × Case5RowKey) case5BEntry270 case5BEntryMem270 (by decide))
 
 theorem case5SourceBlock85RowsPart8Item3 : case5RowOk ((85,⟨3,1,1,1,2,1⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry271 case5BEntryMem271
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart8Item0_batch).2).2).1)
 theorem case5SourceBlock85KeysPart8Item3 : decide (((85,⟨3,1,1,1,2,1⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,2,1⟩) : ℕ × Case5RowKey) case5BEntry271 case5BEntryMem271 (by decide))
 
@@ -930,7 +974,7 @@ theorem case5SourceBlock85KeysPart8 :
 
 theorem case5SourceBlock85RowsPart9Item0 : case5RowOk ((85,⟨3,1,1,1,0,2⟩) : ℕ × Case5RowKey) = true :=
   case5RowOK_of_entry ((85,⟨3,1,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry272 case5BEntryMem272
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case5SourceBlock85RowsPart8Item0_batch).2).2).2)
 theorem case5SourceBlock85KeysPart9Item0 : decide (((85,⟨3,1,1,1,0,2⟩) : ℕ × Case5RowKey).2 ∈ case5BTable.map Prod.fst) = true :=
   decide_eq_true (case5RowKeyMem_of_entry ((85,⟨3,1,1,1,0,2⟩) : ℕ × Case5RowKey) case5BEntry272 case5BEntryMem272 (by decide))
 

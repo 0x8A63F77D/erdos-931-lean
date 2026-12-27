@@ -8,29 +8,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock30Enum :
-    case6RangeCheck case6RowBlockCheck 30 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 30 1 = true :=
+  case6BoundedRows_check 30 (by decide +kernel)
+
+private theorem case6SourceBlock30RowsPart0Item0_batch :
+    (((sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry0.2) && ((sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry1.2) && (sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry2.2))) && (((sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry3.2) && (sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry10.2)) && ((sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry11.2) && (sparseRow (case6LookupBlock case6BlockCache 30) case6BEntry30.2)))) = true := by decide +kernel
 
 theorem case6SourceBlock30RowsPart0Item0 : case6RowOk ((30,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).1).1)
 theorem case6SourceBlock30KeysPart0Item0 : decide (((30,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0 (by decide))
 
 theorem case6SourceBlock30RowsPart0Item1 : case6RowOk ((30,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).1).2).1)
 theorem case6SourceBlock30KeysPart0Item1 : decide (((30,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1 (by decide))
 
 theorem case6SourceBlock30RowsPart0Item2 : case6RowOk ((30,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry2 case6BEntryMem2
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).1).2).2)
 theorem case6SourceBlock30KeysPart0Item2 : decide (((30,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry2 case6BEntryMem2 (by decide))
 
 theorem case6SourceBlock30RowsPart0Item3 : case6RowOk ((30,⟨1,0,1,1,3,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,3,0⟩) : ℕ × Case6RowKey) case6BEntry3 case6BEntryMem3
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).2).1).1)
 theorem case6SourceBlock30KeysPart0Item3 : decide (((30,⟨1,0,1,1,3,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,3,0⟩) : ℕ × Case6RowKey) case6BEntry3 case6BEntryMem3 (by decide))
 
@@ -44,19 +48,19 @@ theorem case6SourceBlock30KeysPart0 :
 
 theorem case6SourceBlock30RowsPart1Item0 : case6RowOk ((30,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry10 case6BEntryMem10
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).2).1).2)
 theorem case6SourceBlock30KeysPart1Item0 : decide (((30,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry10 case6BEntryMem10 (by decide))
 
 theorem case6SourceBlock30RowsPart1Item1 : case6RowOk ((30,⟨1,0,1,1,1,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,1,1,1⟩) : ℕ × Case6RowKey) case6BEntry11 case6BEntryMem11
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).2).2).1)
 theorem case6SourceBlock30KeysPart1Item1 : decide (((30,⟨1,0,1,1,1,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,1,1,1⟩) : ℕ × Case6RowKey) case6BEntry11 case6BEntryMem11 (by decide))
 
 theorem case6SourceBlock30RowsPart1Item2 : case6RowOk ((30,⟨1,0,1,2,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((30,⟨1,0,1,2,0,0⟩) : ℕ × Case6RowKey) case6BEntry30 case6BEntryMem30
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock30RowsPart0Item0_batch).2).2).2)
 theorem case6SourceBlock30KeysPart1Item2 : decide (((30,⟨1,0,1,2,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((30,⟨1,0,1,2,0,0⟩) : ℕ × Case6RowKey) case6BEntry30 case6BEntryMem30 (by decide))
 
@@ -96,23 +100,27 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock31Enum :
-    case6RangeCheck case6RowBlockCheck 31 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 31 1 = true :=
+  case6BoundedRows_check 31 (by decide +kernel)
+
+private theorem case6SourceBlock31RowsPart0Item0_batch :
+    ((sparseRow (case6LookupBlock case6BlockCache 31) case6BEntry0.2) && ((sparseRow (case6LookupBlock case6BlockCache 31) case6BEntry1.2) && (sparseRow (case6LookupBlock case6BlockCache 31) case6BEntry59.2))) = true := by decide +kernel
 
 theorem case6SourceBlock31RowsPart0Item0 : case6RowOk ((31,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((31,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split case6SourceBlock31RowsPart0Item0_batch).1)
 theorem case6SourceBlock31KeysPart0Item0 : decide (((31,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((31,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0 (by decide))
 
 theorem case6SourceBlock31RowsPart0Item1 : case6RowOk ((31,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((31,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock31RowsPart0Item0_batch).2).1)
 theorem case6SourceBlock31KeysPart0Item1 : decide (((31,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((31,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1 (by decide))
 
 theorem case6SourceBlock31RowsPart0Item2 : case6RowOk ((31,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((31,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock31RowsPart0Item0_batch).2).2)
 theorem case6SourceBlock31KeysPart0Item2 : decide (((31,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((31,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59 (by decide))
 
@@ -142,17 +150,21 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock32Enum :
-    case6RangeCheck case6RowBlockCheck 32 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 32 1 = true :=
+  case6BoundedRows_check 32 (by decide +kernel)
+
+private theorem case6SourceBlock32RowsPart0Item0_batch :
+    ((sparseRow (case6LookupBlock case6BlockCache 32) case6BEntry59.2) && (sparseRow (case6LookupBlock case6BlockCache 32) case6BEntry60.2)) = true := by decide +kernel
 
 theorem case6SourceBlock32RowsPart0Item0 : case6RowOk ((32,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((32,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split case6SourceBlock32RowsPart0Item0_batch).1)
 theorem case6SourceBlock32KeysPart0Item0 : decide (((32,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((32,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59 (by decide))
 
 theorem case6SourceBlock32RowsPart0Item1 : case6RowOk ((32,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((32,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split case6SourceBlock32RowsPart0Item0_batch).2)
 theorem case6SourceBlock32KeysPart0Item1 : decide (((32,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((32,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60 (by decide))
 
@@ -182,29 +194,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock33Enum :
-    case6RangeCheck case6RowBlockCheck 33 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 33 1 = true :=
+  case6BoundedRows_check 33 (by decide +kernel)
+
+private theorem case6SourceBlock33RowsPart0Item0_batch :
+    (((sparseRow (case6LookupBlock case6BlockCache 33) case6BEntry59.2) && (sparseRow (case6LookupBlock case6BlockCache 33) case6BEntry60.2)) && ((sparseRow (case6LookupBlock case6BlockCache 33) case6BEntry61.2) && (sparseRow (case6LookupBlock case6BlockCache 33) case6BEntry65.2))) = true := by decide +kernel
 
 theorem case6SourceBlock33RowsPart0Item0 : case6RowOk ((33,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((33,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock33RowsPart0Item0_batch).1).1)
 theorem case6SourceBlock33KeysPart0Item0 : decide (((33,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((33,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59 (by decide))
 
 theorem case6SourceBlock33RowsPart0Item1 : case6RowOk ((33,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((33,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock33RowsPart0Item0_batch).1).2)
 theorem case6SourceBlock33KeysPart0Item1 : decide (((33,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((33,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60 (by decide))
 
 theorem case6SourceBlock33RowsPart0Item2 : case6RowOk ((33,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((33,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry61 case6BEntryMem61
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock33RowsPart0Item0_batch).2).1)
 theorem case6SourceBlock33KeysPart0Item2 : decide (((33,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((33,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry61 case6BEntryMem61 (by decide))
 
 theorem case6SourceBlock33RowsPart0Item3 : case6RowOk ((33,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((33,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry65 case6BEntryMem65
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock33RowsPart0Item0_batch).2).2)
 theorem case6SourceBlock33KeysPart0Item3 : decide (((33,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((33,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry65 case6BEntryMem65 (by decide))
 
@@ -234,29 +250,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock34Enum :
-    case6RangeCheck case6RowBlockCheck 34 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 34 1 = true :=
+  case6BoundedRows_check 34 (by decide +kernel)
+
+private theorem case6SourceBlock34RowsPart0Item0_batch :
+    (((sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry59.2) && ((sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry60.2) && (sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry61.2))) && (((sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry62.2) && (sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry65.2)) && ((sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry66.2) && (sparseRow (case6LookupBlock case6BlockCache 34) case6BEntry75.2)))) = true := by decide +kernel
 
 theorem case6SourceBlock34RowsPart0Item0 : case6RowOk ((34,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).1).1)
 theorem case6SourceBlock34KeysPart0Item0 : decide (((34,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry59 case6BEntryMem59 (by decide))
 
 theorem case6SourceBlock34RowsPart0Item1 : case6RowOk ((34,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).1).2).1)
 theorem case6SourceBlock34KeysPart0Item1 : decide (((34,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry60 case6BEntryMem60 (by decide))
 
 theorem case6SourceBlock34RowsPart0Item2 : case6RowOk ((34,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry61 case6BEntryMem61
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).1).2).2)
 theorem case6SourceBlock34KeysPart0Item2 : decide (((34,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry61 case6BEntryMem61 (by decide))
 
 theorem case6SourceBlock34RowsPart0Item3 : case6RowOk ((34,⟨1,1,1,1,3,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,3,0⟩) : ℕ × Case6RowKey) case6BEntry62 case6BEntryMem62
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).2).1).1)
 theorem case6SourceBlock34KeysPart0Item3 : decide (((34,⟨1,1,1,1,3,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,3,0⟩) : ℕ × Case6RowKey) case6BEntry62 case6BEntryMem62 (by decide))
 
@@ -270,19 +290,19 @@ theorem case6SourceBlock34KeysPart0 :
 
 theorem case6SourceBlock34RowsPart1Item0 : case6RowOk ((34,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry65 case6BEntryMem65
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).2).1).2)
 theorem case6SourceBlock34KeysPart1Item0 : decide (((34,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry65 case6BEntryMem65 (by decide))
 
 theorem case6SourceBlock34RowsPart1Item1 : case6RowOk ((34,⟨1,1,1,1,1,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,1,1,1⟩) : ℕ × Case6RowKey) case6BEntry66 case6BEntryMem66
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).2).2).1)
 theorem case6SourceBlock34KeysPart1Item1 : decide (((34,⟨1,1,1,1,1,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,1,1,1⟩) : ℕ × Case6RowKey) case6BEntry66 case6BEntryMem66 (by decide))
 
 theorem case6SourceBlock34RowsPart1Item2 : case6RowOk ((34,⟨1,1,1,2,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((34,⟨1,1,1,2,0,0⟩) : ℕ × Case6RowKey) case6BEntry75 case6BEntryMem75
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split case6SourceBlock34RowsPart0Item0_batch).2).2).2)
 theorem case6SourceBlock34KeysPart1Item2 : decide (((34,⟨1,1,1,2,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((34,⟨1,1,1,2,0,0⟩) : ℕ × Case6RowKey) case6BEntry75 case6BEntryMem75 (by decide))
 
@@ -322,29 +342,33 @@ namespace Conjectures.Erdos.P931.FourThree
 
 
 theorem case6SourceBlock35Enum :
-    case6RangeCheck case6RowBlockCheck 35 1 = true := by decide +kernel
+    case6RangeCheck case6RowBlockCheck 35 1 = true :=
+  case6BoundedRows_check 35 (by decide +kernel)
+
+private theorem case6SourceBlock35RowsPart0Item0_batch :
+    (((sparseRow (case6LookupBlock case6BlockCache 35) case6BEntry0.2) && (sparseRow (case6LookupBlock case6BlockCache 35) case6BEntry1.2)) && ((sparseRow (case6LookupBlock case6BlockCache 35) case6BEntry2.2) && (sparseRow (case6LookupBlock case6BlockCache 35) case6BEntry10.2))) = true := by decide +kernel
 
 theorem case6SourceBlock35RowsPart0Item0 : case6RowOk ((35,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((35,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock35RowsPart0Item0_batch).1).1)
 theorem case6SourceBlock35KeysPart0Item0 : decide (((35,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((35,⟨1,0,1,1,0,0⟩) : ℕ × Case6RowKey) case6BEntry0 case6BEntryMem0 (by decide))
 
 theorem case6SourceBlock35RowsPart0Item1 : case6RowOk ((35,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((35,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock35RowsPart0Item0_batch).1).2)
 theorem case6SourceBlock35KeysPart0Item1 : decide (((35,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((35,⟨1,0,1,1,1,0⟩) : ℕ × Case6RowKey) case6BEntry1 case6BEntryMem1 (by decide))
 
 theorem case6SourceBlock35RowsPart0Item2 : case6RowOk ((35,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((35,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry2 case6BEntryMem2
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock35RowsPart0Item0_batch).2).1)
 theorem case6SourceBlock35KeysPart0Item2 : decide (((35,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((35,⟨1,0,1,1,2,0⟩) : ℕ × Case6RowKey) case6BEntry2 case6BEntryMem2 (by decide))
 
 theorem case6SourceBlock35RowsPart0Item3 : case6RowOk ((35,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) = true :=
   case6RowOK_of_entry ((35,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry10 case6BEntryMem10
-    (by decide) (by decide +kernel)
+    (by decide) (sparseRow_zero (sparseRow_split (sparseRow_split case6SourceBlock35RowsPart0Item0_batch).2).2)
 theorem case6SourceBlock35KeysPart0Item3 : decide (((35,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey).2 ∈ case6BTable.map Prod.fst) = true :=
   decide_eq_true (case6RowKeyMem_of_entry ((35,⟨1,0,1,1,0,1⟩) : ℕ × Case6RowKey) case6BEntry10 case6BEntryMem10 (by decide))
 

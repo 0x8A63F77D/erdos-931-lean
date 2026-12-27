@@ -1,4 +1,5 @@
 module
+public import Erdos931.Integer.Parameters.K18L3D7.IntegerMultiK18L3D7S1JKerProducts
 public import Erdos931.Integer.Parameters.K18L3D7.IntegerMultiK18L3D7S1JBase
 
 @[expose] public section
@@ -15,11 +16,16 @@ private def checkKerAt_0 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 18 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 18 rs.i) (tagModNat 3 rs.j) rs colsList kernel0List % 1009) 0
-private theorem ker0_c0 : ((List.range 20).all fun off => checkKerAt_0 (0 + off)) = true := by decide +kernel
-private theorem ker0_c1 : ((List.range 20).all fun off => checkKerAt_0 (20 + off)) = true := by decide +kernel
-private theorem ker0_c2 : ((List.range 20).all fun off => checkKerAt_0 (40 + off)) = true := by decide +kernel
-private theorem ker0_c3 : ((List.range 20).all fun off => checkKerAt_0 (60 + off)) = true := by decide +kernel
-private theorem ker0_c4 : ((List.range 1).all fun off => checkKerAt_0 (80 + off)) = true := by decide +kernel
+private theorem ker0_c0 : ((List.range 20).all fun off => checkKerAt_0 (0 + off)) = true :=
+  kernelBlock0 0 (by decide)
+private theorem ker0_c1 : ((List.range 20).all fun off => checkKerAt_0 (20 + off)) = true :=
+  kernelBlock1 0 (by decide)
+private theorem ker0_c2 : ((List.range 20).all fun off => checkKerAt_0 (40 + off)) = true :=
+  kernelBlock2 0 (by decide)
+private theorem ker0_c3 : ((List.range 20).all fun off => checkKerAt_0 (60 + off)) = true :=
+  kernelBlock3 0 (by decide)
+private theorem ker0_c4 : ((List.range 1).all fun off => checkKerAt_0 (80 + off)) = true :=
+  kernelBlock4 0 (by decide)
 theorem kernel0_ok : reduceMat 1009 rowMatrix *ᵥ kernel0 = 0 := by
   apply kernel_of_checkKernelSpec 18 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel0List kernel0List_len
   intro i
@@ -61,11 +67,16 @@ private def checkKerAt_1 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 18 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 18 rs.i) (tagModNat 3 rs.j) rs colsList kernel1List % 1009) 0
-private theorem ker1_c0 : ((List.range 20).all fun off => checkKerAt_1 (0 + off)) = true := by decide +kernel
-private theorem ker1_c1 : ((List.range 20).all fun off => checkKerAt_1 (20 + off)) = true := by decide +kernel
-private theorem ker1_c2 : ((List.range 20).all fun off => checkKerAt_1 (40 + off)) = true := by decide +kernel
-private theorem ker1_c3 : ((List.range 20).all fun off => checkKerAt_1 (60 + off)) = true := by decide +kernel
-private theorem ker1_c4 : ((List.range 1).all fun off => checkKerAt_1 (80 + off)) = true := by decide +kernel
+private theorem ker1_c0 : ((List.range 20).all fun off => checkKerAt_1 (0 + off)) = true :=
+  kernelBlock0 1 (by decide)
+private theorem ker1_c1 : ((List.range 20).all fun off => checkKerAt_1 (20 + off)) = true :=
+  kernelBlock1 1 (by decide)
+private theorem ker1_c2 : ((List.range 20).all fun off => checkKerAt_1 (40 + off)) = true :=
+  kernelBlock2 1 (by decide)
+private theorem ker1_c3 : ((List.range 20).all fun off => checkKerAt_1 (60 + off)) = true :=
+  kernelBlock3 1 (by decide)
+private theorem ker1_c4 : ((List.range 1).all fun off => checkKerAt_1 (80 + off)) = true :=
+  kernelBlock4 1 (by decide)
 theorem kernel1_ok : reduceMat 1009 rowMatrix *ᵥ kernel1 = 0 := by
   apply kernel_of_checkKernelSpec 18 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel1List kernel1List_len
   intro i
@@ -107,11 +118,16 @@ private def checkKerAt_2 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 18 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 18 rs.i) (tagModNat 3 rs.j) rs colsList kernel2List % 1009) 0
-private theorem ker2_c0 : ((List.range 20).all fun off => checkKerAt_2 (0 + off)) = true := by decide +kernel
-private theorem ker2_c1 : ((List.range 20).all fun off => checkKerAt_2 (20 + off)) = true := by decide +kernel
-private theorem ker2_c2 : ((List.range 20).all fun off => checkKerAt_2 (40 + off)) = true := by decide +kernel
-private theorem ker2_c3 : ((List.range 20).all fun off => checkKerAt_2 (60 + off)) = true := by decide +kernel
-private theorem ker2_c4 : ((List.range 1).all fun off => checkKerAt_2 (80 + off)) = true := by decide +kernel
+private theorem ker2_c0 : ((List.range 20).all fun off => checkKerAt_2 (0 + off)) = true :=
+  kernelBlock0 2 (by decide)
+private theorem ker2_c1 : ((List.range 20).all fun off => checkKerAt_2 (20 + off)) = true :=
+  kernelBlock1 2 (by decide)
+private theorem ker2_c2 : ((List.range 20).all fun off => checkKerAt_2 (40 + off)) = true :=
+  kernelBlock2 2 (by decide)
+private theorem ker2_c3 : ((List.range 20).all fun off => checkKerAt_2 (60 + off)) = true :=
+  kernelBlock3 2 (by decide)
+private theorem ker2_c4 : ((List.range 1).all fun off => checkKerAt_2 (80 + off)) = true :=
+  kernelBlock4 2 (by decide)
 theorem kernel2_ok : reduceMat 1009 rowMatrix *ᵥ kernel2 = 0 := by
   apply kernel_of_checkKernelSpec 18 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel2List kernel2List_len
   intro i
@@ -153,11 +169,16 @@ private def checkKerAt_3 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 18 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 18 rs.i) (tagModNat 3 rs.j) rs colsList kernel3List % 1009) 0
-private theorem ker3_c0 : ((List.range 20).all fun off => checkKerAt_3 (0 + off)) = true := by decide +kernel
-private theorem ker3_c1 : ((List.range 20).all fun off => checkKerAt_3 (20 + off)) = true := by decide +kernel
-private theorem ker3_c2 : ((List.range 20).all fun off => checkKerAt_3 (40 + off)) = true := by decide +kernel
-private theorem ker3_c3 : ((List.range 20).all fun off => checkKerAt_3 (60 + off)) = true := by decide +kernel
-private theorem ker3_c4 : ((List.range 1).all fun off => checkKerAt_3 (80 + off)) = true := by decide +kernel
+private theorem ker3_c0 : ((List.range 20).all fun off => checkKerAt_3 (0 + off)) = true :=
+  kernelBlock0 3 (by decide)
+private theorem ker3_c1 : ((List.range 20).all fun off => checkKerAt_3 (20 + off)) = true :=
+  kernelBlock1 3 (by decide)
+private theorem ker3_c2 : ((List.range 20).all fun off => checkKerAt_3 (40 + off)) = true :=
+  kernelBlock2 3 (by decide)
+private theorem ker3_c3 : ((List.range 20).all fun off => checkKerAt_3 (60 + off)) = true :=
+  kernelBlock3 3 (by decide)
+private theorem ker3_c4 : ((List.range 1).all fun off => checkKerAt_3 (80 + off)) = true :=
+  kernelBlock4 3 (by decide)
 theorem kernel3_ok : reduceMat 1009 rowMatrix *ᵥ kernel3 = 0 := by
   apply kernel_of_checkKernelSpec 18 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel3List kernel3List_len
   intro i
@@ -199,11 +220,16 @@ private def checkKerAt_4 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 18 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 18 rs.i) (tagModNat 3 rs.j) rs colsList kernel4List % 1009) 0
-private theorem ker4_c0 : ((List.range 20).all fun off => checkKerAt_4 (0 + off)) = true := by decide +kernel
-private theorem ker4_c1 : ((List.range 20).all fun off => checkKerAt_4 (20 + off)) = true := by decide +kernel
-private theorem ker4_c2 : ((List.range 20).all fun off => checkKerAt_4 (40 + off)) = true := by decide +kernel
-private theorem ker4_c3 : ((List.range 20).all fun off => checkKerAt_4 (60 + off)) = true := by decide +kernel
-private theorem ker4_c4 : ((List.range 1).all fun off => checkKerAt_4 (80 + off)) = true := by decide +kernel
+private theorem ker4_c0 : ((List.range 20).all fun off => checkKerAt_4 (0 + off)) = true :=
+  kernelBlock0 4 (by decide)
+private theorem ker4_c1 : ((List.range 20).all fun off => checkKerAt_4 (20 + off)) = true :=
+  kernelBlock1 4 (by decide)
+private theorem ker4_c2 : ((List.range 20).all fun off => checkKerAt_4 (40 + off)) = true :=
+  kernelBlock2 4 (by decide)
+private theorem ker4_c3 : ((List.range 20).all fun off => checkKerAt_4 (60 + off)) = true :=
+  kernelBlock3 4 (by decide)
+private theorem ker4_c4 : ((List.range 1).all fun off => checkKerAt_4 (80 + off)) = true :=
+  kernelBlock4 4 (by decide)
 theorem kernel4_ok : reduceMat 1009 rowMatrix *ᵥ kernel4 = 0 := by
   apply kernel_of_checkKernelSpec 18 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel4List kernel4List_len
   intro i

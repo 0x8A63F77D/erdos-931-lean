@@ -244,8 +244,45 @@ theorem kernel_range {cs rs : List (List Nat)} (h : checkKernelChunk cs rs = tru
   intro r hr
   exact h r (List.mem_of_mem_drop (List.mem_of_mem_take hr))
 
+theorem dotZ_eq_dotNat (xs ys : List ℕ) : dotZ xs ys = dotNat xs ys := by
+  induction xs generalizing ys with
+  | nil => rfl
+  | cons x xs ih =>
+    cases ys with
+    | nil => rfl
+    | cons y ys => rw [dotZ, dotNat, ih]
+
+private theorem cols_of_row {r : List ℕ} {cs : List (List ℕ)} {i j : ℕ}
+    (h : checkInvRow r cs i j = true) : checkCols 1009 i r j cs = true := by
+  induction cs generalizing j with
+  | nil => rfl
+  | cons c cs ih =>
+    simp only [checkInvRow, Bool.and_eq_true, Nat.beq_eq] at h
+    rw [checkCols, Bool.and_eq_true, decide_eq_true_eq, dotZ_eq_dotNat]
+    exact ⟨by simpa only [eq_comm (a := i) (b := j)] using h.1, ih h.2⟩
+
+private theorem row_at {cs rs : List (List ℕ)} {start : ℕ}
+    (h : checkInvChunk cs rs start = true) (i : ℕ) (hi : i < rs.length) :
+    checkInvRow (rs.getD i []) cs (start + i) 0 = true := by
+  induction rs generalizing start i with
+  | nil => simp at hi
+  | cons r rs ih =>
+    rw [checkInvChunk, Bool.and_eq_true] at h
+    cases i with
+    | zero => exact h.1
+    | succ i =>
+      rw [List.getD_cons_succ, show start + i.succ = start + 1 + i by omega]
+      exact ih h.2 i (by simpa using hi)
+
+theorem cols_at {cs rs : List (List ℕ)} {n : ℕ}
+    (hn : rs.length = n) (h : checkInvChunk cs rs 0 = true) (i : ℕ) (hi : i < n) :
+    checkCols 1009 i (rs.getD i []) 0 cs = true := by
+  apply cols_of_row
+  simpa only [Nat.zero_add] using row_at h i (hn.symm ▸ hi)
+
 end
 end Conjectures.Erdos.P931.IntegerDense
 
 #print axioms Conjectures.Erdos.P931.IntegerDense.full_inv
 #print axioms Conjectures.Erdos.P931.IntegerDense.full_kernel
+#print axioms Conjectures.Erdos.P931.IntegerDense.cols_at

@@ -1,4 +1,5 @@
 module
+public import Erdos931.Integer.Parameters.K8L3D3.IntegerMultiK8L3D3S0FKerProducts
 public import Erdos931.Integer.Parameters.K8L3D3.IntegerMultiK8L3D3S0FBase
 
 @[expose] public section
@@ -15,17 +16,28 @@ private def checkKerAt_3 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 8 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 8 rs.i) (tagModNat 3 rs.j) rs colsList kernel3List % 1009) 0
-private theorem ker3_c0 : ((List.range 15).all fun off => checkKerAt_3 (0 + off)) = true := by decide +kernel
-private theorem ker3_c1 : ((List.range 15).all fun off => checkKerAt_3 (15 + off)) = true := by decide +kernel
-private theorem ker3_c2 : ((List.range 15).all fun off => checkKerAt_3 (30 + off)) = true := by decide +kernel
-private theorem ker3_c3 : ((List.range 15).all fun off => checkKerAt_3 (45 + off)) = true := by decide +kernel
-private theorem ker3_c4 : ((List.range 15).all fun off => checkKerAt_3 (60 + off)) = true := by decide +kernel
-private theorem ker3_c5 : ((List.range 15).all fun off => checkKerAt_3 (75 + off)) = true := by decide +kernel
-private theorem ker3_c6 : ((List.range 15).all fun off => checkKerAt_3 (90 + off)) = true := by decide +kernel
-private theorem ker3_c7 : ((List.range 15).all fun off => checkKerAt_3 (105 + off)) = true := by decide +kernel
-private theorem ker3_c8 : ((List.range 15).all fun off => checkKerAt_3 (120 + off)) = true := by decide +kernel
-private theorem ker3_c9 : ((List.range 15).all fun off => checkKerAt_3 (135 + off)) = true := by decide +kernel
-private theorem ker3_c10 : ((List.range 6).all fun off => checkKerAt_3 (150 + off)) = true := by decide +kernel
+private theorem ker3_c0 : ((List.range 15).all fun off => checkKerAt_3 (0 + off)) = true :=
+  kernelBlock0 3 (by decide)
+private theorem ker3_c1 : ((List.range 15).all fun off => checkKerAt_3 (15 + off)) = true :=
+  kernelBlock1 3 (by decide)
+private theorem ker3_c2 : ((List.range 15).all fun off => checkKerAt_3 (30 + off)) = true :=
+  kernelBlock2 3 (by decide)
+private theorem ker3_c3 : ((List.range 15).all fun off => checkKerAt_3 (45 + off)) = true :=
+  kernelBlock3 3 (by decide)
+private theorem ker3_c4 : ((List.range 15).all fun off => checkKerAt_3 (60 + off)) = true :=
+  kernelBlock4 3 (by decide)
+private theorem ker3_c5 : ((List.range 15).all fun off => checkKerAt_3 (75 + off)) = true :=
+  kernelBlock5 3 (by decide)
+private theorem ker3_c6 : ((List.range 15).all fun off => checkKerAt_3 (90 + off)) = true :=
+  kernelBlock6 3 (by decide)
+private theorem ker3_c7 : ((List.range 15).all fun off => checkKerAt_3 (105 + off)) = true :=
+  kernelBlock7 3 (by decide)
+private theorem ker3_c8 : ((List.range 15).all fun off => checkKerAt_3 (120 + off)) = true :=
+  kernelBlock8 3 (by decide)
+private theorem ker3_c9 : ((List.range 15).all fun off => checkKerAt_3 (135 + off)) = true :=
+  kernelBlock9 3 (by decide)
+private theorem ker3_c10 : ((List.range 6).all fun off => checkKerAt_3 (150 + off)) = true :=
+  kernelBlock10 3 (by decide)
 theorem kernel3_ok : reduceMat 1009 rowMatrix *ᵥ kernel3 = 0 := by
   apply kernel_of_checkKernelSpec 8 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel3List kernel3List_len
   intro i

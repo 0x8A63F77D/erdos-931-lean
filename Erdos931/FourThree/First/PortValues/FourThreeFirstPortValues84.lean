@@ -5,57 +5,60 @@ public import Erdos931.FourThree.First.Core.FourThreeFirstPortBJoin
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue84_0_0_batch :
+    ((((sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry110.2) && (sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry111.2)) && ((sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry112.2) && (sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry113.2))) && (((sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry114.2) && (sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry118.2)) && ((sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry119.2) && (sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry120.2)))) = true := by decide +kernel
+
 theorem firstPortValue84_0_0 : firstRowOk ((84,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry110 firstPortBLookup110 (by decide +kernel)
+  firstPortEval 84 firstBEntry110 firstPortBLookup110 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).1).1).1))
 #print axioms firstPortValue84_0_0
 
 theorem firstPortKey84_0_0 : decide (((84,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem110)
 #print axioms firstPortKey84_0_0
 
 theorem firstPortValue84_0_1 : firstRowOk ((84,⟨3,0,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry111 firstPortBLookup111 (by decide +kernel)
+  firstPortEval 84 firstBEntry111 firstPortBLookup111 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).1).1).2))
 #print axioms firstPortValue84_0_1
 
 theorem firstPortKey84_0_1 : decide (((84,⟨3,0,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem111)
 #print axioms firstPortKey84_0_1
 
 theorem firstPortValue84_0_2 : firstRowOk ((84,⟨3,0,1,1,2,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry112 firstPortBLookup112 (by decide +kernel)
+  firstPortEval 84 firstBEntry112 firstPortBLookup112 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).1).2).1))
 #print axioms firstPortValue84_0_2
 
 theorem firstPortKey84_0_2 : decide (((84,⟨3,0,1,1,2,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem112)
 #print axioms firstPortKey84_0_2
 
 theorem firstPortValue84_0_3 : firstRowOk ((84,⟨3,0,1,1,3,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry113 firstPortBLookup113 (by decide +kernel)
+  firstPortEval 84 firstBEntry113 firstPortBLookup113 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).1).2).2))
 #print axioms firstPortValue84_0_3
 
 theorem firstPortKey84_0_3 : decide (((84,⟨3,0,1,1,3,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem113)
 #print axioms firstPortKey84_0_3
 
 theorem firstPortValue84_0_4 : firstRowOk ((84,⟨3,0,1,1,4,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry114 firstPortBLookup114 (by decide +kernel)
+  firstPortEval 84 firstBEntry114 firstPortBLookup114 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).2).1).1))
 #print axioms firstPortValue84_0_4
 
 theorem firstPortKey84_0_4 : decide (((84,⟨3,0,1,1,4,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem114)
 #print axioms firstPortKey84_0_4
 
 theorem firstPortValue84_0_5 : firstRowOk ((84,⟨3,0,1,1,0,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry118 firstPortBLookup118 (by decide +kernel)
+  firstPortEval 84 firstBEntry118 firstPortBLookup118 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).2).1).2))
 #print axioms firstPortValue84_0_5
 
 theorem firstPortKey84_0_5 : decide (((84,⟨3,0,1,1,0,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem118)
 #print axioms firstPortKey84_0_5
 
 theorem firstPortValue84_0_6 : firstRowOk ((84,⟨3,0,1,1,1,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry119 firstPortBLookup119 (by decide +kernel)
+  firstPortEval 84 firstBEntry119 firstPortBLookup119 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).2).2).1))
 #print axioms firstPortValue84_0_6
 
 theorem firstPortKey84_0_6 : decide (((84,⟨3,0,1,1,1,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem119)
 #print axioms firstPortKey84_0_6
 
 theorem firstPortValue84_0_7 : firstRowOk ((84,⟨3,0,1,1,2,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry120 firstPortBLookup120 (by decide +kernel)
+  firstPortEval 84 firstBEntry120 firstPortBLookup120 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue84_0_0_batch).2).2).2))
 #print axioms firstPortValue84_0_7
 
 theorem firstPortKey84_0_7 : decide (((84,⟨3,0,1,1,2,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem120)
@@ -70,8 +73,11 @@ theorem firstPortKeys84Part0 : firstR84Part0.all (fun p => decide (p.2 ∈ first
   exact ⟨firstPortKey84_0_0, firstPortKey84_0_1, firstPortKey84_0_2, firstPortKey84_0_3, firstPortKey84_0_4, firstPortKey84_0_5, firstPortKey84_0_6, firstPortKey84_0_7, True.intro⟩
 #print axioms firstPortKeys84Part0
 
+private theorem firstPortValue84_1_0_batch :
+    (sparseRow (firstLookupBlock firstBlockCache 84) firstBEntry124.2) = true := by decide +kernel
+
 theorem firstPortValue84_1_0 : firstRowOk ((84,⟨3,0,1,1,0,2⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 84 firstBEntry124 firstPortBLookup124 (by decide +kernel)
+  firstPortEval 84 firstBEntry124 firstPortBLookup124 (decide_eq_true (sparseRow_zero firstPortValue84_1_0_batch))
 #print axioms firstPortValue84_1_0
 
 theorem firstPortKey84_1_0 : decide (((84,⟨3,0,1,1,0,2⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem124)
@@ -98,36 +104,39 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue85_0_0_batch :
+    (((sparseRow (firstLookupBlock firstBlockCache 85) firstBEntry110.2) && (sparseRow (firstLookupBlock firstBlockCache 85) firstBEntry111.2)) && ((sparseRow (firstLookupBlock firstBlockCache 85) firstBEntry112.2) && ((sparseRow (firstLookupBlock firstBlockCache 85) firstBEntry118.2) && (sparseRow (firstLookupBlock firstBlockCache 85) firstBEntry154.2)))) = true := by decide +kernel
+
 theorem firstPortValue85_0_0 : firstRowOk ((85,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 85 firstBEntry110 firstPortBLookup110 (by decide +kernel)
+  firstPortEval 85 firstBEntry110 firstPortBLookup110 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue85_0_0_batch).1).1))
 #print axioms firstPortValue85_0_0
 
 theorem firstPortKey85_0_0 : decide (((85,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem110)
 #print axioms firstPortKey85_0_0
 
 theorem firstPortValue85_0_1 : firstRowOk ((85,⟨3,0,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 85 firstBEntry111 firstPortBLookup111 (by decide +kernel)
+  firstPortEval 85 firstBEntry111 firstPortBLookup111 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue85_0_0_batch).1).2))
 #print axioms firstPortValue85_0_1
 
 theorem firstPortKey85_0_1 : decide (((85,⟨3,0,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem111)
 #print axioms firstPortKey85_0_1
 
 theorem firstPortValue85_0_2 : firstRowOk ((85,⟨3,0,1,1,2,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 85 firstBEntry112 firstPortBLookup112 (by decide +kernel)
+  firstPortEval 85 firstBEntry112 firstPortBLookup112 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue85_0_0_batch).2).1))
 #print axioms firstPortValue85_0_2
 
 theorem firstPortKey85_0_2 : decide (((85,⟨3,0,1,1,2,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem112)
 #print axioms firstPortKey85_0_2
 
 theorem firstPortValue85_0_3 : firstRowOk ((85,⟨3,0,1,1,0,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 85 firstBEntry118 firstPortBLookup118 (by decide +kernel)
+  firstPortEval 85 firstBEntry118 firstPortBLookup118 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue85_0_0_batch).2).2).1))
 #print axioms firstPortValue85_0_3
 
 theorem firstPortKey85_0_3 : decide (((85,⟨3,0,1,1,0,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem118)
 #print axioms firstPortKey85_0_3
 
 theorem firstPortValue85_0_4 : firstRowOk ((85,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 85 firstBEntry154 firstPortBLookup154 (by decide +kernel)
+  firstPortEval 85 firstBEntry154 firstPortBLookup154 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue85_0_0_batch).2).2).2))
 #print axioms firstPortValue85_0_4
 
 theorem firstPortKey85_0_4 : decide (((85,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
@@ -152,22 +161,25 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue86_0_0_batch :
+    ((sparseRow (firstLookupBlock firstBlockCache 86) firstBEntry110.2) && ((sparseRow (firstLookupBlock firstBlockCache 86) firstBEntry154.2) && (sparseRow (firstLookupBlock firstBlockCache 86) firstBEntry155.2))) = true := by decide +kernel
+
 theorem firstPortValue86_0_0 : firstRowOk ((86,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 86 firstBEntry110 firstPortBLookup110 (by decide +kernel)
+  firstPortEval 86 firstBEntry110 firstPortBLookup110 (decide_eq_true (sparseRow_zero (sparseRow_split firstPortValue86_0_0_batch).1))
 #print axioms firstPortValue86_0_0
 
 theorem firstPortKey86_0_0 : decide (((86,⟨3,0,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem110)
 #print axioms firstPortKey86_0_0
 
 theorem firstPortValue86_0_1 : firstRowOk ((86,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 86 firstBEntry154 firstPortBLookup154 (by decide +kernel)
+  firstPortEval 86 firstBEntry154 firstPortBLookup154 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue86_0_0_batch).2).1))
 #print axioms firstPortValue86_0_1
 
 theorem firstPortKey86_0_1 : decide (((86,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
 #print axioms firstPortKey86_0_1
 
 theorem firstPortValue86_0_2 : firstRowOk ((86,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 86 firstBEntry155 firstPortBLookup155 (by decide +kernel)
+  firstPortEval 86 firstBEntry155 firstPortBLookup155 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue86_0_0_batch).2).2))
 #print axioms firstPortValue86_0_2
 
 theorem firstPortKey86_0_2 : decide (((86,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem155)
@@ -192,29 +204,32 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue87_0_0_batch :
+    (((sparseRow (firstLookupBlock firstBlockCache 87) firstBEntry154.2) && (sparseRow (firstLookupBlock firstBlockCache 87) firstBEntry155.2)) && ((sparseRow (firstLookupBlock firstBlockCache 87) firstBEntry156.2) && (sparseRow (firstLookupBlock firstBlockCache 87) firstBEntry157.2))) = true := by decide +kernel
+
 theorem firstPortValue87_0_0 : firstRowOk ((87,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 87 firstBEntry154 firstPortBLookup154 (by decide +kernel)
+  firstPortEval 87 firstBEntry154 firstPortBLookup154 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue87_0_0_batch).1).1))
 #print axioms firstPortValue87_0_0
 
 theorem firstPortKey87_0_0 : decide (((87,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
 #print axioms firstPortKey87_0_0
 
 theorem firstPortValue87_0_1 : firstRowOk ((87,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 87 firstBEntry155 firstPortBLookup155 (by decide +kernel)
+  firstPortEval 87 firstBEntry155 firstPortBLookup155 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue87_0_0_batch).1).2))
 #print axioms firstPortValue87_0_1
 
 theorem firstPortKey87_0_1 : decide (((87,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem155)
 #print axioms firstPortKey87_0_1
 
 theorem firstPortValue87_0_2 : firstRowOk ((87,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 87 firstBEntry156 firstPortBLookup156 (by decide +kernel)
+  firstPortEval 87 firstBEntry156 firstPortBLookup156 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue87_0_0_batch).2).1))
 #print axioms firstPortValue87_0_2
 
 theorem firstPortKey87_0_2 : decide (((87,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem156)
 #print axioms firstPortKey87_0_2
 
 theorem firstPortValue87_0_3 : firstRowOk ((87,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 87 firstBEntry157 firstPortBLookup157 (by decide +kernel)
+  firstPortEval 87 firstBEntry157 firstPortBLookup157 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue87_0_0_batch).2).2))
 #print axioms firstPortValue87_0_3
 
 theorem firstPortKey87_0_3 : decide (((87,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem157)
@@ -239,43 +254,46 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
+private theorem firstPortValue88_0_0_batch :
+    (((sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry154.2) && ((sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry155.2) && (sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry156.2))) && ((sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry159.2) && ((sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry157.2) && (sparseRow (firstLookupBlock firstBlockCache 88) firstBEntry160.2)))) = true := by decide +kernel
+
 theorem firstPortValue88_0_0 : firstRowOk ((88,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry154 firstPortBLookup154 (by decide +kernel)
+  firstPortEval 88 firstBEntry154 firstPortBLookup154 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).1).1))
 #print axioms firstPortValue88_0_0
 
 theorem firstPortKey88_0_0 : decide (((88,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
 #print axioms firstPortKey88_0_0
 
 theorem firstPortValue88_0_1 : firstRowOk ((88,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry155 firstPortBLookup155 (by decide +kernel)
+  firstPortEval 88 firstBEntry155 firstPortBLookup155 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).1).2).1))
 #print axioms firstPortValue88_0_1
 
 theorem firstPortKey88_0_1 : decide (((88,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem155)
 #print axioms firstPortKey88_0_1
 
 theorem firstPortValue88_0_2 : firstRowOk ((88,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry156 firstPortBLookup156 (by decide +kernel)
+  firstPortEval 88 firstBEntry156 firstPortBLookup156 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).1).2).2))
 #print axioms firstPortValue88_0_2
 
 theorem firstPortKey88_0_2 : decide (((88,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem156)
 #print axioms firstPortKey88_0_2
 
 theorem firstPortValue88_0_3 : firstRowOk ((88,⟨3,1,1,1,3,0⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry159 firstPortBLookup159 (by decide +kernel)
+  firstPortEval 88 firstBEntry159 firstPortBLookup159 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).2).1))
 #print axioms firstPortValue88_0_3
 
 theorem firstPortKey88_0_3 : decide (((88,⟨3,1,1,1,3,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem159)
 #print axioms firstPortKey88_0_3
 
 theorem firstPortValue88_0_4 : firstRowOk ((88,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry157 firstPortBLookup157 (by decide +kernel)
+  firstPortEval 88 firstBEntry157 firstPortBLookup157 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).2).2).1))
 #print axioms firstPortValue88_0_4
 
 theorem firstPortKey88_0_4 : decide (((88,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem157)
 #print axioms firstPortKey88_0_4
 
 theorem firstPortValue88_0_5 : firstRowOk ((88,⟨3,1,1,1,1,1⟩) : ℕ × FirstRowKey) = true :=
-  firstPortEval 88 firstBEntry160 firstPortBLookup160 (by decide +kernel)
+  firstPortEval 88 firstBEntry160 firstPortBLookup160 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue88_0_0_batch).2).2).2))
 #print axioms firstPortValue88_0_5
 
 theorem firstPortKey88_0_5 : decide (((88,⟨3,1,1,1,1,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem160)
@@ -300,81 +318,60 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstPortValue89_0_0 : firstRowOk ((89,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,0,0⟩ : FirstRowKey) = firstBEntry154.1 from rfl, firstPortBLookup154]
-  decide +kernel
+private theorem firstPortValue89_0_0_batch :
+    ((((sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry154.2) && (sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry155.2)) && ((sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry156.2) && (sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry159.2))) && (((sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry162.2) && (sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry157.2)) && ((sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry160.2) && (sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry163.2)))) = true := by decide +kernel
+
+theorem firstPortValue89_0_0 : firstRowOk ((89,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry154 firstPortBLookup154 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).1).1).1))
 #print axioms firstPortValue89_0_0
 
 theorem firstPortKey89_0_0 : decide (((89,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
 #print axioms firstPortKey89_0_0
 
-theorem firstPortValue89_0_1 : firstRowOk ((89,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,1,0⟩ : FirstRowKey) = firstBEntry155.1 from rfl, firstPortBLookup155]
-  decide +kernel
+theorem firstPortValue89_0_1 : firstRowOk ((89,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry155 firstPortBLookup155 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).1).1).2))
 #print axioms firstPortValue89_0_1
 
 theorem firstPortKey89_0_1 : decide (((89,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem155)
 #print axioms firstPortKey89_0_1
 
-theorem firstPortValue89_0_2 : firstRowOk ((89,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,2,0⟩ : FirstRowKey) = firstBEntry156.1 from rfl, firstPortBLookup156]
-  decide +kernel
+theorem firstPortValue89_0_2 : firstRowOk ((89,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry156 firstPortBLookup156 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).1).2).1))
 #print axioms firstPortValue89_0_2
 
 theorem firstPortKey89_0_2 : decide (((89,⟨3,1,1,1,2,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem156)
 #print axioms firstPortKey89_0_2
 
-theorem firstPortValue89_0_3 : firstRowOk ((89,⟨3,1,1,1,3,0⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,3,0⟩ : FirstRowKey) = firstBEntry159.1 from rfl, firstPortBLookup159]
-  decide +kernel
+theorem firstPortValue89_0_3 : firstRowOk ((89,⟨3,1,1,1,3,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry159 firstPortBLookup159 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).1).2).2))
 #print axioms firstPortValue89_0_3
 
 theorem firstPortKey89_0_3 : decide (((89,⟨3,1,1,1,3,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem159)
 #print axioms firstPortKey89_0_3
 
-theorem firstPortValue89_0_4 : firstRowOk ((89,⟨3,1,1,1,4,0⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,4,0⟩ : FirstRowKey) = firstBEntry162.1 from rfl, firstPortBLookup162]
-  decide +kernel
+theorem firstPortValue89_0_4 : firstRowOk ((89,⟨3,1,1,1,4,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry162 firstPortBLookup162 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).2).1).1))
 #print axioms firstPortValue89_0_4
 
 theorem firstPortKey89_0_4 : decide (((89,⟨3,1,1,1,4,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem162)
 #print axioms firstPortKey89_0_4
 
-theorem firstPortValue89_0_5 : firstRowOk ((89,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,0,1⟩ : FirstRowKey) = firstBEntry157.1 from rfl, firstPortBLookup157]
-  decide +kernel
+theorem firstPortValue89_0_5 : firstRowOk ((89,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry157 firstPortBLookup157 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).2).1).2))
 #print axioms firstPortValue89_0_5
 
 theorem firstPortKey89_0_5 : decide (((89,⟨3,1,1,1,0,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem157)
 #print axioms firstPortKey89_0_5
 
-theorem firstPortValue89_0_6 : firstRowOk ((89,⟨3,1,1,1,1,1⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,1,1⟩ : FirstRowKey) = firstBEntry160.1 from rfl, firstPortBLookup160]
-  decide +kernel
+theorem firstPortValue89_0_6 : firstRowOk ((89,⟨3,1,1,1,1,1⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry160 firstPortBLookup160 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).2).2).1))
 #print axioms firstPortValue89_0_6
 
 theorem firstPortKey89_0_6 : decide (((89,⟨3,1,1,1,1,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem160)
 #print axioms firstPortKey89_0_6
 
-theorem firstPortValue89_0_7 : firstRowOk ((89,⟨3,1,1,1,2,1⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,2,1⟩ : FirstRowKey) = firstBEntry163.1 from rfl, firstPortBLookup163]
-  decide +kernel
+theorem firstPortValue89_0_7 : firstRowOk ((89,⟨3,1,1,1,2,1⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry163 firstPortBLookup163 (decide_eq_true (sparseRow_zero (sparseRow_split (sparseRow_split (sparseRow_split firstPortValue89_0_0_batch).2).2).2))
 #print axioms firstPortValue89_0_7
 
 theorem firstPortKey89_0_7 : decide (((89,⟨3,1,1,1,2,1⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem163)
@@ -389,11 +386,11 @@ theorem firstPortKeys89Part0 : firstR89Part0.all (fun p => decide (p.2 ∈ first
   exact ⟨firstPortKey89_0_0, firstPortKey89_0_1, firstPortKey89_0_2, firstPortKey89_0_3, firstPortKey89_0_4, firstPortKey89_0_5, firstPortKey89_0_6, firstPortKey89_0_7, True.intro⟩
 #print axioms firstPortKeys89Part0
 
-theorem firstPortValue89_1_0 : firstRowOk ((89,⟨3,1,1,1,0,2⟩) : ℕ × FirstRowKey) = true := by
-  unfold firstRowOk firstRowValue
-  apply decide_eq_true
-  rw [show (⟨3,1,1,1,0,2⟩ : FirstRowKey) = firstBEntry164.1 from rfl, firstPortBLookup164]
-  decide +kernel
+private theorem firstPortValue89_1_0_batch :
+    (sparseRow (firstLookupBlock firstBlockCache 89) firstBEntry164.2) = true := by decide +kernel
+
+theorem firstPortValue89_1_0 : firstRowOk ((89,⟨3,1,1,1,0,2⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 89 firstBEntry164 firstPortBLookup164 (decide_eq_true (sparseRow_zero firstPortValue89_1_0_batch))
 #print axioms firstPortValue89_1_0
 
 theorem firstPortKey89_1_0 : decide (((89,⟨3,1,1,1,0,2⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem164)

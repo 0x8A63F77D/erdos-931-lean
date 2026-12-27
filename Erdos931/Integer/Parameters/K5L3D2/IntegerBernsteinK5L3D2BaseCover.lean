@@ -10,7 +10,7 @@ open IntegerOrdinarySmallChecks IntegerFastChecks IntegerMultiChecks IntegerBern
 open scoped BigOperators
 noncomputable section
 
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 def colsList : List (Col 13) := [
   ⟨0,0,0,by decide⟩,

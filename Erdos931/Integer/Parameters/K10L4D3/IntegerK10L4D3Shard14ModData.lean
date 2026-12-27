@@ -9,7 +9,7 @@ open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernel
 open IntegerFastChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 local instance : NeZero 1009 := ⟨by decide⟩
 
 theorem inverse_ok : inverse * reduceMat 1009 (pivotBlock rowMatrix pivot) = 1 := by

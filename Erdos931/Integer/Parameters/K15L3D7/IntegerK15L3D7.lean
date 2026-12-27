@@ -10,7 +10,7 @@ open Matrix GeneralFirstOrder IntegerHomogeneousRows IntegerCommonProjective
 open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernelLift IntegerOrdinarySmallChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 def cols : Fin 15→Col 4 :=
   ![⟨1,0,0,by decide⟩,

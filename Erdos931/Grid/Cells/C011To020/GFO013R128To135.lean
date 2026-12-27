@@ -5,14 +5,14 @@ public import Erdos931.Grid.Cells.C011To020.GFO013Lite
 
 namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
 
-theorem ray128 : [⟨1,2,1,0,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray129 : [⟨1,2,1,1,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray130 : [⟨1,2,2,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray131 : [⟨1,2,2,0,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray132 : [⟨1,2,3,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray133 : [⟨2,1,0,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray134 : [⟨2,1,0,0,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray135 : [⟨2,1,0,0,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray128 : [⟨1,2,1,0,2⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray129 : [⟨1,2,1,1,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray130 : [⟨1,2,2,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray131 : [⟨1,2,2,0,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray132 : [⟨1,2,3,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray133 : [⟨2,1,0,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray134 : [⟨2,1,0,0,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray135 : [⟨2,1,0,0,2⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
 
 theorem packed128To135 : [
   ⟨1,2,1,0,2⟩,
@@ -31,14 +31,14 @@ end Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
 
 namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
 
-theorem ray136 : [⟨2,1,0,0,3⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray137 : [⟨2,1,0,1,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray138 : [⟨2,1,0,1,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray139 : [⟨2,1,0,1,2⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray140 : [⟨2,1,0,2,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray141 : [⟨2,1,0,2,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray142 : [⟨2,1,0,3,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray143 : [⟨2,1,1,0,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray136 : [⟨2,1,0,0,3⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray137 : [⟨2,1,0,1,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray138 : [⟨2,1,0,1,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray139 : [⟨2,1,0,1,2⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray140 : [⟨2,1,0,2,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray141 : [⟨2,1,0,2,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray142 : [⟨2,1,0,3,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray143 : [⟨2,1,1,0,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
 
 theorem packed136To143 : [
   ⟨2,1,0,0,3⟩,
@@ -57,8 +57,8 @@ end Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
 
 namespace Conjectures.Erdos.P931.GeneralFirstOrder.Radix.GFO013
 
-theorem ray144 : [⟨2,1,1,0,1⟩].all (check I J base (top :: terms)) = true := by decide +kernel
-theorem ray145 : [⟨2,1,1,1,0⟩].all (check I J base (top :: terms)) = true := by decide +kernel
+theorem ray144 : [⟨2,1,1,0,1⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
+theorem ray145 : [⟨2,1,1,1,0⟩].all (check I J base (top :: terms)) = true := verify (by decide +kernel)
 
 theorem packed144To145 : [
   ⟨2,1,1,0,1⟩,

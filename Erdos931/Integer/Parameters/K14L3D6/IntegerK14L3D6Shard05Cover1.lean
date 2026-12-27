@@ -1,4 +1,5 @@
 module
+public import Erdos931.Integer.IntegerShardCover
 public import Erdos931.Integer.Parameters.K14L3D6.IntegerK14L3D6Shard04Cover0
 
 @[expose] public section
@@ -9,10 +10,12 @@ open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernel
 open IntegerFastChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 local instance : NeZero 1009 := ⟨by decide⟩
 
-theorem coverPart2 : coverChunk2.all (fun a : Need => decide (∀ j : Fin 66,(intEntry 14 3 a (cols j):ℚ)=combine (comb a) (fun i => (rowMatrix i j:ℚ)))) = true := by decide +kernel
-theorem coverPart3 : coverChunk3.all (fun a : Need => decide (∀ j : Fin 66,(intEntry 14 3 a (cols j):ℚ)=combine (comb a) (fun i => (rowMatrix i j:ℚ)))) = true := by decide +kernel
+theorem coverPart2 : coverChunk2.all (fun a : Need => decide (∀ j : Fin 66,(intEntry 14 3 a (cols j):ℚ)=combine (comb a) (fun i => (rowMatrix i j:ℚ)))) = true :=
+  IntegerShardCover.verify (by decide +kernel)
+theorem coverPart3 : coverChunk3.all (fun a : Need => decide (∀ j : Fin 66,(intEntry 14 3 a (cols j):ℚ)=combine (comb a) (fun i => (rowMatrix i j:ℚ)))) = true :=
+  IntegerShardCover.verify (by decide +kernel)
 end
 end Conjectures.Erdos.P931.IntegerK14L3D6

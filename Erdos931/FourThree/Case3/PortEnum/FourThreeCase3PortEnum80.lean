@@ -5,160 +5,128 @@ public import Erdos931.FourThree.Case3.Core.FourThreeCase3PortSlices
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum80 : case3RowBlockCheck 80 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt80]
-  decide +kernel
+theorem case3Enum80 : case3RowBlockCheck 80 = true :=
+  case3BoundedRows_check 80 case3SliceAt80 (by decide +kernel)
 #print axioms case3Enum80
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum81 : case3RowBlockCheck 81 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt81]
-  decide +kernel
+theorem case3Enum81 : case3RowBlockCheck 81 = true :=
+  case3BoundedRows_check 81 case3SliceAt81 (by decide +kernel)
 #print axioms case3Enum81
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum82 : case3RowBlockCheck 82 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt82]
-  decide +kernel
+theorem case3Enum82 : case3RowBlockCheck 82 = true :=
+  case3BoundedRows_check 82 case3SliceAt82 (by decide +kernel)
 #print axioms case3Enum82
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum83 : case3RowBlockCheck 83 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt83]
-  decide +kernel
+theorem case3Enum83 : case3RowBlockCheck 83 = true :=
+  case3BoundedRows_check 83 case3SliceAt83 (by decide +kernel)
 #print axioms case3Enum83
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum84 : case3RowBlockCheck 84 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt84]
-  decide +kernel
+theorem case3Enum84 : case3RowBlockCheck 84 = true :=
+  case3BoundedRows_check 84 case3SliceAt84 (by decide +kernel)
 #print axioms case3Enum84
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum85 : case3RowBlockCheck 85 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt85]
-  decide +kernel
+theorem case3Enum85 : case3RowBlockCheck 85 = true :=
+  case3BoundedRows_check 85 case3SliceAt85 (by decide +kernel)
 #print axioms case3Enum85
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum86 : case3RowBlockCheck 86 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt86]
-  decide +kernel
+theorem case3Enum86 : case3RowBlockCheck 86 = true :=
+  case3BoundedRows_check 86 case3SliceAt86 (by decide +kernel)
 #print axioms case3Enum86
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum87 : case3RowBlockCheck 87 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt87]
-  decide +kernel
+theorem case3Enum87 : case3RowBlockCheck 87 = true :=
+  case3BoundedRows_check 87 case3SliceAt87 (by decide +kernel)
 #print axioms case3Enum87
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum88 : case3RowBlockCheck 88 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt88]
-  decide +kernel
+theorem case3Enum88 : case3RowBlockCheck 88 = true :=
+  case3BoundedRows_check 88 case3SliceAt88 (by decide +kernel)
 #print axioms case3Enum88
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum89 : case3RowBlockCheck 89 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt89]
-  decide +kernel
+theorem case3Enum89 : case3RowBlockCheck 89 = true :=
+  case3BoundedRows_check 89 case3SliceAt89 (by decide +kernel)
 #print axioms case3Enum89
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum90 : case3RowBlockCheck 90 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt90]
-  decide +kernel
+theorem case3Enum90 : case3RowBlockCheck 90 = true :=
+  case3BoundedRows_check 90 case3SliceAt90 (by decide +kernel)
 #print axioms case3Enum90
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum91 : case3RowBlockCheck 91 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt91]
-  decide +kernel
+theorem case3Enum91 : case3RowBlockCheck 91 = true :=
+  case3BoundedRows_check 91 case3SliceAt91 (by decide +kernel)
 #print axioms case3Enum91
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum92 : case3RowBlockCheck 92 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt92]
-  decide +kernel
+theorem case3Enum92 : case3RowBlockCheck 92 = true :=
+  case3BoundedRows_check 92 case3SliceAt92 (by decide +kernel)
 #print axioms case3Enum92
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum93 : case3RowBlockCheck 93 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt93]
-  decide +kernel
+theorem case3Enum93 : case3RowBlockCheck 93 = true :=
+  case3BoundedRows_check 93 case3SliceAt93 (by decide +kernel)
 #print axioms case3Enum93
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum94 : case3RowBlockCheck 94 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt94]
-  decide +kernel
+theorem case3Enum94 : case3RowBlockCheck 94 = true :=
+  case3BoundedRows_check 94 case3SliceAt94 (by decide +kernel)
 #print axioms case3Enum94
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case3Enum95 : case3RowBlockCheck 95 = true := by
-  unfold case3RowBlockCheck
-  rw [case3SliceAt95]
-  decide +kernel
+theorem case3Enum95 : case3RowBlockCheck 95 = true :=
+  case3BoundedRows_check 95 case3SliceAt95 (by decide +kernel)
 #print axioms case3Enum95
 
 end Conjectures.Erdos.P931.FourThree

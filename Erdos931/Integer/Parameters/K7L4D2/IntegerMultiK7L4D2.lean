@@ -13,7 +13,7 @@ open IntegerProjectiveRepresentatives IntegerProjectiveLeadingTest IntegerKernel
 open IntegerOrdinarySmallChecks IntegerFastChecks IntegerMultiChecks
 open scoped BigOperators
 noncomputable section
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 def coverPolysRev : List (List Nat) := [Sys1_E.poly4Rev, Sys0_D.poly0Rev]
 private theorem group0 : groupCheck (anyPolyNonzero coverPolysRev) 0 = true := by decide +kernel

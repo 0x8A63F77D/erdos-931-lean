@@ -11,7 +11,7 @@ open IntegerOrdinarySmallChecks IntegerFastChecks IntegerMultiChecks IntegerBern
 open scoped BigOperators
 noncomputable section
 
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 def topNat : List Nat := [10,19,26,31,34,45,54,61,66,69,80,89,96,101,104,115,124,131,136,139,150,159,166,171,174,185,194,201,206,209,220,229,236,241,244,255,264,271,276,279,290,299,306,311,314,325,334,341,346,349,360,369,376,381,384,395,404,411,416,419,430,439,446,451,454,465,474,481,486,489]
 private theorem topCheck_ok : checkTopListN 5 3 2 20 colsList 0 topNat = true := by decide +kernel

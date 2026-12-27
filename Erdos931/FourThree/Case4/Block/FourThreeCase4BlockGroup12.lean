@@ -6,97 +6,100 @@ public import Erdos931.FourThree.Case4.Core.FourThreeCase4AllBlockCore
 namespace Conjectures.Erdos.P931.FourThree
 
 
+private theorem case4Block120FastCheck : case4BlockOk 120 = true :=
+  case4FastBlock_sound 120 (by decide +kernel)
+
 theorem case4Block120CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 0 4 = true :=
+  case4Coordinates_of_block 120 0 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 4 4 = true :=
+  case4Coordinates_of_block 120 4 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 8 4 = true :=
+  case4Coordinates_of_block 120 8 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 12 4 = true :=
+  case4Coordinates_of_block 120 12 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 16 4 = true :=
+  case4Coordinates_of_block 120 16 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 20 4 = true :=
+  case4Coordinates_of_block 120 20 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 24 4 = true :=
+  case4Coordinates_of_block 120 24 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 28 4 = true :=
+  case4Coordinates_of_block 120 28 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 32 4 = true :=
+  case4Coordinates_of_block 120 32 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 36 4 = true :=
+  case4Coordinates_of_block 120 36 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 40 4 = true :=
+  case4Coordinates_of_block 120 40 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 44 4 = true :=
+  case4Coordinates_of_block 120 44 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 48 4 = true :=
+  case4Coordinates_of_block 120 48 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 52 4 = true :=
+  case4Coordinates_of_block 120 52 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 56 4 = true :=
+  case4Coordinates_of_block 120 56 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 60 4 = true :=
+  case4Coordinates_of_block 120 60 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 64 4 = true :=
+  case4Coordinates_of_block 120 64 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 68 4 = true :=
+  case4Coordinates_of_block 120 68 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 72 4 = true :=
+  case4Coordinates_of_block 120 72 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 76 4 = true :=
+  case4Coordinates_of_block 120 76 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 80 4 = true :=
+  case4Coordinates_of_block 120 80 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 84 4 = true :=
+  case4Coordinates_of_block 120 84 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 120) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 120) 88 4 = true :=
+  case4Coordinates_of_block 120 88 4 case4Block120FastCheck (by decide)
 
 theorem case4Block120CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 120) 0 8 = true :=
@@ -192,97 +195,100 @@ theorem case4Block120CacheLength :
 theorem case4BlockChunk120 : case4RangeCheck case4BlockOk 120 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 120 case4Block120CacheLength case4Block120Coordinates)
 
+private theorem case4Block121FastCheck : case4BlockOk 121 = true :=
+  case4FastBlock_sound 121 (by decide +kernel)
+
 theorem case4Block121CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 0 4 = true :=
+  case4Coordinates_of_block 121 0 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 4 4 = true :=
+  case4Coordinates_of_block 121 4 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 8 4 = true :=
+  case4Coordinates_of_block 121 8 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 12 4 = true :=
+  case4Coordinates_of_block 121 12 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 16 4 = true :=
+  case4Coordinates_of_block 121 16 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 20 4 = true :=
+  case4Coordinates_of_block 121 20 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 24 4 = true :=
+  case4Coordinates_of_block 121 24 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 28 4 = true :=
+  case4Coordinates_of_block 121 28 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 32 4 = true :=
+  case4Coordinates_of_block 121 32 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 36 4 = true :=
+  case4Coordinates_of_block 121 36 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 40 4 = true :=
+  case4Coordinates_of_block 121 40 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 44 4 = true :=
+  case4Coordinates_of_block 121 44 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 48 4 = true :=
+  case4Coordinates_of_block 121 48 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 52 4 = true :=
+  case4Coordinates_of_block 121 52 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 56 4 = true :=
+  case4Coordinates_of_block 121 56 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 60 4 = true :=
+  case4Coordinates_of_block 121 60 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 64 4 = true :=
+  case4Coordinates_of_block 121 64 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 68 4 = true :=
+  case4Coordinates_of_block 121 68 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 72 4 = true :=
+  case4Coordinates_of_block 121 72 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 76 4 = true :=
+  case4Coordinates_of_block 121 76 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 80 4 = true :=
+  case4Coordinates_of_block 121 80 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 84 4 = true :=
+  case4Coordinates_of_block 121 84 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 121) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 121) 88 4 = true :=
+  case4Coordinates_of_block 121 88 4 case4Block121FastCheck (by decide)
 
 theorem case4Block121CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 121) 0 8 = true :=
@@ -378,97 +384,100 @@ theorem case4Block121CacheLength :
 theorem case4BlockChunk121 : case4RangeCheck case4BlockOk 121 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 121 case4Block121CacheLength case4Block121Coordinates)
 
+private theorem case4Block122FastCheck : case4BlockOk 122 = true :=
+  case4FastBlock_sound 122 (by decide +kernel)
+
 theorem case4Block122CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 0 4 = true :=
+  case4Coordinates_of_block 122 0 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 4 4 = true :=
+  case4Coordinates_of_block 122 4 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 8 4 = true :=
+  case4Coordinates_of_block 122 8 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 12 4 = true :=
+  case4Coordinates_of_block 122 12 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 16 4 = true :=
+  case4Coordinates_of_block 122 16 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 20 4 = true :=
+  case4Coordinates_of_block 122 20 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 24 4 = true :=
+  case4Coordinates_of_block 122 24 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 28 4 = true :=
+  case4Coordinates_of_block 122 28 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 32 4 = true :=
+  case4Coordinates_of_block 122 32 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 36 4 = true :=
+  case4Coordinates_of_block 122 36 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 40 4 = true :=
+  case4Coordinates_of_block 122 40 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 44 4 = true :=
+  case4Coordinates_of_block 122 44 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 48 4 = true :=
+  case4Coordinates_of_block 122 48 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 52 4 = true :=
+  case4Coordinates_of_block 122 52 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 56 4 = true :=
+  case4Coordinates_of_block 122 56 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 60 4 = true :=
+  case4Coordinates_of_block 122 60 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 64 4 = true :=
+  case4Coordinates_of_block 122 64 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 68 4 = true :=
+  case4Coordinates_of_block 122 68 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 72 4 = true :=
+  case4Coordinates_of_block 122 72 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 76 4 = true :=
+  case4Coordinates_of_block 122 76 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 80 4 = true :=
+  case4Coordinates_of_block 122 80 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 84 4 = true :=
+  case4Coordinates_of_block 122 84 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 122) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 122) 88 4 = true :=
+  case4Coordinates_of_block 122 88 4 case4Block122FastCheck (by decide)
 
 theorem case4Block122CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 122) 0 8 = true :=
@@ -564,97 +573,100 @@ theorem case4Block122CacheLength :
 theorem case4BlockChunk122 : case4RangeCheck case4BlockOk 122 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 122 case4Block122CacheLength case4Block122Coordinates)
 
+private theorem case4Block123FastCheck : case4BlockOk 123 = true :=
+  case4FastBlock_sound 123 (by decide +kernel)
+
 theorem case4Block123CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 0 4 = true :=
+  case4Coordinates_of_block 123 0 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 4 4 = true :=
+  case4Coordinates_of_block 123 4 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 8 4 = true :=
+  case4Coordinates_of_block 123 8 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 12 4 = true :=
+  case4Coordinates_of_block 123 12 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 16 4 = true :=
+  case4Coordinates_of_block 123 16 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 20 4 = true :=
+  case4Coordinates_of_block 123 20 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 24 4 = true :=
+  case4Coordinates_of_block 123 24 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 28 4 = true :=
+  case4Coordinates_of_block 123 28 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 32 4 = true :=
+  case4Coordinates_of_block 123 32 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 36 4 = true :=
+  case4Coordinates_of_block 123 36 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 40 4 = true :=
+  case4Coordinates_of_block 123 40 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 44 4 = true :=
+  case4Coordinates_of_block 123 44 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 48 4 = true :=
+  case4Coordinates_of_block 123 48 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 52 4 = true :=
+  case4Coordinates_of_block 123 52 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 56 4 = true :=
+  case4Coordinates_of_block 123 56 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 60 4 = true :=
+  case4Coordinates_of_block 123 60 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 64 4 = true :=
+  case4Coordinates_of_block 123 64 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 68 4 = true :=
+  case4Coordinates_of_block 123 68 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 72 4 = true :=
+  case4Coordinates_of_block 123 72 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 76 4 = true :=
+  case4Coordinates_of_block 123 76 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 80 4 = true :=
+  case4Coordinates_of_block 123 80 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 84 4 = true :=
+  case4Coordinates_of_block 123 84 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 123) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 123) 88 4 = true :=
+  case4Coordinates_of_block 123 88 4 case4Block123FastCheck (by decide)
 
 theorem case4Block123CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 123) 0 8 = true :=
@@ -750,97 +762,100 @@ theorem case4Block123CacheLength :
 theorem case4BlockChunk123 : case4RangeCheck case4BlockOk 123 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 123 case4Block123CacheLength case4Block123Coordinates)
 
+private theorem case4Block124FastCheck : case4BlockOk 124 = true :=
+  case4FastBlock_sound 124 (by decide +kernel)
+
 theorem case4Block124CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 0 4 = true :=
+  case4Coordinates_of_block 124 0 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 4 4 = true :=
+  case4Coordinates_of_block 124 4 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 8 4 = true :=
+  case4Coordinates_of_block 124 8 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 12 4 = true :=
+  case4Coordinates_of_block 124 12 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 16 4 = true :=
+  case4Coordinates_of_block 124 16 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 20 4 = true :=
+  case4Coordinates_of_block 124 20 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 24 4 = true :=
+  case4Coordinates_of_block 124 24 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 28 4 = true :=
+  case4Coordinates_of_block 124 28 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 32 4 = true :=
+  case4Coordinates_of_block 124 32 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 36 4 = true :=
+  case4Coordinates_of_block 124 36 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 40 4 = true :=
+  case4Coordinates_of_block 124 40 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 44 4 = true :=
+  case4Coordinates_of_block 124 44 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 48 4 = true :=
+  case4Coordinates_of_block 124 48 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 52 4 = true :=
+  case4Coordinates_of_block 124 52 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 56 4 = true :=
+  case4Coordinates_of_block 124 56 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 60 4 = true :=
+  case4Coordinates_of_block 124 60 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 64 4 = true :=
+  case4Coordinates_of_block 124 64 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 68 4 = true :=
+  case4Coordinates_of_block 124 68 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 72 4 = true :=
+  case4Coordinates_of_block 124 72 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 76 4 = true :=
+  case4Coordinates_of_block 124 76 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 80 4 = true :=
+  case4Coordinates_of_block 124 80 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 84 4 = true :=
+  case4Coordinates_of_block 124 84 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 124) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 124) 88 4 = true :=
+  case4Coordinates_of_block 124 88 4 case4Block124FastCheck (by decide)
 
 theorem case4Block124CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 124) 0 8 = true :=
@@ -936,97 +951,100 @@ theorem case4Block124CacheLength :
 theorem case4BlockChunk124 : case4RangeCheck case4BlockOk 124 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 124 case4Block124CacheLength case4Block124Coordinates)
 
+private theorem case4Block125FastCheck : case4BlockOk 125 = true :=
+  case4FastBlock_sound 125 (by decide +kernel)
+
 theorem case4Block125CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 0 4 = true :=
+  case4Coordinates_of_block 125 0 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 4 4 = true :=
+  case4Coordinates_of_block 125 4 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 8 4 = true :=
+  case4Coordinates_of_block 125 8 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 12 4 = true :=
+  case4Coordinates_of_block 125 12 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 16 4 = true :=
+  case4Coordinates_of_block 125 16 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 20 4 = true :=
+  case4Coordinates_of_block 125 20 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 24 4 = true :=
+  case4Coordinates_of_block 125 24 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 28 4 = true :=
+  case4Coordinates_of_block 125 28 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 32 4 = true :=
+  case4Coordinates_of_block 125 32 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 36 4 = true :=
+  case4Coordinates_of_block 125 36 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 40 4 = true :=
+  case4Coordinates_of_block 125 40 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 44 4 = true :=
+  case4Coordinates_of_block 125 44 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 48 4 = true :=
+  case4Coordinates_of_block 125 48 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 52 4 = true :=
+  case4Coordinates_of_block 125 52 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 56 4 = true :=
+  case4Coordinates_of_block 125 56 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 60 4 = true :=
+  case4Coordinates_of_block 125 60 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 64 4 = true :=
+  case4Coordinates_of_block 125 64 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 68 4 = true :=
+  case4Coordinates_of_block 125 68 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 72 4 = true :=
+  case4Coordinates_of_block 125 72 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 76 4 = true :=
+  case4Coordinates_of_block 125 76 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 80 4 = true :=
+  case4Coordinates_of_block 125 80 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 84 4 = true :=
+  case4Coordinates_of_block 125 84 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 125) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 125) 88 4 = true :=
+  case4Coordinates_of_block 125 88 4 case4Block125FastCheck (by decide)
 
 theorem case4Block125CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 125) 0 8 = true :=
@@ -1122,97 +1140,100 @@ theorem case4Block125CacheLength :
 theorem case4BlockChunk125 : case4RangeCheck case4BlockOk 125 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 125 case4Block125CacheLength case4Block125Coordinates)
 
+private theorem case4Block126FastCheck : case4BlockOk 126 = true :=
+  case4FastBlock_sound 126 (by decide +kernel)
+
 theorem case4Block126CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 0 4 = true :=
+  case4Coordinates_of_block 126 0 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 4 4 = true :=
+  case4Coordinates_of_block 126 4 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 8 4 = true :=
+  case4Coordinates_of_block 126 8 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 12 4 = true :=
+  case4Coordinates_of_block 126 12 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 16 4 = true :=
+  case4Coordinates_of_block 126 16 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 20 4 = true :=
+  case4Coordinates_of_block 126 20 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 24 4 = true :=
+  case4Coordinates_of_block 126 24 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 28 4 = true :=
+  case4Coordinates_of_block 126 28 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 32 4 = true :=
+  case4Coordinates_of_block 126 32 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 36 4 = true :=
+  case4Coordinates_of_block 126 36 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 40 4 = true :=
+  case4Coordinates_of_block 126 40 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 44 4 = true :=
+  case4Coordinates_of_block 126 44 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 48 4 = true :=
+  case4Coordinates_of_block 126 48 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 52 4 = true :=
+  case4Coordinates_of_block 126 52 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 56 4 = true :=
+  case4Coordinates_of_block 126 56 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 60 4 = true :=
+  case4Coordinates_of_block 126 60 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 64 4 = true :=
+  case4Coordinates_of_block 126 64 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 68 4 = true :=
+  case4Coordinates_of_block 126 68 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 72 4 = true :=
+  case4Coordinates_of_block 126 72 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 76 4 = true :=
+  case4Coordinates_of_block 126 76 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 80 4 = true :=
+  case4Coordinates_of_block 126 80 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 84 4 = true :=
+  case4Coordinates_of_block 126 84 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 126) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 126) 88 4 = true :=
+  case4Coordinates_of_block 126 88 4 case4Block126FastCheck (by decide)
 
 theorem case4Block126CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 126) 0 8 = true :=
@@ -1308,97 +1329,100 @@ theorem case4Block126CacheLength :
 theorem case4BlockChunk126 : case4RangeCheck case4BlockOk 126 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 126 case4Block126CacheLength case4Block126Coordinates)
 
+private theorem case4Block127FastCheck : case4BlockOk 127 = true :=
+  case4FastBlock_sound 127 (by decide +kernel)
+
 theorem case4Block127CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 0 4 = true :=
+  case4Coordinates_of_block 127 0 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 4 4 = true :=
+  case4Coordinates_of_block 127 4 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 8 4 = true :=
+  case4Coordinates_of_block 127 8 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 12 4 = true :=
+  case4Coordinates_of_block 127 12 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 16 4 = true :=
+  case4Coordinates_of_block 127 16 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 20 4 = true :=
+  case4Coordinates_of_block 127 20 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 24 4 = true :=
+  case4Coordinates_of_block 127 24 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 28 4 = true :=
+  case4Coordinates_of_block 127 28 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 32 4 = true :=
+  case4Coordinates_of_block 127 32 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 36 4 = true :=
+  case4Coordinates_of_block 127 36 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 40 4 = true :=
+  case4Coordinates_of_block 127 40 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 44 4 = true :=
+  case4Coordinates_of_block 127 44 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 48 4 = true :=
+  case4Coordinates_of_block 127 48 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 52 4 = true :=
+  case4Coordinates_of_block 127 52 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 56 4 = true :=
+  case4Coordinates_of_block 127 56 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 60 4 = true :=
+  case4Coordinates_of_block 127 60 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 64 4 = true :=
+  case4Coordinates_of_block 127 64 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 68 4 = true :=
+  case4Coordinates_of_block 127 68 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 72 4 = true :=
+  case4Coordinates_of_block 127 72 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 76 4 = true :=
+  case4Coordinates_of_block 127 76 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 80 4 = true :=
+  case4Coordinates_of_block 127 80 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 84 4 = true :=
+  case4Coordinates_of_block 127 84 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 127) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 127) 88 4 = true :=
+  case4Coordinates_of_block 127 88 4 case4Block127FastCheck (by decide)
 
 theorem case4Block127CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 127) 0 8 = true :=
@@ -1494,97 +1518,100 @@ theorem case4Block127CacheLength :
 theorem case4BlockChunk127 : case4RangeCheck case4BlockOk 127 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 127 case4Block127CacheLength case4Block127Coordinates)
 
+private theorem case4Block128FastCheck : case4BlockOk 128 = true :=
+  case4FastBlock_sound 128 (by decide +kernel)
+
 theorem case4Block128CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 0 4 = true :=
+  case4Coordinates_of_block 128 0 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 4 4 = true :=
+  case4Coordinates_of_block 128 4 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 8 4 = true :=
+  case4Coordinates_of_block 128 8 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 12 4 = true :=
+  case4Coordinates_of_block 128 12 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 16 4 = true :=
+  case4Coordinates_of_block 128 16 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 20 4 = true :=
+  case4Coordinates_of_block 128 20 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 24 4 = true :=
+  case4Coordinates_of_block 128 24 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 28 4 = true :=
+  case4Coordinates_of_block 128 28 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 32 4 = true :=
+  case4Coordinates_of_block 128 32 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 36 4 = true :=
+  case4Coordinates_of_block 128 36 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 40 4 = true :=
+  case4Coordinates_of_block 128 40 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 44 4 = true :=
+  case4Coordinates_of_block 128 44 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 48 4 = true :=
+  case4Coordinates_of_block 128 48 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 52 4 = true :=
+  case4Coordinates_of_block 128 52 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 56 4 = true :=
+  case4Coordinates_of_block 128 56 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 60 4 = true :=
+  case4Coordinates_of_block 128 60 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 64 4 = true :=
+  case4Coordinates_of_block 128 64 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 68 4 = true :=
+  case4Coordinates_of_block 128 68 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 72 4 = true :=
+  case4Coordinates_of_block 128 72 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 76 4 = true :=
+  case4Coordinates_of_block 128 76 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 80 4 = true :=
+  case4Coordinates_of_block 128 80 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 84 4 = true :=
+  case4Coordinates_of_block 128 84 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 128) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 128) 88 4 = true :=
+  case4Coordinates_of_block 128 88 4 case4Block128FastCheck (by decide)
 
 theorem case4Block128CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 128) 0 8 = true :=
@@ -1680,97 +1707,100 @@ theorem case4Block128CacheLength :
 theorem case4BlockChunk128 : case4RangeCheck case4BlockOk 128 1 = true :=
   case4RangeCheck_one _ _ (case4BlockOK_of_coords 128 case4Block128CacheLength case4Block128Coordinates)
 
+private theorem case4Block129FastCheck : case4BlockOk 129 = true :=
+  case4FastBlock_sound 129 (by decide +kernel)
+
 theorem case4Block129CoordChunk0 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 0 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 0 4 = true :=
+  case4Coordinates_of_block 129 0 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk1 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 4 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 4 4 = true :=
+  case4Coordinates_of_block 129 4 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk2 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 8 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 8 4 = true :=
+  case4Coordinates_of_block 129 8 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk3 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 12 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 12 4 = true :=
+  case4Coordinates_of_block 129 12 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk4 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 16 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 16 4 = true :=
+  case4Coordinates_of_block 129 16 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk5 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 20 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 20 4 = true :=
+  case4Coordinates_of_block 129 20 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk6 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 24 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 24 4 = true :=
+  case4Coordinates_of_block 129 24 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk7 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 28 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 28 4 = true :=
+  case4Coordinates_of_block 129 28 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk8 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 32 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 32 4 = true :=
+  case4Coordinates_of_block 129 32 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk9 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 36 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 36 4 = true :=
+  case4Coordinates_of_block 129 36 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk10 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 40 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 40 4 = true :=
+  case4Coordinates_of_block 129 40 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk11 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 44 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 44 4 = true :=
+  case4Coordinates_of_block 129 44 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk12 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 48 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 48 4 = true :=
+  case4Coordinates_of_block 129 48 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk13 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 52 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 52 4 = true :=
+  case4Coordinates_of_block 129 52 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk14 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 56 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 56 4 = true :=
+  case4Coordinates_of_block 129 56 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk15 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 60 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 60 4 = true :=
+  case4Coordinates_of_block 129 60 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk16 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 64 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 64 4 = true :=
+  case4Coordinates_of_block 129 64 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk17 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 68 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 68 4 = true :=
+  case4Coordinates_of_block 129 68 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk18 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 72 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 72 4 = true :=
+  case4Coordinates_of_block 129 72 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk19 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 76 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 76 4 = true :=
+  case4Coordinates_of_block 129 76 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk20 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 80 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 80 4 = true :=
+  case4Coordinates_of_block 129 80 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk21 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 84 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 84 4 = true :=
+  case4Coordinates_of_block 129 84 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordChunk22 :
-    case4RangeCheck (case4BlockCoordinateOK 129) 88 4 = true := by
-  decide +kernel
+    case4RangeCheck (case4BlockCoordinateOK 129) 88 4 = true :=
+  case4Coordinates_of_block 129 88 4 case4Block129FastCheck (by decide)
 
 theorem case4Block129CoordinatesPrefix8 :
     case4RangeCheck (case4BlockCoordinateOK 129) 0 8 = true :=

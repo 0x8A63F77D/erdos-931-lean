@@ -69,4 +69,23 @@ theorem case5BlockOK_of_coords (bi : ℕ)
 
 #print axioms case5BlockOK_of_coords
 
+
+theorem case5Coordinates_of_block (bi start count : ℕ) (h : case5BlockOk bi = true)
+    (bound : start + count ≤ 70) :
+    case5RangeCheck (case5BlockCoordinateOK bi) start count = true := by
+  let p := case5BlockParam bi
+  have eq : case5LookupBlock case5BlockCache bi = case5RawBlock p.1 p.2.1 p.2.2 := of_decide_eq_true h
+  apply List.all_eq_true.mpr
+  intro j hj
+  have lt : start + j < case5Groups.length := by
+    rw [case5GroupsLength]
+    exact lt_of_lt_of_le (Nat.add_lt_add_left (List.mem_range.mp hj) start) bound
+  change decide ((case5LookupBlock case5BlockCache bi).getD (start+j) 0 =
+    case5GroupBlock p.1 p.2.1 p.2.2 (case5Groups.getD (start+j) ⟨0,0,[]⟩)) = true
+  apply decide_eq_true
+  rw [eq]
+  exact case5RawBlock_getD_nat p.1 p.2.1 p.2.2 (start+j) lt
+
+#print axioms case5Coordinates_of_block
+
 end Conjectures.Erdos.P931.FourThree

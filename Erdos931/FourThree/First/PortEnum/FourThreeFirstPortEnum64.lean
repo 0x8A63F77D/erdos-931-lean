@@ -5,160 +5,128 @@ public import Erdos931.FourThree.First.Core.FourThreeFirstPortSlices
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum64 : firstRowBlockCheck 64 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt64]
-  decide +kernel
+theorem firstEnum64 : firstRowBlockCheck 64 = true :=
+  firstBoundedRows_check 64 firstSliceAt64 (by decide +kernel)
 #print axioms firstEnum64
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum65 : firstRowBlockCheck 65 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt65]
-  decide +kernel
+theorem firstEnum65 : firstRowBlockCheck 65 = true :=
+  firstBoundedRows_check 65 firstSliceAt65 (by decide +kernel)
 #print axioms firstEnum65
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum66 : firstRowBlockCheck 66 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt66]
-  decide +kernel
+theorem firstEnum66 : firstRowBlockCheck 66 = true :=
+  firstBoundedRows_check 66 firstSliceAt66 (by decide +kernel)
 #print axioms firstEnum66
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum67 : firstRowBlockCheck 67 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt67]
-  decide +kernel
+theorem firstEnum67 : firstRowBlockCheck 67 = true :=
+  firstBoundedRows_check 67 firstSliceAt67 (by decide +kernel)
 #print axioms firstEnum67
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum68 : firstRowBlockCheck 68 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt68]
-  decide +kernel
+theorem firstEnum68 : firstRowBlockCheck 68 = true :=
+  firstBoundedRows_check 68 firstSliceAt68 (by decide +kernel)
 #print axioms firstEnum68
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum69 : firstRowBlockCheck 69 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt69]
-  decide +kernel
+theorem firstEnum69 : firstRowBlockCheck 69 = true :=
+  firstBoundedRows_check 69 firstSliceAt69 (by decide +kernel)
 #print axioms firstEnum69
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum70 : firstRowBlockCheck 70 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt70]
-  decide +kernel
+theorem firstEnum70 : firstRowBlockCheck 70 = true :=
+  firstBoundedRows_check 70 firstSliceAt70 (by decide +kernel)
 #print axioms firstEnum70
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum71 : firstRowBlockCheck 71 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt71]
-  decide +kernel
+theorem firstEnum71 : firstRowBlockCheck 71 = true :=
+  firstBoundedRows_check 71 firstSliceAt71 (by decide +kernel)
 #print axioms firstEnum71
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum72 : firstRowBlockCheck 72 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt72]
-  decide +kernel
+theorem firstEnum72 : firstRowBlockCheck 72 = true :=
+  firstBoundedRows_check 72 firstSliceAt72 (by decide +kernel)
 #print axioms firstEnum72
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum73 : firstRowBlockCheck 73 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt73]
-  decide +kernel
+theorem firstEnum73 : firstRowBlockCheck 73 = true :=
+  firstBoundedRows_check 73 firstSliceAt73 (by decide +kernel)
 #print axioms firstEnum73
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum74 : firstRowBlockCheck 74 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt74]
-  decide +kernel
+theorem firstEnum74 : firstRowBlockCheck 74 = true :=
+  firstBoundedRows_check 74 firstSliceAt74 (by decide +kernel)
 #print axioms firstEnum74
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum75 : firstRowBlockCheck 75 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt75]
-  decide +kernel
+theorem firstEnum75 : firstRowBlockCheck 75 = true :=
+  firstBoundedRows_check 75 firstSliceAt75 (by decide +kernel)
 #print axioms firstEnum75
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum76 : firstRowBlockCheck 76 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt76]
-  decide +kernel
+theorem firstEnum76 : firstRowBlockCheck 76 = true :=
+  firstBoundedRows_check 76 firstSliceAt76 (by decide +kernel)
 #print axioms firstEnum76
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum77 : firstRowBlockCheck 77 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt77]
-  decide +kernel
+theorem firstEnum77 : firstRowBlockCheck 77 = true :=
+  firstBoundedRows_check 77 firstSliceAt77 (by decide +kernel)
 #print axioms firstEnum77
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum78 : firstRowBlockCheck 78 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt78]
-  decide +kernel
+theorem firstEnum78 : firstRowBlockCheck 78 = true :=
+  firstBoundedRows_check 78 firstSliceAt78 (by decide +kernel)
 #print axioms firstEnum78
 
 end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstEnum79 : firstRowBlockCheck 79 = true := by
-  unfold firstRowBlockCheck
-  rw [firstSliceAt79]
-  decide +kernel
+theorem firstEnum79 : firstRowBlockCheck 79 = true :=
+  firstBoundedRows_check 79 firstSliceAt79 (by decide +kernel)
 #print axioms firstEnum79
 
 end Conjectures.Erdos.P931.FourThree

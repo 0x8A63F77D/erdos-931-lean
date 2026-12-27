@@ -1,4 +1,5 @@
 module
+public import Erdos931.Integer.Parameters.K24L3D10.IntegerMultiK24L3D10S0JKerProducts
 public import Erdos931.Integer.Parameters.K24L3D10.IntegerMultiK24L3D10S0JBase
 
 @[expose] public section
@@ -15,12 +16,18 @@ private def checkKerAt_9 (i : Nat) : Bool :=
   let rs := repSpecsList.getD i ⟨0,0,0,0,0,0,0⟩
   Nat.beq (dotSpecRow (intMod1009 (labelZ 24 rs.i)) (intMod1009 (labelZ 3 rs.j))
     (tagModNat 24 rs.i) (tagModNat 3 rs.j) rs colsList kernel9List % 1009) 0
-private theorem ker9_c0 : ((List.range 20).all fun off => checkKerAt_9 (0 + off)) = true := by decide +kernel
-private theorem ker9_c1 : ((List.range 20).all fun off => checkKerAt_9 (20 + off)) = true := by decide +kernel
-private theorem ker9_c2 : ((List.range 20).all fun off => checkKerAt_9 (40 + off)) = true := by decide +kernel
-private theorem ker9_c3 : ((List.range 20).all fun off => checkKerAt_9 (60 + off)) = true := by decide +kernel
-private theorem ker9_c4 : ((List.range 20).all fun off => checkKerAt_9 (80 + off)) = true := by decide +kernel
-private theorem ker9_c5 : ((List.range 8).all fun off => checkKerAt_9 (100 + off)) = true := by decide +kernel
+private theorem ker9_c0 : ((List.range 20).all fun off => checkKerAt_9 (0 + off)) = true :=
+  kernelBlock0 9 (by decide)
+private theorem ker9_c1 : ((List.range 20).all fun off => checkKerAt_9 (20 + off)) = true :=
+  kernelBlock1 9 (by decide)
+private theorem ker9_c2 : ((List.range 20).all fun off => checkKerAt_9 (40 + off)) = true :=
+  kernelBlock2 9 (by decide)
+private theorem ker9_c3 : ((List.range 20).all fun off => checkKerAt_9 (60 + off)) = true :=
+  kernelBlock3 9 (by decide)
+private theorem ker9_c4 : ((List.range 20).all fun off => checkKerAt_9 (80 + off)) = true :=
+  kernelBlock4 9 (by decide)
+private theorem ker9_c5 : ((List.range 8).all fun off => checkKerAt_9 (100 + off)) = true :=
+  kernelBlock5 9 (by decide)
 theorem kernel9_ok : reduceMat 1009 rowMatrix *ᵥ kernel9 = 0 := by
   apply kernel_of_checkKernelSpec 24 3 colsList colsList_len rowMatrix rowScaleVec repSpec scaled_sound kernel9List kernel9List_len
   intro i

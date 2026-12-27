@@ -10,7 +10,7 @@ open IntegerOrdinarySmallChecks IntegerFastChecks IntegerMultiChecks IntegerBern
 open scoped BigOperators
 noncomputable section
 
-local instance : Fact (Nat.Prime 1009) := ⟨by decide +kernel⟩
+local instance : Fact (Nat.Prime 1009) := ⟨Conjectures.Erdos.P931.IntegerKernelLift.prime1009⟩
 
 private theorem deMeta_ok : deMeta.all (fun m => decide (m.t < 5)) = true := by decide +kernel
 private theorem deMeta_len : deMeta.length = 468 := by decide +kernel

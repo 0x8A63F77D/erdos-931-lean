@@ -29,4 +29,29 @@ theorem case5RangeCheck_join (f : ℕ → Bool) (start n m : ℕ)
     have he : start + n + (j - n) = start + j := by omega
     simpa [he] using hh
 
+
+noncomputable def case5FastBlock (i r m : ℕ) : List ℤ :=
+  case5Groups.map (fun g =>
+    blockContract 6 i r m g.entries +
+    if g.s = 6 ∧ g.t = 0 then
+      if r ≤ 24 ∧ 0 ≤ m ∧ 0 ≤ 6 then
+        case5TopCoeff * (Nat.choose 24 r : ℤ) * (i : ℤ)^(24 - r) * 4^0 *
+          (Nat.choose (6 - 0) (m - 0) : ℤ)
+      else 0
+    else 0)
+
+theorem case5FastBlock_eq (i r m : ℕ) : case5RawBlock i r m = case5FastBlock i r m := by
+  unfold case5RawBlock case5FastBlock case5RawContraction
+  simp only [blockContract_spec 6, Int.zero_add]
+
+theorem case5FastBlock_sound (bi : ℕ) (h : case5LookupBlock case5BlockCache bi =
+    case5FastBlock (case5BlockParam bi).1 (case5BlockParam bi).2.1 (case5BlockParam bi).2.2) :
+    case5BlockOk bi = true := by
+  unfold case5BlockOk
+  dsimp only
+  rw [case5FastBlock_eq, h]
+  exact decide_eq_true rfl
+
+#print axioms case5FastBlock_sound
+
 end Conjectures.Erdos.P931.FourThree

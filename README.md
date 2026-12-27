@@ -142,11 +142,17 @@ Run the preceding directory migration check at commit
 `39b8982bf9e5ee37fb534ca0e59d4d1323b40332`, before the optimization.
 With that commit available locally, run `python3 verification/replay.py`
 from the candidate checkout. This reconstructs all generated changes in a
-temporary directory, checks the frozen inputs and identifies four files for direct review,
+temporary directory, checks the frozen inputs and lists the files for direct review in the output.
+These include
 [IntegerDense](Erdos931/Integer/IntegerDense.lean),
 [IntegerFastChecks](Erdos931/Integer/IntegerFastChecks.lean),
-[IntegerLUFast](Erdos931/Integer/IntegerLUFast.lean) and
-[IntegerMultiChecks](Erdos931/Integer/IntegerMultiChecks.lean).
+[IntegerLUFast](Erdos931/Integer/IntegerLUFast.lean),
+[IntegerMultiChecks](Erdos931/Integer/IntegerMultiChecks.lean),
+[IntegerKernelLift](Erdos931/Integer/IntegerKernelLift.lean),
+[IntegerShardCover](Erdos931/Integer/IntegerShardCover.lean),
+[IntegerMultiProducts](Erdos931/Integer/IntegerMultiProducts.lean),
+[IntegerOrdinaryCover](Erdos931/Integer/Ordinary/IntegerOrdinaryCover.lean)
+and [IntegerOrdinaryProducts](Erdos931/Integer/Ordinary/IntegerOrdinaryProducts.lean).
 [Proof groups](verification/groups.tsv) maps each grouped source to its
 destination in concatenation order. Unlisted files keep their paths.
 
@@ -162,11 +168,16 @@ destination in concatenation order. Unlisted files keep their paths.
   Each data set proves the fold equality for an arbitrary combining function.
 * Grid proofs check the two specialized sums against the original definitions
   for a symbolic ray before applying them to individual rays. The same
-  equality verifies the specialized axis packs in the split cells and in
-  76 larger single-file cells.
+  equality verifies the specialized axis packs in the split cells, including
+  all 146 rays of GFO013, and in 76 larger single-file cells.
 * FourThree uses a shared lemma to evaluate rows after each certified table lookup.
   The large integer caches use explicit numerals and are proof-only.
-  The generator checks that reversing these edits recovers the input bytes.
+  The table generator checks that reversing its edits recovers the input bytes.
+  The sparse dot product walks successive suffixes and restarts from the full
+  list for a decreasing index. Its proof works for any order. Each block is
+  checked once, and the coordinate proofs follow from the block equality.
+  Each row enumeration uses an initial segment whose equality to the
+  original filtered list is proved for every block index.
 * Integer checks use a recursive dot product and a structural transpose.
   The transpose proof establishes the dimensions and each entry equality.
   The sparse dot product is proved equal to the original recursion with sufficient fuel.
@@ -174,6 +185,18 @@ destination in concatenation order. Unlisted files keep their paths.
   product. Lean checks bounds, the supplied columns and each original row condition.
   Ordinary batches 24 through 37 recover their original chunk checks from
   full matrix checks using the same digit extraction proof.
+* In ordinary batches 2 through 23 the cover generator preserves the matrix
+  entries and combination tables in order. It reconstructs the original
+  literals and checks their dimensions. Lean verifies column parity, the
+  representative map and the coefficients for the 34 reflected systems.
+  For the other 17 systems and the separate parameter shards, Lean checks
+  every signed or empty combination against its integer row.
+* Dense products certify the inverse matrices and the kernel vectors of 45
+  ordinary systems. In 14 parameter systems the same method gives each
+  inverse row. The Multi proofs pack 96 vectors from 14 systems and check
+  all 640 original chunks. Local primality instances share one proof of
+  `Nat.Prime 1009` across generated modules. The generators preserve the
+  public conclusions and reuse the original witnesses.
 
 The Python tools are for provenance only. Neither the build nor the
 independent kernels depend on their execution.
