@@ -11,7 +11,7 @@ theorem case6RangeCheck_one (f : ℕ → Bool) (b : ℕ) (h : f b = true) :
   rw [h]
   rfl
 
-def case6BlockCoordinateOK (bi j : ℕ) : Bool :=
+noncomputable def case6BlockCoordinateOK (bi j : ℕ) : Bool :=
   let p := case6BlockParam bi
   decide ((case6LookupBlock case6BlockCache bi).getD j 0 =
     case6GroupBlock p.1 p.2.1 p.2.2 (case6Groups.getD j ⟨0,0,[]⟩))

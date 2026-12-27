@@ -1,5 +1,5 @@
 module
-public import Erdos931.Integer.IntegerFastChecks
+public import Erdos931.Integer.IntegerDense
 
 @[expose] public section
 
@@ -575,23 +575,43 @@ private theorem pivCols_get (j : Nat) (hj : j < 66) (i : Nat) (hi : i < 66) :
     (pivCols.getD j []).getD i 0 = (scaledRows.getD i []).getD j 0 :=
   (checkColTranspose_sound scaledRows pivCols pivCols_ok).2.2 j hj i hi
 
-private theorem inv_c0 : checkInvChunk pivCols (invRows.drop 0 |>.take 4) 0 = true := by decide +kernel
-private theorem inv_c1 : checkInvChunk pivCols (invRows.drop 4 |>.take 4) 4 = true := by decide +kernel
-private theorem inv_c2 : checkInvChunk pivCols (invRows.drop 8 |>.take 4) 8 = true := by decide +kernel
-private theorem inv_c3 : checkInvChunk pivCols (invRows.drop 12 |>.take 4) 12 = true := by decide +kernel
-private theorem inv_c4 : checkInvChunk pivCols (invRows.drop 16 |>.take 4) 16 = true := by decide +kernel
-private theorem inv_c5 : checkInvChunk pivCols (invRows.drop 20 |>.take 4) 20 = true := by decide +kernel
-private theorem inv_c6 : checkInvChunk pivCols (invRows.drop 24 |>.take 4) 24 = true := by decide +kernel
-private theorem inv_c7 : checkInvChunk pivCols (invRows.drop 28 |>.take 4) 28 = true := by decide +kernel
-private theorem inv_c8 : checkInvChunk pivCols (invRows.drop 32 |>.take 4) 32 = true := by decide +kernel
-private theorem inv_c9 : checkInvChunk pivCols (invRows.drop 36 |>.take 4) 36 = true := by decide +kernel
-private theorem inv_c10 : checkInvChunk pivCols (invRows.drop 40 |>.take 4) 40 = true := by decide +kernel
-private theorem inv_c11 : checkInvChunk pivCols (invRows.drop 44 |>.take 4) 44 = true := by decide +kernel
-private theorem inv_c12 : checkInvChunk pivCols (invRows.drop 48 |>.take 4) 48 = true := by decide +kernel
-private theorem inv_c13 : checkInvChunk pivCols (invRows.drop 52 |>.take 4) 52 = true := by decide +kernel
-private theorem inv_c14 : checkInvChunk pivCols (invRows.drop 56 |>.take 4) 56 = true := by decide +kernel
-private theorem inv_c15 : checkInvChunk pivCols (invRows.drop 60 |>.take 4) 60 = true := by decide +kernel
-private theorem inv_c16 : checkInvChunk pivCols (invRows.drop 64 |>.take 2) 64 = true := by decide +kernel
+private theorem inv_full : checkInvChunk pivCols invRows 0 = true :=
+  IntegerDense.full_inv (by decide +kernel)
+
+private theorem inv_c0 : checkInvChunk pivCols (invRows.drop 0 |>.take 4) 0 = true :=
+  IntegerDense.inv_range inv_full 0 4
+private theorem inv_c1 : checkInvChunk pivCols (invRows.drop 4 |>.take 4) 4 = true :=
+  IntegerDense.inv_range inv_full 4 4
+private theorem inv_c2 : checkInvChunk pivCols (invRows.drop 8 |>.take 4) 8 = true :=
+  IntegerDense.inv_range inv_full 8 4
+private theorem inv_c3 : checkInvChunk pivCols (invRows.drop 12 |>.take 4) 12 = true :=
+  IntegerDense.inv_range inv_full 12 4
+private theorem inv_c4 : checkInvChunk pivCols (invRows.drop 16 |>.take 4) 16 = true :=
+  IntegerDense.inv_range inv_full 16 4
+private theorem inv_c5 : checkInvChunk pivCols (invRows.drop 20 |>.take 4) 20 = true :=
+  IntegerDense.inv_range inv_full 20 4
+private theorem inv_c6 : checkInvChunk pivCols (invRows.drop 24 |>.take 4) 24 = true :=
+  IntegerDense.inv_range inv_full 24 4
+private theorem inv_c7 : checkInvChunk pivCols (invRows.drop 28 |>.take 4) 28 = true :=
+  IntegerDense.inv_range inv_full 28 4
+private theorem inv_c8 : checkInvChunk pivCols (invRows.drop 32 |>.take 4) 32 = true :=
+  IntegerDense.inv_range inv_full 32 4
+private theorem inv_c9 : checkInvChunk pivCols (invRows.drop 36 |>.take 4) 36 = true :=
+  IntegerDense.inv_range inv_full 36 4
+private theorem inv_c10 : checkInvChunk pivCols (invRows.drop 40 |>.take 4) 40 = true :=
+  IntegerDense.inv_range inv_full 40 4
+private theorem inv_c11 : checkInvChunk pivCols (invRows.drop 44 |>.take 4) 44 = true :=
+  IntegerDense.inv_range inv_full 44 4
+private theorem inv_c12 : checkInvChunk pivCols (invRows.drop 48 |>.take 4) 48 = true :=
+  IntegerDense.inv_range inv_full 48 4
+private theorem inv_c13 : checkInvChunk pivCols (invRows.drop 52 |>.take 4) 52 = true :=
+  IntegerDense.inv_range inv_full 52 4
+private theorem inv_c14 : checkInvChunk pivCols (invRows.drop 56 |>.take 4) 56 = true :=
+  IntegerDense.inv_range inv_full 56 4
+private theorem inv_c15 : checkInvChunk pivCols (invRows.drop 60 |>.take 4) 60 = true :=
+  IntegerDense.inv_range inv_full 60 4
+private theorem inv_c16 : checkInvChunk pivCols (invRows.drop 64 |>.take 2) 64 = true :=
+  IntegerDense.inv_range inv_full 64 2
 
 private theorem inv_dot (i j : Fin 66) :
     dotNat (invRows.getD i.val []) (pivCols.getD j.val []) % 1009 = if j.val = i.val then 1 else 0 := by
@@ -833,15 +853,27 @@ def kernel30 : Fin 100 → ZMod 1009 := fun i => ((kernelList.getD 30 []).getD i
 def kernel31 : Fin 100 → ZMod 1009 := fun i => ((kernelList.getD 31 []).getD i.val 0 : ZMod 1009)
 def kernel32 : Fin 100 → ZMod 1009 := fun i => ((kernelList.getD 32 []).getD i.val 0 : ZMod 1009)
 def kernel33 : Fin 100 → ZMod 1009 := fun i => ((kernelList.getD 33 []).getD i.val 0 : ZMod 1009)
-private theorem kernel_c0 : checkKernelChunk scaledRows (kernelList.drop 0 |>.take 4) = true := by decide +kernel
-private theorem kernel_c1 : checkKernelChunk scaledRows (kernelList.drop 4 |>.take 4) = true := by decide +kernel
-private theorem kernel_c2 : checkKernelChunk scaledRows (kernelList.drop 8 |>.take 4) = true := by decide +kernel
-private theorem kernel_c3 : checkKernelChunk scaledRows (kernelList.drop 12 |>.take 4) = true := by decide +kernel
-private theorem kernel_c4 : checkKernelChunk scaledRows (kernelList.drop 16 |>.take 4) = true := by decide +kernel
-private theorem kernel_c5 : checkKernelChunk scaledRows (kernelList.drop 20 |>.take 4) = true := by decide +kernel
-private theorem kernel_c6 : checkKernelChunk scaledRows (kernelList.drop 24 |>.take 4) = true := by decide +kernel
-private theorem kernel_c7 : checkKernelChunk scaledRows (kernelList.drop 28 |>.take 4) = true := by decide +kernel
-private theorem kernel_c8 : checkKernelChunk scaledRows (kernelList.drop 32 |>.take 2) = true := by decide +kernel
+private theorem kernel_full : checkKernelChunk scaledRows kernelList = true :=
+  IntegerDense.full_kernel (by decide +kernel)
+
+private theorem kernel_c0 : checkKernelChunk scaledRows (kernelList.drop 0 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 0 4
+private theorem kernel_c1 : checkKernelChunk scaledRows (kernelList.drop 4 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 4 4
+private theorem kernel_c2 : checkKernelChunk scaledRows (kernelList.drop 8 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 8 4
+private theorem kernel_c3 : checkKernelChunk scaledRows (kernelList.drop 12 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 12 4
+private theorem kernel_c4 : checkKernelChunk scaledRows (kernelList.drop 16 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 16 4
+private theorem kernel_c5 : checkKernelChunk scaledRows (kernelList.drop 20 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 20 4
+private theorem kernel_c6 : checkKernelChunk scaledRows (kernelList.drop 24 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 24 4
+private theorem kernel_c7 : checkKernelChunk scaledRows (kernelList.drop 28 |>.take 4) = true :=
+  IntegerDense.kernel_range kernel_full 28 4
+private theorem kernel_c8 : checkKernelChunk scaledRows (kernelList.drop 32 |>.take 2) = true :=
+  IntegerDense.kernel_range kernel_full 32 2
 theorem kernel0_ok : reduceMat 1009 rowMatrix *ᵥ kernel0 = 0 := by
   apply kernel_of_checkKernelVec rowMatrix rowScaleVec scaledRows scaledRows_row_len scaledRows_sound (kernelList.getD 0 []) (kernelList_row_len 0 (by decide)) ?_ scaledRows_len
   have hmem : kernelList.getD 0 [] ∈ (kernelList.drop 0 |>.take 4) := by

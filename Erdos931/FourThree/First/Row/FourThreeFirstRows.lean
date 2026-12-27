@@ -8239,10 +8239,10 @@ def firstRTail0 : List (ℕ × FirstRowKey) := firstR0 ++ firstRTail1
 
 def firstRowAt : List (ℕ × FirstRowKey) := firstRTail0
 
-def firstRowValue (p : ℕ × FirstRowKey) : ℤ :=
+noncomputable def firstRowValue (p : ℕ × FirstRowKey) : ℤ :=
   firstBValue (firstLookupB firstBTable p.2) (firstLookupBlock firstBlockCache p.1)
 
-def firstRowOk (p : ℕ × FirstRowKey) : Bool :=
+noncomputable def firstRowOk (p : ℕ × FirstRowKey) : Bool :=
   decide (firstRowValue p = 0)
 
 end Conjectures.Erdos.P931.FourThree

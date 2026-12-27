@@ -142,7 +142,8 @@ Run the preceding directory migration check at commit
 `39b8982bf9e5ee37fb534ca0e59d4d1323b40332`, before the optimization.
 With that commit available locally, run `python3 verification/replay.py`
 from the candidate checkout. This reconstructs all generated changes in a
-temporary directory, checks the frozen inputs and identifies three files for direct review,
+temporary directory, checks the frozen inputs and identifies four files for direct review,
+[IntegerDense](Erdos931/Integer/IntegerDense.lean),
 [IntegerFastChecks](Erdos931/Integer/IntegerFastChecks.lean),
 [IntegerLUFast](Erdos931/Integer/IntegerLUFast.lean) and
 [IntegerMultiChecks](Erdos931/Integer/IntegerMultiChecks.lean).
@@ -152,19 +153,27 @@ destination in concatenation order. Unlisted files keep their paths.
 * The FiveThree generator round-trips the packed inverse data and compares
   the old matrix literals to their defining entries. Lean checks the inverse
   bounds, pivot order, specialization and products. The interval proofs
-  reuse each individual row theorem.
+  reuse each individual row theorem. Both limb widths use certified tables
+  of factors. The 32-bit checks index a proven slice of the original rows
+  and project individual products from batches of at most ten checks.
 * The Jet tables retain their original validity checks. Lean checks the new
   indexed lookup against the sparse list on the full coordinate domain.
   Two specialized folds expose literal inputs for reuse across coordinates.
   Each data set proves the fold equality for an arbitrary combining function.
 * Grid proofs check the two specialized sums against the original definitions
-  for a symbolic ray before applying them to individual rays.
+  for a symbolic ray before applying them to individual rays. The same
+  equality verifies the specialized axis packs in the split cells and in
+  76 larger single-file cells.
 * FourThree uses a shared lemma to evaluate rows after each certified table lookup.
+  The large integer caches use explicit numerals and are proof-only.
+  The generator checks that reversing these edits recovers the input bytes.
 * Integer checks use a recursive dot product and a structural transpose.
   The transpose proof establishes the dimensions and each entry equality.
   The sparse dot product is proved equal to the original recursion with sufficient fuel.
   For fixed LU systems a digit of a natural product recovers the sparse dot
   product. Lean checks bounds, the supplied columns and each original row condition.
+  Ordinary batches 24 through 37 recover their original chunk checks from
+  full matrix checks using the same digit extraction proof.
 
 The Python tools are for provenance only. Neither the build nor the
 independent kernels depend on their execution.

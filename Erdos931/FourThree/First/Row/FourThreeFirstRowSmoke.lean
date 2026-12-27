@@ -7,10 +7,10 @@ namespace Conjectures.Erdos.P931.FourThree
 
 def firstDefaultKey : FirstRowKey := ⟨0, 0, 0, 0, 0, 0⟩
 
-def firstRowCheckAt (j : ℕ) : Bool :=
+noncomputable def firstRowCheckAt (j : ℕ) : Bool :=
   firstRowOk (firstRowAt.getD j (0, firstDefaultKey))
 
-def firstRowSlice (start count : ℕ) : Bool :=
+noncomputable def firstRowSlice (start count : ℕ) : Bool :=
   firstRangeCheck firstRowCheckAt start count
 
 theorem firstPortSlice (start count : ℕ) (bound : start + count ≤ 1208) :

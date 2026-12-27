@@ -1,5 +1,5 @@
 module
-public import Erdos931.Integer.IntegerFastChecks
+public import Erdos931.Integer.IntegerDense
 
 @[expose] public section
 
@@ -389,13 +389,23 @@ private theorem pivCols_get (j : Nat) (hj : j < 40) (i : Nat) (hi : i < 40) :
     (pivCols.getD j []).getD i 0 = (scaledRows.getD i []).getD j 0 :=
   (checkColTranspose_sound scaledRows pivCols pivCols_ok).2.2 j hj i hi
 
-private theorem inv_c0 : checkInvChunk pivCols (invRows.drop 0 |>.take 6) 0 = true := by decide +kernel
-private theorem inv_c1 : checkInvChunk pivCols (invRows.drop 6 |>.take 6) 6 = true := by decide +kernel
-private theorem inv_c2 : checkInvChunk pivCols (invRows.drop 12 |>.take 6) 12 = true := by decide +kernel
-private theorem inv_c3 : checkInvChunk pivCols (invRows.drop 18 |>.take 6) 18 = true := by decide +kernel
-private theorem inv_c4 : checkInvChunk pivCols (invRows.drop 24 |>.take 6) 24 = true := by decide +kernel
-private theorem inv_c5 : checkInvChunk pivCols (invRows.drop 30 |>.take 6) 30 = true := by decide +kernel
-private theorem inv_c6 : checkInvChunk pivCols (invRows.drop 36 |>.take 4) 36 = true := by decide +kernel
+private theorem inv_full : checkInvChunk pivCols invRows 0 = true :=
+  IntegerDense.full_inv (by decide +kernel)
+
+private theorem inv_c0 : checkInvChunk pivCols (invRows.drop 0 |>.take 6) 0 = true :=
+  IntegerDense.inv_range inv_full 0 6
+private theorem inv_c1 : checkInvChunk pivCols (invRows.drop 6 |>.take 6) 6 = true :=
+  IntegerDense.inv_range inv_full 6 6
+private theorem inv_c2 : checkInvChunk pivCols (invRows.drop 12 |>.take 6) 12 = true :=
+  IntegerDense.inv_range inv_full 12 6
+private theorem inv_c3 : checkInvChunk pivCols (invRows.drop 18 |>.take 6) 18 = true :=
+  IntegerDense.inv_range inv_full 18 6
+private theorem inv_c4 : checkInvChunk pivCols (invRows.drop 24 |>.take 6) 24 = true :=
+  IntegerDense.inv_range inv_full 24 6
+private theorem inv_c5 : checkInvChunk pivCols (invRows.drop 30 |>.take 6) 30 = true :=
+  IntegerDense.inv_range inv_full 30 6
+private theorem inv_c6 : checkInvChunk pivCols (invRows.drop 36 |>.take 4) 36 = true :=
+  IntegerDense.inv_range inv_full 36 4
 
 private theorem inv_dot (i j : Fin 40) :
     dotNat (invRows.getD i.val []) (pivCols.getD j.val []) % 1009 = if j.val = i.val then 1 else 0 := by
@@ -529,10 +539,17 @@ def kernel16 : Fin 60 → ZMod 1009 := fun i => ((kernelList.getD 16 []).getD i.
 def kernel17 : Fin 60 → ZMod 1009 := fun i => ((kernelList.getD 17 []).getD i.val 0 : ZMod 1009)
 def kernel18 : Fin 60 → ZMod 1009 := fun i => ((kernelList.getD 18 []).getD i.val 0 : ZMod 1009)
 def kernel19 : Fin 60 → ZMod 1009 := fun i => ((kernelList.getD 19 []).getD i.val 0 : ZMod 1009)
-private theorem kernel_c0 : checkKernelChunk scaledRows (kernelList.drop 0 |>.take 5) = true := by decide +kernel
-private theorem kernel_c1 : checkKernelChunk scaledRows (kernelList.drop 5 |>.take 5) = true := by decide +kernel
-private theorem kernel_c2 : checkKernelChunk scaledRows (kernelList.drop 10 |>.take 5) = true := by decide +kernel
-private theorem kernel_c3 : checkKernelChunk scaledRows (kernelList.drop 15 |>.take 5) = true := by decide +kernel
+private theorem kernel_full : checkKernelChunk scaledRows kernelList = true :=
+  IntegerDense.full_kernel (by decide +kernel)
+
+private theorem kernel_c0 : checkKernelChunk scaledRows (kernelList.drop 0 |>.take 5) = true :=
+  IntegerDense.kernel_range kernel_full 0 5
+private theorem kernel_c1 : checkKernelChunk scaledRows (kernelList.drop 5 |>.take 5) = true :=
+  IntegerDense.kernel_range kernel_full 5 5
+private theorem kernel_c2 : checkKernelChunk scaledRows (kernelList.drop 10 |>.take 5) = true :=
+  IntegerDense.kernel_range kernel_full 10 5
+private theorem kernel_c3 : checkKernelChunk scaledRows (kernelList.drop 15 |>.take 5) = true :=
+  IntegerDense.kernel_range kernel_full 15 5
 theorem kernel0_ok : reduceMat 1009 rowMatrix *ᵥ kernel0 = 0 := by
   apply kernel_of_checkKernelVec rowMatrix rowScaleVec scaledRows scaledRows_row_len scaledRows_sound (kernelList.getD 0 []) (kernelList_row_len 0 (by decide)) ?_ scaledRows_len
   have hmem : kernelList.getD 0 [] ∈ (kernelList.drop 0 |>.take 5) := by

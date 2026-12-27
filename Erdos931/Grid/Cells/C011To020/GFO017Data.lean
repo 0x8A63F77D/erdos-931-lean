@@ -409,9 +409,22 @@ def fac (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
 def wt (a : Ray) (u v s : ℕ) (c : ℤ) : ℕ :=
   (fac a u v s c).natAbs * (I.labelMax^(u-a.r) * I.derivMax^(s-a.t)) *
     (J.labelMax^(v-a.d) * J.derivMax^(15-s))
+def packedI (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-5:ℤ)^u) ((-3840:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-3:ℤ)^u) ((768:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-1:ℤ)^u) ((-384:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((1:ℤ)^u) ((384:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((3:ℤ)^u) ((-768:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((5:ℤ)^u) ((3840:ℤ)^v)) (Int.mul base (
+    0))))))))))))
+def packedJ (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((0:ℤ)^u) ((-4:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+    0))))))
 def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
-  fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
-    pack (base ^ I.pts.length) (moment (v-a.d) (15-s)) J.pts
+  fac a u v s c * packedI (u-a.r) (s-a.t) *
+    packedJ (v-a.d) (15-s)
 
 def bound384 (a : Ray) : ℕ :=
   Nat.add (wt a 7 3 15 (-7226175180259009602773234043916420629045069796594874097166655844526899067056849065940112468297889680594490426077783519253431673691788193238239362354747692054351494224850101663444815391007979161996334498588862483499399756124658317630650074428142013716946169694401069454819456161341828241038938897921628415405228496601068668338013474338219960921354378687413247264243706496522073726537915495583897283715457408661742222213606465178996770186100829526267434497831078194037650872623887557880984028134008224336105196707759718472147045324588692813874180960310293213258623604337845821542565917345984905525987813071276353593502688165946000)) (

@@ -3310,10 +3310,10 @@ def case4ActualRowsBlock (bi : ℕ) : List (ℕ × Case4RowKey) :=
 def case4RowAt : List (ℕ × Case4RowKey) :=
   (List.range 144).flatMap case4ActualRowsBlock
 
-def case4RowValue (p : ℕ × Case4RowKey) : ℤ :=
+noncomputable def case4RowValue (p : ℕ × Case4RowKey) : ℤ :=
   case4BValue (case4LookupB case4BTable p.2) (case4LookupBlock case4BlockCache p.1)
 
-def case4RowOk (p : ℕ × Case4RowKey) : Bool :=
+noncomputable def case4RowOk (p : ℕ × Case4RowKey) : Bool :=
   decide (case4RowValue p = 0)
 
 end Conjectures.Erdos.P931.FourThree

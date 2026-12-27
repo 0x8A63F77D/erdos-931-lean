@@ -56,7 +56,7 @@ theorem case6Q1TopContribution (g : Case6Group) (hg : g.s=0 ∧ g.t=0) :
   norm_num
   ring
 
-def case6Block1CoordinateOK (j : ℕ) : Bool :=
+noncomputable def case6Block1CoordinateOK (j : ℕ) : Bool :=
   decide (case6BlockRow1.getD j 0 =
     case6GroupBlock 1 0 1 (case6Groups.getD j ⟨0,0,[]⟩))
 

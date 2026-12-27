@@ -3480,10 +3480,10 @@ def case2RTail0 : List (ℕ × Case2RowKey) := case2R0 ++ case2RTail1
 
 def case2RowAt : List (ℕ × Case2RowKey) := case2RTail0
 
-def case2RowValue (p : ℕ × Case2RowKey) : ℤ :=
+noncomputable def case2RowValue (p : ℕ × Case2RowKey) : ℤ :=
   case2BValue (case2LookupB case2BTable p.2) (case2LookupBlock case2BlockCache p.1)
 
-def case2RowOk (p : ℕ × Case2RowKey) : Bool :=
+noncomputable def case2RowOk (p : ℕ × Case2RowKey) : Bool :=
   decide (case2RowValue p = 0)
 
 end Conjectures.Erdos.P931.FourThree

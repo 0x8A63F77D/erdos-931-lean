@@ -4,305 +4,317 @@ public import Erdos931.FiveThree.Case2.FiveThreeCase2NAll
 
 @[expose] public section
 namespace Conjectures.Erdos.P931
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch700 : ((((Packed53.product 1050 700 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0xbacbcba946e9c2119152abcf7f7d207f4f9bf134568c9ccb94ddccd5cb97f0520004000000000000)) && (Packed53.product 1050 701 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0x9eebfe1fe8a34610feda1abaffc00f47112320fafbce34befd883b9dabb154001000000000000000))) && ((Packed53.product 1050 702 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0xc9f4b3ee52398ea6f7aca208d0b57b05ce273e3c0da5eaf164e66a03398000400000000000000000)) && ((Packed53.product 1050 703 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0x64f279bb7984a44a3a0569934d51f81a67195c5c64fa64b386b4249dfae31db1fac3fd508718001)) && (Packed53.product 1050 704 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0x3cba71467a99d942e52e6c7d9fc02a3f9af0f1fbe21766d35b3daff12ba05dd8a97738b0e4006001))))) && (((Packed53.product 1050 705 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0xb759c38043ccb0679d2e727dbdc8231d44788d528d432113a65b6e4463d6b925b1532ab3c3000400)) && (Packed53.product 1050 706 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0x5314d74d6159d15bb1b7bd26dda0a12ab77d5de45dddc044ac089875ffae954fc01dad1200100000))) && ((Packed53.product 1050 707 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0x3c0f02d0b41685a87a1ef03c0541501c07009024 0x67a7a0c69476efd49febb56a51db1de34550d3df5aaf066488be65cca2479300eb2c600040000000)) && ((Packed53.product 1050 708 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xea9e2f46a003acb1e1fb712568bd7150d182b97e0cbc8d74514f5968adc5907e82f44398d1e0c001)) && (Packed53.product 1050 709 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xcc0314f5882185d8def69f4beab99644c696e32062bbb0b3096b9f90a644ec87d53daad686000400)))))) = true := by decide +kernel
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch710 : ((((Packed53.product 1050 710 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x3fecf9ff63bbd3462a4529de338edc7b7a5ba87d971347fa323fccd942f5ebbed0e2c32400100000)) && (Packed53.product 1050 711 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xafd504d66bbcad421547a93e013e54d81b85d36384d6a1440b13e743f5ee51c70d28c00040000000))) && ((Packed53.product 1050 712 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x92b24b00e9d4d6845814a4fab1991c12299e386ad5714480edb388097e8e310fe3c0010000000000)) && ((Packed53.product 1050 713 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xbacbcba946e9c2119152abcf7f7d207f4f9bf134568c9ccb94ddccd5cb97f0520004000000000000)) && (Packed53.product 1050 714 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x9eebfe1fe8a34610feda1abaffc00f47112320fafbce34befd883b9dabb154001000000000000000))))) && (((Packed53.product 1050 715 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xc9f4b3ee52398ea6f7aca208d0b57b05ce273e3c0da5eaf164e66a03398000400000000000000000)) && (Packed53.product 1050 716 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x9aab1df325084b967fa706d781c232c551db1c6cdd0d812b6de72fa6c00100000000000000000000))) && ((Packed53.product 1050 717 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x64f279bb7984a44a3a0569934d51f81a67195c5c64fa64b386b4249dfae31db1fac3fd508718001)) && ((Packed53.product 1050 718 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x6ddc65438c62279fa8e82f2e8f590e92b299fa44b4e479b8676310065a47013cd4ed7d654c000400)) && (Packed53.product 1050 719 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xf5fec0c5bbf4b96dc8ee792c8cc72f1dab9dfae3d253e2956663c0c19410dcfb17032a4800100000)))))) = true := by decide +kernel
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch720 : ((((Packed53.product 1050 720 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x3cba71467a99d942e52e6c7d9fc02a3f9af0f1fbe21766d35b3daff12ba05dd8a97738b0e4006001)) && (Packed53.product 1050 721 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0xb759c38043ccb0679d2e727dbdc8231d44788d528d432113a65b6e4463d6b925b1532ab3c3000400))) && ((Packed53.product 1050 722 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x5314d74d6159d15bb1b7bd26dda0a12ab77d5de45dddc044ac089875ffae954fc01dad1200100000)) && ((Packed53.product 1050 723 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x67a7a0c69476efd49febb56a51db1de34550d3df5aaf066488be65cca2479300eb2c600040000000)) && (Packed53.product 1050 724 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x5d768bb52a5cd9474d3a1b689e25fda40ea6b1b7c8b9f6e909a30028aca7846381e0010000000000))))) && (((Packed53.product 1050 725 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xf03c0781e02d0b40f03c43d0f601801c0700802002409 0x21e40092f799e5e292ff1bc469ed63d29af16980061fa66994c38af1297f15e3d387c00f10004001)) && (Packed53.product 1050 726 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x1))) && ((Packed53.product 1050 727 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x400)) && ((Packed53.product 1050 728 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x100000)) && (Packed53.product 1050 729 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x40000000)))))) = true := by decide +kernel
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch730 : ((((Packed53.product 1050 730 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x10000000000)) && (Packed53.product 1050 731 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x4000000000000))) && ((Packed53.product 1050 732 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x1000000000000000)) && ((Packed53.product 1050 733 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x400000000000000000)) && (Packed53.product 1050 734 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x100000000000000000000))))) && (((Packed53.product 1050 735 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x40000000000000000000000)) && (Packed53.product 1050 736 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x10000000000000000000000000))) && ((Packed53.product 1050 737 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x4000000000000000000000000000)) && ((Packed53.product 1050 738 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x1000000000000000000000000000000)) && (Packed53.product 1050 739 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x400000000000000000000000000000000)))))) = true := by decide +kernel
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch740 : ((((Packed53.product 1050 740 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x100000000000000000000000000000000000)) && (Packed53.product 1050 741 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x40000000000000000000000000000000000000))) && ((Packed53.product 1050 742 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x10000000000000000000000000000000000000000)) && ((Packed53.product 1050 743 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x4000000000000000000000000000000000000000000)) && (Packed53.product 1050 744 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x1000000000000000000000000000000000000000000000))))) && (((Packed53.product 1050 745 (case2Dot0 0x8708747a4024024026f76ea6765a5ea40a40a6ff6f06f4604682a7b66d635574ab2daf5a05a83d8018018019fa9dd9a97d941970eaf0af4a04a82d7f5705744a3de10e1cb7c03c03c03d001001001001 0xcb72df03c03c0f00f03c03c0f4010010040040100100400401 0x400000000000000000000000000000000000000000000000)) && (Packed53.product 1050 746 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0xf60f282fb7640a4b27a0a5d93af11f7ae67e31c5360fa97f38910245ebaeca9b10183f27487e4401))) && ((Packed53.product 1050 747 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x6de2b5406562178fab092f109f5ae3928c89f9adb4daa9bb8a632f1659aa010244ee746573100400)) && ((Packed53.product 1050 748 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x6becf01bb07f961fcee836c83032fdeeb91cee32a13ed31669880ce30101fbb18c72ab440100000)) && (Packed53.product 1050 749 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x9b607e5fc22f9ac9f8a4bb98fa537f0aab27a380914ef339a60b1500c1502ec71556710040000000)))))) = true := by decide +kernel
+set_option maxHeartbeats 2000000 in
+theorem case2ProductBatch750 : ((((Packed53.product 1050 750 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0xb9d4e68141d9c6f041d00625be4cd2bccb2c3532a12d1d8c84e7078bd17670807844010000000000)) && (Packed53.product 1050 751 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0xd71dea2db6fad1d4b93d8abe7dcbea11d866cf522440688725421f7daed0cc5b1004000000000000))) && ((Packed53.product 1050 752 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0xc50e418fd5c2a7c780c64a8cf7823d389280dad303e578de10bc87111ef154401000000000000000)) && ((Packed53.product 1050 753 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x48488df45548f968cd2d863a4b1ba65cd1bdeef3b0c7d652cc98aa6ce0f100400000000000000000)) && (Packed53.product 1050 754 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x83e3e2da02cf0404da57275b7ab9a7888ef36595d86c3a4f93aa0152440100000000000000000000))))) && (((Packed53.product 1050 755 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0xbe9d5303f03de1ccc401be9d5303f03de1ccc401be9d5303f03de1ccc401be9d5303f03de1ccc401)) && (Packed53.product 1050 756 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x676cbf535e718350647eae4bcf73882aa4404454f569ef93b2dfc620242a4008ffb3dc98e7100400))) && ((Packed53.product 1050 757 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x7a23e61d2e34d458d9242430a66eb374499b2b11f779617d4586c2d2f40ffb7e2710d56c40100000)) && ((Packed53.product 1050 758 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x89b738d670e2e1513c8f3dfe4c8449f24f8132368a86b0fc8a296760b696f3b8858cf10040000000)) && (Packed53.product 1050 759 (case2Dot0 0x6c643cfa381aa0add618842dfd1f2f490203e87b2b3041ef020f86d6b60b89ba8cb3541eefd8d02dba0b489203f528702996d0509a236b6354d7260b4a32960ac67243a8e38f6905a43d000c00800400 0x401 0x11de2082a0f8ecbde5fb8b65670971ab918d0d7eeffc825051ad196719c56c3e8cd0436391ef0401)))))) = true := by decide +kernel
 
 def case2MRow_700 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 700 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_700_bind : case2MRow_700 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 700 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_700_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 700 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_700_ok : checkLimbsB 32 4294967296 1009 1050 700 0 (spComb 0 case2MRow_700 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_700_ok : checkLimbsB 32 4294967296 1009 1050 700 0 (spComb 0 case2MRow_700 case2NPacked) = true := case2ProductAt case2Segment4 60 (by decide) ⟨2, 0, 7, true, 1, 1, 48, 1, 5⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_682 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).1).1).1
 
 def case2MRow_701 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 701 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_701_bind : case2MRow_701 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 701 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_701_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 701 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_701_ok : checkLimbsB 32 4294967296 1009 1050 701 0 (spComb 0 case2MRow_701 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_701_ok : checkLimbsB 32 4294967296 1009 1050 701 0 (spComb 0 case2MRow_701 case2NPacked) = true := case2ProductAt case2Segment4 61 (by decide) ⟨2, 0, 7, true, 1, 1, 48, 1, 6⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_691 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).1).1).2
 
 def case2MRow_702 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 702 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_702_bind : case2MRow_702 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 702 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_702_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 702 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_702_ok : checkLimbsB 32 4294967296 1009 1050 702 0 (spComb 0 case2MRow_702 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_702_ok : checkLimbsB 32 4294967296 1009 1050 702 0 (spComb 0 case2MRow_702 case2NPacked) = true := case2ProductAt case2Segment4 62 (by decide) ⟨2, 0, 7, true, 1, 1, 48, 1, 7⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_702 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).1).2).1
 
 def case2MRow_703 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 703 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_703_bind : case2MRow_703 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 703 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_703_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 703 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_703_ok : checkLimbsB 32 4294967296 1009 1050 703 0 (spComb 0 case2MRow_703 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_703_ok : checkLimbsB 32 4294967296 1009 1050 703 0 (spComb 0 case2MRow_703 case2NPacked) = true := case2ProductAt case2Segment4 63 (by decide) ⟨2, 0, 7, true, 1, 2, 96, 1, 0⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_703 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).1).2).2).1
 
 def case2MRow_704 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 704 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_704_bind : case2MRow_704 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 704 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_704_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 704 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_704_ok : checkLimbsB 32 4294967296 1009 1050 704 0 (spComb 0 case2MRow_704 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_704_ok : checkLimbsB 32 4294967296 1009 1050 704 0 (spComb 0 case2MRow_704 case2NPacked) = true := case2ProductAt case2Segment4 64 (by decide) ⟨2, 0, 7, true, 2, 1, 24, 1, 0⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_200 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).1).2).2).2
 
 def case2MRow_705 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 705 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_705_bind : case2MRow_705 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 705 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_705_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 705 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_705_ok : checkLimbsB 32 4294967296 1009 1050 705 0 (spComb 0 case2MRow_705 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_705_ok : checkLimbsB 32 4294967296 1009 1050 705 0 (spComb 0 case2MRow_705 case2NPacked) = true := case2ProductAt case2Segment4 65 (by decide) ⟨2, 0, 7, true, 2, 1, 24, 1, 1⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_201 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).2).1).1
 
 def case2MRow_706 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 706 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_706_bind : case2MRow_706 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 706 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_706_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 706 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_706_ok : checkLimbsB 32 4294967296 1009 1050 706 0 (spComb 0 case2MRow_706 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_706_ok : checkLimbsB 32 4294967296 1009 1050 706 0 (spComb 0 case2MRow_706 case2NPacked) = true := case2ProductAt case2Segment4 66 (by decide) ⟨2, 0, 7, true, 2, 1, 24, 1, 2⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_202 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).2).1).2
 
 def case2MRow_707 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 707 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_707_bind : case2MRow_707 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 707 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_707_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 707 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_707_ok : checkLimbsB 32 4294967296 1009 1050 707 0 (spComb 0 case2MRow_707 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_707_ok : checkLimbsB 32 4294967296 1009 1050 707 0 (spComb 0 case2MRow_707 case2NPacked) = true := case2ProductAt case2Segment4 67 (by decide) ⟨2, 0, 7, true, 2, 1, 24, 1, 3⟩ rfl case2Factor0_615 case2Factor1_57 case2Factor2_203 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).2).2).1
 
 def case2MRow_708 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 708 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_708_bind : case2MRow_708 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 708 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_708_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 708 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_708_ok : checkLimbsB 32 4294967296 1009 1050 708 0 (spComb 0 case2MRow_708 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_708_ok : checkLimbsB 32 4294967296 1009 1050 708 0 (spComb 0 case2MRow_708 case2NPacked) = true := case2ProductAt case2Segment4 68 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 0⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_208 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).2).2).2).1
 
 def case2MRow_709 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 709 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_709_bind : case2MRow_709 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 709 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_709_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 709 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_709_ok : checkLimbsB 32 4294967296 1009 1050 709 0 (spComb 0 case2MRow_709 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_709_ok : checkLimbsB 32 4294967296 1009 1050 709 0 (spComb 0 case2MRow_709 case2NPacked) = true := case2ProductAt case2Segment4 69 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 1⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_321 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch700).2).2).2).2
 
 def case2MRow_710 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 710 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_710_bind : case2MRow_710 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 710 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_710_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 710 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_710_ok : checkLimbsB 32 4294967296 1009 1050 710 0 (spComb 0 case2MRow_710 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_710_ok : checkLimbsB 32 4294967296 1009 1050 710 0 (spComb 0 case2MRow_710 case2NPacked) = true := case2ProductAt case2Segment4 70 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 2⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_322 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).1).1).1
 
 def case2MRow_711 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 711 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_711_bind : case2MRow_711 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 711 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_711_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 711 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_711_ok : checkLimbsB 32 4294967296 1009 1050 711 0 (spComb 0 case2MRow_711 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_711_ok : checkLimbsB 32 4294967296 1009 1050 711 0 (spComb 0 case2MRow_711 case2NPacked) = true := case2ProductAt case2Segment4 71 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 3⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_323 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).1).1).2
 
 def case2MRow_712 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 712 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_712_bind : case2MRow_712 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 712 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_712_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 712 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_712_ok : checkLimbsB 32 4294967296 1009 1050 712 0 (spComb 0 case2MRow_712 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_712_ok : checkLimbsB 32 4294967296 1009 1050 712 0 (spComb 0 case2MRow_712 case2NPacked) = true := case2ProductAt case2Segment4 72 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 4⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_675 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).1).2).1
 
 def case2MRow_713 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 713 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_713_bind : case2MRow_713 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 713 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_713_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 713 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_713_ok : checkLimbsB 32 4294967296 1009 1050 713 0 (spComb 0 case2MRow_713 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_713_ok : checkLimbsB 32 4294967296 1009 1050 713 0 (spComb 0 case2MRow_713 case2NPacked) = true := case2ProductAt case2Segment4 73 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 5⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_682 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).1).2).2).1
 
 def case2MRow_714 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 714 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_714_bind : case2MRow_714 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 714 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_714_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 714 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_714_ok : checkLimbsB 32 4294967296 1009 1050 714 0 (spComb 0 case2MRow_714 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_714_ok : checkLimbsB 32 4294967296 1009 1050 714 0 (spComb 0 case2MRow_714 case2NPacked) = true := case2ProductAt case2Segment4 74 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 6⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_691 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).1).2).2).2
 
 def case2MRow_715 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 715 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_715_bind : case2MRow_715 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 715 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_715_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 715 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_715_ok : checkLimbsB 32 4294967296 1009 1050 715 0 (spComb 0 case2MRow_715 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_715_ok : checkLimbsB 32 4294967296 1009 1050 715 0 (spComb 0 case2MRow_715 case2NPacked) = true := case2ProductAt case2Segment4 75 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 7⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_702 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).2).1).1
 
 def case2MRow_716 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 716 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_716_bind : case2MRow_716 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 716 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_716_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 716 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_716_ok : checkLimbsB 32 4294967296 1009 1050 716 0 (spComb 0 case2MRow_716 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_716_ok : checkLimbsB 32 4294967296 1009 1050 716 0 (spComb 0 case2MRow_716 case2NPacked) = true := case2ProductAt case2Segment4 76 (by decide) ⟨2, 0, 8, true, 1, 1, 48, 1, 8⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_716 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).2).1).2
 
 def case2MRow_717 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 717 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_717_bind : case2MRow_717 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 717 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_717_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 717 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_717_ok : checkLimbsB 32 4294967296 1009 1050 717 0 (spComb 0 case2MRow_717 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_717_ok : checkLimbsB 32 4294967296 1009 1050 717 0 (spComb 0 case2MRow_717 case2NPacked) = true := case2ProductAt case2Segment4 77 (by decide) ⟨2, 0, 8, true, 1, 2, 96, 1, 0⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_703 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).2).2).1
 
 def case2MRow_718 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 718 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_718_bind : case2MRow_718 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 718 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_718_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 718 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_718_ok : checkLimbsB 32 4294967296 1009 1050 718 0 (spComb 0 case2MRow_718 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_718_ok : checkLimbsB 32 4294967296 1009 1050 718 0 (spComb 0 case2MRow_718 case2NPacked) = true := case2ProductAt case2Segment4 78 (by decide) ⟨2, 0, 8, true, 1, 2, 96, 1, 1⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_718 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).2).2).2).1
 
 def case2MRow_719 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 719 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_719_bind : case2MRow_719 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 719 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_719_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 719 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_719_ok : checkLimbsB 32 4294967296 1009 1050 719 0 (spComb 0 case2MRow_719 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_719_ok : checkLimbsB 32 4294967296 1009 1050 719 0 (spComb 0 case2MRow_719 case2NPacked) = true := case2ProductAt case2Segment4 79 (by decide) ⟨2, 0, 8, true, 1, 2, 96, 1, 2⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_719 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch710).2).2).2).2
 
 def case2MRow_720 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 720 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_720_bind : case2MRow_720 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 720 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_720_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 720 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_720_ok : checkLimbsB 32 4294967296 1009 1050 720 0 (spComb 0 case2MRow_720 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_720_ok : checkLimbsB 32 4294967296 1009 1050 720 0 (spComb 0 case2MRow_720 case2NPacked) = true := case2ProductAt case2Segment4 80 (by decide) ⟨2, 0, 8, true, 2, 1, 24, 1, 0⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_200 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).1).1).1
 
 def case2MRow_721 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 721 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_721_bind : case2MRow_721 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 721 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_721_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 721 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_721_ok : checkLimbsB 32 4294967296 1009 1050 721 0 (spComb 0 case2MRow_721 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_721_ok : checkLimbsB 32 4294967296 1009 1050 721 0 (spComb 0 case2MRow_721 case2NPacked) = true := case2ProductAt case2Segment4 81 (by decide) ⟨2, 0, 8, true, 2, 1, 24, 1, 1⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_201 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).1).1).2
 
 def case2MRow_722 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 722 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_722_bind : case2MRow_722 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 722 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_722_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 722 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_722_ok : checkLimbsB 32 4294967296 1009 1050 722 0 (spComb 0 case2MRow_722 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_722_ok : checkLimbsB 32 4294967296 1009 1050 722 0 (spComb 0 case2MRow_722 case2NPacked) = true := case2ProductAt case2Segment4 82 (by decide) ⟨2, 0, 8, true, 2, 1, 24, 1, 2⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_202 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).1).2).1
 
 def case2MRow_723 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 723 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_723_bind : case2MRow_723 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 723 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_723_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 723 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_723_ok : checkLimbsB 32 4294967296 1009 1050 723 0 (spComb 0 case2MRow_723 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_723_ok : checkLimbsB 32 4294967296 1009 1050 723 0 (spComb 0 case2MRow_723 case2NPacked) = true := case2ProductAt case2Segment4 83 (by decide) ⟨2, 0, 8, true, 2, 1, 24, 1, 3⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_203 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).1).2).2).1
 
 def case2MRow_724 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 724 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_724_bind : case2MRow_724 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 724 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_724_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 724 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_724_ok : checkLimbsB 32 4294967296 1009 1050 724 0 (spComb 0 case2MRow_724 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_724_ok : checkLimbsB 32 4294967296 1009 1050 724 0 (spComb 0 case2MRow_724 case2NPacked) = true := case2ProductAt case2Segment4 84 (by decide) ⟨2, 0, 8, true, 2, 1, 24, 1, 4⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_204 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).1).2).2).2
 
 def case2MRow_725 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 725 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_725_bind : case2MRow_725 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 725 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_725_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 725 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_725_ok : checkLimbsB 32 4294967296 1009 1050 725 0 (spComb 0 case2MRow_725 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_725_ok : checkLimbsB 32 4294967296 1009 1050 725 0 (spComb 0 case2MRow_725 case2NPacked) = true := case2ProductAt case2Segment4 85 (by decide) ⟨2, 0, 8, true, 3, 1, 16, 1, 0⟩ rfl case2Factor0_615 case2Factor1_66 case2Factor2_74 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).2).1).1
 
 def case2MRow_726 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 726 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_726_bind : case2MRow_726 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 726 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_726_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 726 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_726_ok : checkLimbsB 32 4294967296 1009 1050 726 0 (spComb 0 case2MRow_726 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_726_ok : checkLimbsB 32 4294967296 1009 1050 726 0 (spComb 0 case2MRow_726 case2NPacked) = true := case2ProductAt case2Segment4 86 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 0⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_180 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).2).1).2
 
 def case2MRow_727 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 727 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_727_bind : case2MRow_727 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 727 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_727_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 727 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_727_ok : checkLimbsB 32 4294967296 1009 1050 727 0 (spComb 0 case2MRow_727 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_727_ok : checkLimbsB 32 4294967296 1009 1050 727 0 (spComb 0 case2MRow_727 case2NPacked) = true := case2ProductAt case2Segment4 87 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 1⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_181 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).2).2).1
 
 def case2MRow_728 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 728 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_728_bind : case2MRow_728 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 728 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_728_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 728 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_728_ok : checkLimbsB 32 4294967296 1009 1050 728 0 (spComb 0 case2MRow_728 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_728_ok : checkLimbsB 32 4294967296 1009 1050 728 0 (spComb 0 case2MRow_728 case2NPacked) = true := case2ProductAt case2Segment4 88 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 2⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_182 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).2).2).2).1
 
 def case2MRow_729 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 729 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_729_bind : case2MRow_729 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 729 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_729_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 729 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_729_ok : checkLimbsB 32 4294967296 1009 1050 729 0 (spComb 0 case2MRow_729 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_729_ok : checkLimbsB 32 4294967296 1009 1050 729 0 (spComb 0 case2MRow_729 case2NPacked) = true := case2ProductAt case2Segment4 89 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 3⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_183 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch720).2).2).2).2
 
 def case2MRow_730 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 730 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_730_bind : case2MRow_730 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 730 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_730_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 730 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_730_ok : checkLimbsB 32 4294967296 1009 1050 730 0 (spComb 0 case2MRow_730 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_730_ok : checkLimbsB 32 4294967296 1009 1050 730 0 (spComb 0 case2MRow_730 case2NPacked) = true := case2ProductAt case2Segment4 90 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 4⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_184 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).1).1).1
 
 def case2MRow_731 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 731 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_731_bind : case2MRow_731 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 731 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_731_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 731 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_731_ok : checkLimbsB 32 4294967296 1009 1050 731 0 (spComb 0 case2MRow_731 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_731_ok : checkLimbsB 32 4294967296 1009 1050 731 0 (spComb 0 case2MRow_731 case2NPacked) = true := case2ProductAt case2Segment4 91 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 5⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_185 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).1).1).2
 
 def case2MRow_732 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 732 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_732_bind : case2MRow_732 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 732 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_732_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 732 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_732_ok : checkLimbsB 32 4294967296 1009 1050 732 0 (spComb 0 case2MRow_732 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_732_ok : checkLimbsB 32 4294967296 1009 1050 732 0 (spComb 0 case2MRow_732 case2NPacked) = true := case2ProductAt case2Segment4 92 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 6⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_186 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).1).2).1
 
 def case2MRow_733 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 733 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_733_bind : case2MRow_733 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 733 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_733_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 733 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_733_ok : checkLimbsB 32 4294967296 1009 1050 733 0 (spComb 0 case2MRow_733 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_733_ok : checkLimbsB 32 4294967296 1009 1050 733 0 (spComb 0 case2MRow_733 case2NPacked) = true := case2ProductAt case2Segment4 93 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 7⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_187 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).1).2).2).1
 
 def case2MRow_734 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 734 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_734_bind : case2MRow_734 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 734 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_734_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 734 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_734_ok : checkLimbsB 32 4294967296 1009 1050 734 0 (spComb 0 case2MRow_734 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_734_ok : checkLimbsB 32 4294967296 1009 1050 734 0 (spComb 0 case2MRow_734 case2NPacked) = true := case2ProductAt case2Segment4 94 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 8⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_188 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).1).2).2).2
 
 def case2MRow_735 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 735 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_735_bind : case2MRow_735 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 735 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_735_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 735 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_735_ok : checkLimbsB 32 4294967296 1009 1050 735 0 (spComb 0 case2MRow_735 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_735_ok : checkLimbsB 32 4294967296 1009 1050 735 0 (spComb 0 case2MRow_735 case2NPacked) = true := case2ProductAt case2Segment4 95 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 9⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_189 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).2).1).1
 
 def case2MRow_736 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 736 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_736_bind : case2MRow_736 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 736 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_736_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 736 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_736_ok : checkLimbsB 32 4294967296 1009 1050 736 0 (spComb 0 case2MRow_736 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_736_ok : checkLimbsB 32 4294967296 1009 1050 736 0 (spComb 0 case2MRow_736 case2NPacked) = true := case2ProductAt case2Segment4 96 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 10⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_190 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).2).1).2
 
 def case2MRow_737 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 737 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_737_bind : case2MRow_737 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 737 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_737_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 737 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_737_ok : checkLimbsB 32 4294967296 1009 1050 737 0 (spComb 0 case2MRow_737 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_737_ok : checkLimbsB 32 4294967296 1009 1050 737 0 (spComb 0 case2MRow_737 case2NPacked) = true := case2ProductAt case2Segment4 97 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 11⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_191 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).2).2).1
 
 def case2MRow_738 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 738 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_738_bind : case2MRow_738 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 738 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_738_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 738 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_738_ok : checkLimbsB 32 4294967296 1009 1050 738 0 (spComb 0 case2MRow_738 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_738_ok : checkLimbsB 32 4294967296 1009 1050 738 0 (spComb 0 case2MRow_738 case2NPacked) = true := case2ProductAt case2Segment4 98 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 12⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_192 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).2).2).2).1
 
 def case2MRow_739 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 739 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_739_bind : case2MRow_739 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 739 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_739_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 739 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_739_ok : checkLimbsB 32 4294967296 1009 1050 739 0 (spComb 0 case2MRow_739 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_739_ok : checkLimbsB 32 4294967296 1009 1050 739 0 (spComb 0 case2MRow_739 case2NPacked) = true := case2ProductAt case2Segment4 99 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 13⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_193 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch730).2).2).2).2
 
 def case2MRow_740 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 740 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_740_bind : case2MRow_740 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 740 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_740_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 740 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_740_ok : checkLimbsB 32 4294967296 1009 1050 740 0 (spComb 0 case2MRow_740 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_740_ok : checkLimbsB 32 4294967296 1009 1050 740 0 (spComb 0 case2MRow_740 case2NPacked) = true := case2ProductAt case2Segment4 100 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 14⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_194 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).1).1).1
 
 def case2MRow_741 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 741 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_741_bind : case2MRow_741 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 741 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_741_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 741 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_741_ok : checkLimbsB 32 4294967296 1009 1050 741 0 (spComb 0 case2MRow_741 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_741_ok : checkLimbsB 32 4294967296 1009 1050 741 0 (spComb 0 case2MRow_741 case2NPacked) = true := case2ProductAt case2Segment4 101 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 15⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_195 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).1).1).2
 
 def case2MRow_742 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 742 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_742_bind : case2MRow_742 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 742 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_742_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 742 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_742_ok : checkLimbsB 32 4294967296 1009 1050 742 0 (spComb 0 case2MRow_742 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_742_ok : checkLimbsB 32 4294967296 1009 1050 742 0 (spComb 0 case2MRow_742 case2NPacked) = true := case2ProductAt case2Segment4 102 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 16⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_196 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).1).2).1
 
 def case2MRow_743 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 743 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_743_bind : case2MRow_743 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 743 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_743_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 743 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_743_ok : checkLimbsB 32 4294967296 1009 1050 743 0 (spComb 0 case2MRow_743 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_743_ok : checkLimbsB 32 4294967296 1009 1050 743 0 (spComb 0 case2MRow_743 case2NPacked) = true := case2ProductAt case2Segment4 103 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 17⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_197 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).1).2).2).1
 
 def case2MRow_744 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 744 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_744_bind : case2MRow_744 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 744 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_744_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 744 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_744_ok : checkLimbsB 32 4294967296 1009 1050 744 0 (spComb 0 case2MRow_744 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_744_ok : checkLimbsB 32 4294967296 1009 1050 744 0 (spComb 0 case2MRow_744 case2NPacked) = true := case2ProductAt case2Segment4 104 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 18⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_198 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).1).2).2).2
 
 def case2MRow_745 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 745 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_745_bind : case2MRow_745 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 745 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_745_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 745 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_745_ok : checkLimbsB 32 4294967296 1009 1050 745 0 (spComb 0 case2MRow_745 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_745_ok : checkLimbsB 32 4294967296 1009 1050 745 0 (spComb 0 case2MRow_745 case2NPacked) = true := case2ProductAt case2Segment4 105 (by decide) ⟨2, 0, 9, false, 0, 0, 0, 1, 19⟩ rfl case2Factor0_615 case2Factor1_79 case2Factor2_199 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).2).1).1
 
 def case2MRow_746 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 746 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_746_bind : case2MRow_746 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 746 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_746_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 746 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_746_ok : checkLimbsB 32 4294967296 1009 1050 746 0 (spComb 0 case2MRow_746 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_746_ok : checkLimbsB 32 4294967296 1009 1050 746 0 (spComb 0 case2MRow_746 case2NPacked) = true := case2ProductAt case2Segment4 106 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 0⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_635 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).2).1).2
 
 def case2MRow_747 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 747 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_747_bind : case2MRow_747 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 747 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_747_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 747 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_747_ok : checkLimbsB 32 4294967296 1009 1050 747 0 (spComb 0 case2MRow_747 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_747_ok : checkLimbsB 32 4294967296 1009 1050 747 0 (spComb 0 case2MRow_747 case2NPacked) = true := case2ProductAt case2Segment4 107 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 1⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_636 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).2).2).1
 
 def case2MRow_748 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 748 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_748_bind : case2MRow_748 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 748 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_748_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 748 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_748_ok : checkLimbsB 32 4294967296 1009 1050 748 0 (spComb 0 case2MRow_748 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_748_ok : checkLimbsB 32 4294967296 1009 1050 748 0 (spComb 0 case2MRow_748 case2NPacked) = true := case2ProductAt case2Segment4 108 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 2⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_637 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).2).2).2).1
 
 def case2MRow_749 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 749 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_749_bind : case2MRow_749 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 749 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_749_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 749 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_749_ok : checkLimbsB 32 4294967296 1009 1050 749 0 (spComb 0 case2MRow_749 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_749_ok : checkLimbsB 32 4294967296 1009 1050 749 0 (spComb 0 case2MRow_749 case2NPacked) = true := case2ProductAt case2Segment4 109 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 3⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_638 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch740).2).2).2).2
 
 def case2MRow_750 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 750 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_750_bind : case2MRow_750 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 750 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_750_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 750 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_750_ok : checkLimbsB 32 4294967296 1009 1050 750 0 (spComb 0 case2MRow_750 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_750_ok : checkLimbsB 32 4294967296 1009 1050 750 0 (spComb 0 case2MRow_750 case2NPacked) = true := case2ProductAt case2Segment4 110 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 4⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_639 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).1).1).1
 
 def case2MRow_751 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 751 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_751_bind : case2MRow_751 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 751 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_751_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 751 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_751_ok : checkLimbsB 32 4294967296 1009 1050 751 0 (spComb 0 case2MRow_751 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_751_ok : checkLimbsB 32 4294967296 1009 1050 751 0 (spComb 0 case2MRow_751 case2NPacked) = true := case2ProductAt case2Segment4 111 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 5⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_640 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).1).1).2
 
 def case2MRow_752 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 752 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_752_bind : case2MRow_752 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 752 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_752_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 752 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_752_ok : checkLimbsB 32 4294967296 1009 1050 752 0 (spComb 0 case2MRow_752 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_752_ok : checkLimbsB 32 4294967296 1009 1050 752 0 (spComb 0 case2MRow_752 case2NPacked) = true := case2ProductAt case2Segment4 112 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 6⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_641 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).1).2).1
 
 def case2MRow_753 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 753 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_753_bind : case2MRow_753 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 753 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_753_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 753 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_753_ok : checkLimbsB 32 4294967296 1009 1050 753 0 (spComb 0 case2MRow_753 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_753_ok : checkLimbsB 32 4294967296 1009 1050 753 0 (spComb 0 case2MRow_753 case2NPacked) = true := case2ProductAt case2Segment4 113 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 7⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_642 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).1).2).2).1
 
 def case2MRow_754 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 754 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_754_bind : case2MRow_754 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 754 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_754_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 754 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_754_ok : checkLimbsB 32 4294967296 1009 1050 754 0 (spComb 0 case2MRow_754 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_754_ok : checkLimbsB 32 4294967296 1009 1050 754 0 (spComb 0 case2MRow_754 case2NPacked) = true := case2ProductAt case2Segment4 114 (by decide) ⟨2, 1, 0, false, 1, 1, -96, 1, 8⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_754 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).1).2).2).2
 
 def case2MRow_755 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 755 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_755_bind : case2MRow_755 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 755 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_755_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 755 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_755_ok : checkLimbsB 32 4294967296 1009 1050 755 0 (spComb 0 case2MRow_755 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_755_ok : checkLimbsB 32 4294967296 1009 1050 755 0 (spComb 0 case2MRow_755 case2NPacked) = true := case2ProductAt case2Segment4 115 (by decide) ⟨2, 1, 0, false, 1, 2, -192, 1, 0⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_643 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).2).1).1
 
 def case2MRow_756 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 756 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_756_bind : case2MRow_756 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 756 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_756_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 756 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_756_ok : checkLimbsB 32 4294967296 1009 1050 756 0 (spComb 0 case2MRow_756 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_756_ok : checkLimbsB 32 4294967296 1009 1050 756 0 (spComb 0 case2MRow_756 case2NPacked) = true := case2ProductAt case2Segment4 116 (by decide) ⟨2, 1, 0, false, 1, 2, -192, 1, 1⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_756 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).2).1).2
 
 def case2MRow_757 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 757 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_757_bind : case2MRow_757 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 757 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_757_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 757 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_757_ok : checkLimbsB 32 4294967296 1009 1050 757 0 (spComb 0 case2MRow_757 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_757_ok : checkLimbsB 32 4294967296 1009 1050 757 0 (spComb 0 case2MRow_757 case2NPacked) = true := case2ProductAt case2Segment4 117 (by decide) ⟨2, 1, 0, false, 1, 2, -192, 1, 2⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_757 (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).2).2).1
 
 def case2MRow_758 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 758 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_758_bind : case2MRow_758 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 758 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_758_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 758 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_758_ok : checkLimbsB 32 4294967296 1009 1050 758 0 (spComb 0 case2MRow_758 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_758_ok : checkLimbsB 32 4294967296 1009 1050 758 0 (spComb 0 case2MRow_758 case2NPacked) = true := case2ProductAt case2Segment4 118 (by decide) ⟨2, 1, 0, false, 1, 2, -192, 1, 3⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_758 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).2).2).2).1
 
 def case2MRow_759 : List ℕ := case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 759 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩))
 theorem case2MRow_759_bind : case2MRow_759 = case2PivLow.map (entryMod53 1009 19 9 (case2Rows.getD 759 ⟨0, 0, 0, false, 1, 1, 0, 1, 0⟩)) := rfl
 theorem case2NBound_759_ok : checkLimbBoundB 32 4294967296 1009 1050 (case2NPacked.getD 759 0) = true := Packed53.bound_at case2InverseBounds case2NPacked_length (by decide)
-theorem case2Row_759_ok : checkLimbsB 32 4294967296 1009 1050 759 0 (spComb 0 case2MRow_759 case2NPacked) = true := case2Product (by decide +kernel)
+theorem case2Row_759_ok : checkLimbsB 32 4294967296 1009 1050 759 0 (spComb 0 case2MRow_759 case2NPacked) = true := case2ProductAt case2Segment4 119 (by decide) ⟨2, 1, 0, false, 2, 1, -48, 1, 0⟩ rfl case2Factor0_746 case2Factor1_0 case2Factor2_644 (case2BatchSplit (case2BatchSplit (case2BatchSplit (case2BatchSplit case2ProductBatch750).2).2).2).2
 
 end Conjectures.Erdos.P931

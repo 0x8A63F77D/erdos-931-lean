@@ -342,9 +342,26 @@ def fac (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
 def wt (a : Ray) (u v s : ℕ) (c : ℤ) : ℕ :=
   (fac a u v s c).natAbs * (I.labelMax^(u-a.r) * I.derivMax^(s-a.t)) *
     (J.labelMax^(v-a.d) * J.derivMax^(12-s))
+def packedI (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-9:ℤ)^u) ((-185794560:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-7:ℤ)^u) ((20643840:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-5:ℤ)^u) ((-5160960:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-3:ℤ)^u) ((2211840:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-1:ℤ)^u) ((-1474560:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((1:ℤ)^u) ((1474560:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((3:ℤ)^u) ((-2211840:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((5:ℤ)^u) ((5160960:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((7:ℤ)^u) ((-20643840:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((9:ℤ)^u) ((185794560:ℤ)^v)) (Int.mul base (
+    0))))))))))))))))))))
+def packedJ (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((0:ℤ)^u) ((-4:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+    0))))))
 def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
-  fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
-    pack (base ^ I.pts.length) (moment (v-a.d) (12-s)) J.pts
+  fac a u v s c * packedI (u-a.r) (s-a.t) *
+    packedJ (v-a.d) (12-s)
 
 def bound320 (a : Ray) : ℕ :=
   Nat.add (wt a 2 0 12 (419493383911820860780465254955786035463360181563603256493797689120167604805427677899044726681907361596169779317296421310393015052071890547443340355642924550869939351607154517827546835751032202389998697619604515487929753786256611586990139995450775437568479138808979734838442319382801165230796395361127162277935288870296048666811436481640391433951977885351336325107190471775129786644444882830925154565923791333207800314162599011617180885625958847364853990574253085116088341518348554954409106120274078359281745918640992832262766134480248052302369198976716528745728970866440995446962177027057127928007)) (

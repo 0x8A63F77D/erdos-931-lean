@@ -40,7 +40,7 @@ theorem case5RangeCheck_one (f : ℕ → Bool) (b : ℕ) (h : f b = true) :
   rw [h]
   rfl
 
-def case5BlockCoordinateOK (bi j : ℕ) : Bool :=
+noncomputable def case5BlockCoordinateOK (bi j : ℕ) : Bool :=
   let p := case5BlockParam bi
   decide ((case5LookupBlock case5BlockCache bi).getD j 0 =
     case5GroupBlock p.1 p.2.1 p.2.2 (case5Groups.getD j ⟨0,0,[]⟩))

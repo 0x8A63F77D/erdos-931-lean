@@ -7,10 +7,10 @@ namespace Conjectures.Erdos.P931.FourThree
 
 def case3DefaultKey : Case3RowKey := ⟨0, 0, 0, 0, 0, 0⟩
 
-def case3RowCheckAt (j : ℕ) : Bool :=
+noncomputable def case3RowCheckAt (j : ℕ) : Bool :=
   case3RowOk (case3RowAt.getD j (0, case3DefaultKey))
 
-def case3RowSlice (start count : ℕ) : Bool :=
+noncomputable def case3RowSlice (start count : ℕ) : Bool :=
   case3RangeCheck case3RowCheckAt start count
 
 theorem case3PortSlice (start count : ℕ) (bound : start + count ≤ 2202) :

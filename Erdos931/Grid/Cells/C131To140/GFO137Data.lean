@@ -239,9 +239,33 @@ def fac (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
 def wt (a : Ray) (u v s : ℕ) (c : ℤ) : ℕ :=
   (fac a u v s c).natAbs * (I.labelMax^(u-a.r) * I.derivMax^(s-a.t)) *
     (J.labelMax^(v-a.d) * J.derivMax^(10-s))
+def packedI (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-16:ℤ)^u) ((1371195958099968000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-14:ℤ)^u) ((-85699747381248000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-12:ℤ)^u) ((11426632984166400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-10:ℤ)^u) ((-2448564210892800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-8:ℤ)^u) ((753404372582400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-6:ℤ)^u) ((-313918488576000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-4:ℤ)^u) ((171228266496000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-2:ℤ)^u) ((-119859786547200:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((0:ℤ)^u) ((106542032486400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((2:ℤ)^u) ((-119859786547200:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((4:ℤ)^u) ((171228266496000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((6:ℤ)^u) ((-313918488576000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((8:ℤ)^u) ((753404372582400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((10:ℤ)^u) ((-2448564210892800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((12:ℤ)^u) ((11426632984166400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((14:ℤ)^u) ((-85699747381248000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((16:ℤ)^u) ((1371195958099968000:ℤ)^v)) (Int.mul base (
+    0))))))))))))))))))))))))))))))))))
+def packedJ (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((0:ℤ)^u) ((-4:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+    0))))))
 def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
-  fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
-    pack (base ^ I.pts.length) (moment (v-a.d) (10-s)) J.pts
+  fac a u v s c * packedI (u-a.r) (s-a.t) *
+    packedJ (v-a.d) (10-s)
 
 def bound192 (a : Ray) : ℕ :=
   Nat.add (wt a 19 1 6 (4610795959843909243351190302267960367139488607948545325650539298106808359826386725942421574048419708724412606484492350074207981995285463728961525990378248347921622649380467712069145450687166084816528982521080824797587819730132816316531159162558299190312682109161520225569931020707941755077754878044525034546189312628903625615703095278402887178266001199330306505838942826095992590651029237695391584975585409379323008344270573326050960104447195138284544092765101023390608848836063605555200000)) (

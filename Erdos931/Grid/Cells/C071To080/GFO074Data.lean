@@ -334,9 +334,29 @@ def fac (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
 def wt (a : Ray) (u v s : ℕ) (c : ℤ) : ℕ :=
   (fac a u v s c).natAbs * (I.labelMax^(u-a.r) * I.derivMax^(s-a.t)) *
     (J.labelMax^(v-a.d) * J.derivMax^(8-s))
+def packedI (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-11:ℤ)^u) ((-81749606400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-9:ℤ)^u) ((7431782400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-7:ℤ)^u) ((-1486356480:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-5:ℤ)^u) ((495452160:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-3:ℤ)^u) ((-247726080:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-1:ℤ)^u) ((176947200:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((1:ℤ)^u) ((-176947200:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((3:ℤ)^u) ((247726080:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((5:ℤ)^u) ((-495452160:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((7:ℤ)^u) ((1486356480:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((9:ℤ)^u) ((-7431782400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((11:ℤ)^u) ((81749606400:ℤ)^v)) (Int.mul base (
+    0))))))))))))))))))))))))
+def packedJ (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-3:ℤ)^u) ((-48:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((-1:ℤ)^u) ((16:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((1:ℤ)^u) ((-16:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((3:ℤ)^u) ((48:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+    0))))))))
 def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
-  fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
-    pack (base ^ I.pts.length) (moment (v-a.d) (8-s)) J.pts
+  fac a u v s c * packedI (u-a.r) (s-a.t) *
+    packedJ (v-a.d) (8-s)
 
 def bound288 (a : Ray) : ℕ :=
   Nat.add (wt a 1 2 7 (69937448595939287248468135377163889135594314717838099607526094289586258981278644032307012567402428737268171500020631090490937155462456940888442115568984089059616060375060347692568002407375551477721498319023571109958066543317408236121794400609537277462122318986440275223506506499035303738684101979058529129817088426633034931948393135736279128033427279403558515923722726834020952521889916348280963347878129823838367714653364201135101117972193934746109971536068969232751564332971569296174876763295074061580336520362886194772346625160565065703868602152363465219894204743612503615530261885746455711327846400000)) (

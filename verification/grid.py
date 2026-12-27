@@ -1,6 +1,7 @@
 """Generate two fixed-column sums. Lean compares each with its original for every ray."""
 from pathlib import Path
 import re
+from math import gcd
 import sys
 
 assert __debug__
@@ -57,3 +58,48 @@ for path in sorted(root.glob('*/*Data.lean')):
         count += hits
         p.write_text(text)
 print(count, 'specialized ray proofs')
+
+
+def expand(s):
+    """Unroll the two axis packs, checked by quick_eq on an arbitrary ray."""
+    ix=''
+    for name,b in [('I','base'),('J','(base ^ I.pts.length)')]:
+      row=re.search(f'def {name} : Axis := ⟨(.*)⟩',s)[1]
+      vals=re.findall('⟨(-?\\d+),(-?\\d+)⟩',row)
+      assert len(vals)==row.count('⟨')>0
+      ix+=f'def packed{name} (u v : ℕ) : ℤ :=\n'
+      for a,d in vals:
+        ix+=f'  Int.add (Int.mul (({a}:ℤ)^u) (({d}:ℤ)^v)) (Int.mul {b} (\n'
+      ix+='    0'+'))'*len(vals)+'\n'
+    s=s.replace('def pt (a',ix+'def pt (a')
+    s=s.replace('pack base (moment (u-a.r) (s-a.t)) I.pts','packedI (u-a.r) (s-a.t)')
+    s=re.sub(r'pack \(base \^ I.pts.length\) \(moment \(v-a.d\) \((\d+)-s\)\) J.pts',r'packedJ (v-a.d) (\1-s)',s)
+    return s
+
+
+def work(n, a, b):
+    # Count the rays used by this cell, solely to choose the expansion threshold.
+    return sum(max(0, n - (a+r)*x - (b+d)*y)
+               for x in range(1, n+1) for y in range(1, n+1) if gcd(x, y) == 1
+               for r in range(n-a*x-b*y) for d in range(n-(a+r)*x-b*y))
+
+
+cells = rays = 0
+for path in sorted(root.glob('*/*Data.lean')):
+    path.write_text(expand(path.read_text()))
+for path in sorted(root.glob('*/GFO???.lean')):
+    s = path.read_text()
+    if 'def top' not in s:
+        continue
+    size = work(*map(int, re.search(r'rays (\d+) (\d+) (\d+)', s).groups()))
+    if size * s.count('⟨⟨') < 300:
+        continue
+    new = s.replace('\ntheorem leftBound', unroll(s)+'\ntheorem leftBound')
+    new, hits = re.subn(r'^(.*theorem (?:full|(?:first|last)Rays(?:Prefix|Suffix)?) : .*? := by\n)  decide \+kernel$',
+                        r'\1  exact verify (by decide +kernel)', new, flags=re.M)
+    assert hits in (1, 2, 4), path
+    path.write_text(expand(new))
+    cells += 1
+    rays += size
+assert (cells, rays) == (76, 722)
+print(cells, 'single-file cells with', rays, 'rays')

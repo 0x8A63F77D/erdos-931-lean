@@ -2232,10 +2232,10 @@ def case6ActualRowsBlock (bi : ℕ) : List (ℕ × Case6RowKey) :=
 def case6RowAt : List (ℕ × Case6RowKey) :=
   (List.range 100).flatMap case6ActualRowsBlock
 
-def case6RowValue (p : ℕ × Case6RowKey) : ℤ :=
+noncomputable def case6RowValue (p : ℕ × Case6RowKey) : ℤ :=
   case6BValue (case6LookupB case6BTable p.2) (case6LookupBlock case6BlockCache p.1)
 
-def case6RowOk (p : ℕ × Case6RowKey) : Bool :=
+noncomputable def case6RowOk (p : ℕ × Case6RowKey) : Bool :=
   decide (case6RowValue p = 0)
 
 end Conjectures.Erdos.P931.FourThree

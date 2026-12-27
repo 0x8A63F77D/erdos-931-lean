@@ -230,9 +230,32 @@ def fac (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
 def wt (a : Ray) (u v s : ℕ) (c : ℤ) : ℕ :=
   (fac a u v s c).natAbs * (I.labelMax^(u-a.r) * I.derivMax^(s-a.t)) *
     (J.labelMax^(v-a.d) * J.derivMax^(10-s))
+def packedI (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-15:ℤ)^u) ((-42849873690624000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-13:ℤ)^u) ((2856658246041600:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-11:ℤ)^u) ((-408094035148800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-9:ℤ)^u) ((94175546572800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-7:ℤ)^u) ((-31391848857600:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-5:ℤ)^u) ((14269022208000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-3:ℤ)^u) ((-8561413324800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((-1:ℤ)^u) ((6658877030400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((1:ℤ)^u) ((-6658877030400:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((3:ℤ)^u) ((8561413324800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((5:ℤ)^u) ((-14269022208000:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((7:ℤ)^u) ((31391848857600:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((9:ℤ)^u) ((-94175546572800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((11:ℤ)^u) ((408094035148800:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((13:ℤ)^u) ((-2856658246041600:ℤ)^v)) (Int.mul base (
+  Int.add (Int.mul ((15:ℤ)^u) ((42849873690624000:ℤ)^v)) (Int.mul base (
+    0))))))))))))))))))))))))))))))))
+def packedJ (u v : ℕ) : ℤ :=
+  Int.add (Int.mul ((-2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((0:ℤ)^u) ((-4:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+  Int.add (Int.mul ((2:ℤ)^u) ((8:ℤ)^v)) (Int.mul (base ^ I.pts.length) (
+    0))))))
 def pt (a : Ray) (u v s : ℕ) (c : ℤ) : ℤ :=
-  fac a u v s c * pack base (moment (u-a.r) (s-a.t)) I.pts *
-    pack (base ^ I.pts.length) (moment (v-a.d) (10-s)) J.pts
+  fac a u v s c * packedI (u-a.r) (s-a.t) *
+    packedJ (v-a.d) (10-s)
 
 def bound192 (a : Ray) : ℕ :=
   Nat.add (wt a 0 3 8 (2569050224399273957352983900440190613135844162643467856421686147652760372445670305461524867280052531779298739821225644502197009117287884163965765088702582370222640535821524985441145452544155142063676928688694356719757477309653995621369539937000034709262174480066325048713562284037189481196904257318551230491680049288408843257542442261953230581784644025374863025733963143143280057222546323478138237065661551856066366204653057263545323705707224949843263784845579023627876034474003066646162178543322768217600632070240077796363249128921855939230422969762469080638629929244604639356539689373370295371711203238582865218631780371001378424133349612520542694460147221539193499080898641920000)) (

@@ -40,7 +40,7 @@ def case7GenRows : List (ℕ × Case7RowKey) :=
 def case7RowBlockCheck (bi : ℕ) : Bool :=
   decide (case7ActualRowsBlock bi = case7GenRowsBlock bi)
 
-def case7ActualBlockRowsOK (bi : ℕ) : Bool :=
+noncomputable def case7ActualBlockRowsOK (bi : ℕ) : Bool :=
   (case7ActualRowsBlock bi).all case7RowOk
 
 def case7ActualBlockKeysOK (bi : ℕ) : Bool :=
