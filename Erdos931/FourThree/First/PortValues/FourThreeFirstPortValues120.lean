@@ -55,11 +55,8 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstPortValue125_0_0 : firstRowOk ((125,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
-  change decide (firstBValue (firstLookupB firstBTable firstBEntry154.1)
-    (firstLookupBlock firstBlockCache 125) = 0) = true
-  rw [firstPortBLookup154]
-  decide +kernel
+theorem firstPortValue125_0_0 : firstRowOk ((125,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 125 firstBEntry154 firstPortBLookup154 (by decide +kernel)
 #print axioms firstPortValue125_0_0
 
 theorem firstPortKey125_0_0 : decide (((125,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)

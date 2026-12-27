@@ -35,11 +35,8 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstPortValue117_0_0 : firstRowOk ((117,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
-  change decide (firstBValue (firstLookupB firstBTable firstBEntry154.1)
-    (firstLookupBlock firstBlockCache 117) = 0) = true
-  rw [firstPortBLookup154]
-  decide +kernel
+theorem firstPortValue117_0_0 : firstRowOk ((117,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 117 firstBEntry154 firstPortBLookup154 (by decide +kernel)
 #print axioms firstPortValue117_0_0
 
 theorem firstPortKey117_0_0 : decide (((117,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
@@ -64,21 +61,15 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem firstPortValue118_0_0 : firstRowOk ((118,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true := by
-  change decide (firstBValue (firstLookupB firstBTable firstBEntry154.1)
-    (firstLookupBlock firstBlockCache 118) = 0) = true
-  rw [firstPortBLookup154]
-  decide +kernel
+theorem firstPortValue118_0_0 : firstRowOk ((118,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 118 firstBEntry154 firstPortBLookup154 (by decide +kernel)
 #print axioms firstPortValue118_0_0
 
 theorem firstPortKey118_0_0 : decide (((118,⟨3,1,1,1,0,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem154)
 #print axioms firstPortKey118_0_0
 
-theorem firstPortValue118_0_1 : firstRowOk ((118,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true := by
-  change decide (firstBValue (firstLookupB firstBTable firstBEntry155.1)
-    (firstLookupBlock firstBlockCache 118) = 0) = true
-  rw [firstPortBLookup155]
-  decide +kernel
+theorem firstPortValue118_0_1 : firstRowOk ((118,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey) = true :=
+  firstPortEval 118 firstBEntry155 firstPortBLookup155 (by decide +kernel)
 #print axioms firstPortValue118_0_1
 
 theorem firstPortKey118_0_1 : decide (((118,⟨3,1,1,1,1,0⟩) : ℕ × FirstRowKey).2 ∈ firstBTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) firstPortBMem155)

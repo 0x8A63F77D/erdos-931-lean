@@ -556,7 +556,10 @@ def powModFastAux (b : Nat) : Nat → Nat → Nat → Nat
       let acc' := if e % 2 == 1 then acc * b % 1009 else acc
       powModFastAux (b * b % 1009) fuel (e / 2) acc'
 
-def powModFast (b e : Nat) : Nat := powModFastAux (b % 1009) 16 e 1
+/-- For the bounded certificate exponents use the kernel's natural power operation.
+Keep the original fuel-limited behavior on larger inputs. -/
+def powModFast (b e : Nat) : Nat :=
+  if e < 65536 then b ^ e % 1009 else powModFastAux (b % 1009) 16 e 1
 
 private theorem powModFastAux_sound (b fuel e acc : Nat) (he : e < 2 ^ fuel) :
     (powModFastAux b fuel e acc : ZMod 1009) = (acc : ZMod 1009) * (b : ZMod 1009) ^ e := by
@@ -597,7 +600,7 @@ private theorem powModFastAux_sound (b fuel e acc : Nat) (he : e < 2 ^ fuel) :
 theorem powModFast_sound (b e : Nat) (he : e < 65536) :
     (powModFast b e : ZMod 1009) = (b : ZMod 1009) ^ e := by
   unfold powModFast
-  rw [powModFastAux_sound _ 16 e 1 (by simpa using he), Nat.cast_one, one_mul, ZMod.natCast_mod]
+  rw [ite_eq_left he, ZMod.natCast_mod, Nat.cast_pow]
 
 def binMod (u r i0 : Nat) : Nat :=
   if u < r then 0 else (u.choose r % 1009) * powModFast i0 (u - r) % 1009
@@ -818,8 +821,41 @@ def dotSparseAux : Nat → List (Nat × Nat) → List (Nat × Nat) → Nat
     else if i < j then dotSparseAux fuel xs ((j, b) :: ys)
     else dotSparseAux fuel ((i, a) :: xs) ys
 
-def dotSparse (xs ys : List (Nat × Nat)) : Nat :=
-  dotSparseAux (xs.length + ys.length) xs ys
+/-- Scan a right-hand suffix until it meets or passes the left index.
+The continuation handles the remaining left entries. -/
+def sparseStep (recStep : List (Nat × Nat) → Nat) (i a : Nat) : List (Nat × Nat) → Nat
+  | [] => 0
+  | (j,b)::ys =>
+    if i == j then a * b + recStep ys
+    else if i < j then recStep ((j,b)::ys)
+    else sparseStep recStep i a ys
+
+def dotSparse : List (Nat × Nat) → List (Nat × Nat) → Nat
+  | [] => fun _ => 0
+  | (i,a)::xs => sparseStep (dotSparse xs) i a
+
+private theorem dotSparse_eq_aux (xs ys : List (Nat × Nat)) (n : Nat)
+    (h : xs.length + ys.length ≤ n) : dotSparse xs ys = dotSparseAux n xs ys := by
+  induction n generalizing xs ys with
+  | zero =>
+    have hx : xs = [] := List.eq_nil_of_length_eq_zero (by omega)
+    subst hx
+    rfl
+  | succ n ih =>
+    cases xs with
+    | nil => rfl
+    | cons p xs =>
+      rcases p with ⟨i, a⟩
+      cases ys with
+      | nil => rfl
+      | cons q ys =>
+        rcases q with ⟨j, b⟩
+        rw [dotSparse, sparseStep, dotSparseAux]
+        split
+        · rw [ih xs ys (by simp only [List.length_cons] at h; omega)]
+        · split
+          · exact ih xs ((j,b)::ys) (by simp only [List.length_cons] at h ⊢; omega)
+          · exact ih ((i,a)::xs) ys (by simp only [List.length_cons] at h ⊢; omega)
 
 def evalSparseList (xs : List (Nat × Nat)) (k : Nat) : Nat :=
   match xs with
@@ -872,6 +908,7 @@ theorem dotSparse_sound_nat (xs ys : List (Nat × Nat)) (R : ℕ)
       isSortedLt xs = true → isSortedLt ys = true →
       (∀ p ∈ xs, p.1 < R) → (∀ q ∈ ys, q.1 < R) →
       dotSparseAux n xs ys = ∑ k : Fin R, evalSparseList xs k.val * evalSparseList ys k.val by
+    rw [dotSparse_eq_aux xs ys _ le_rfl]
     exact h (xs.length + ys.length) xs ys le_rfl hxs hys hxb hyb
   intro n
   induction n with

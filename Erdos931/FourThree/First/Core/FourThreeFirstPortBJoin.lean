@@ -1494,4 +1494,13 @@ theorem firstPortBMem219 : firstBEntry219 ∈ firstBTable := List.mem_append_rig
 theorem firstPortBLookup219 : firstLookupB firstBTable firstBEntry219.1 = firstBEntry219.2 := firstPortLookupMem firstBKeysNodup firstPortBMem219
 #print axioms firstPortBLookup219
 
+
+theorem firstPortEval (i : ℕ) (e : FirstRowKey × List (ℕ × ℤ))
+    (h : firstLookupB firstBTable e.1 = e.2)
+    (v : decide (firstBValue e.2 (firstLookupBlock firstBlockCache i) = 0) = true) :
+    firstRowOk (i, e.1) = true := by
+  unfold firstRowOk firstRowValue
+  simp only [h]
+  exact v
+
 end Conjectures.Erdos.P931.FourThree

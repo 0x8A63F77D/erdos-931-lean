@@ -142,8 +142,9 @@ Run the preceding directory migration check at commit
 `39b8982bf9e5ee37fb534ca0e59d4d1323b40332`, before the optimization.
 With that commit available locally, run `python3 verification/replay.py`
 from the candidate checkout. This reconstructs all generated changes in a
-temporary directory, checks the frozen inputs and identifies the hand-edited
-[integer checks](Erdos931/Integer/IntegerFastChecks.lean) for direct review.
+temporary directory, checks the frozen inputs and identifies two files for direct review,
+[IntegerFastChecks](Erdos931/Integer/IntegerFastChecks.lean) and
+[IntegerMultiChecks](Erdos931/Integer/IntegerMultiChecks.lean).
 [Proof groups](verification/groups.tsv) maps each grouped source to its
 destination in concatenation order. Unlisted files keep their paths.
 
@@ -155,8 +156,10 @@ destination in concatenation order. Unlisted files keep their paths.
   indexed lookup against the sparse list on the full coordinate domain.
 * Grid proofs check the two specialized sums against the original definitions
   for a symbolic ray before applying them to individual rays.
+* FourThree uses a shared lemma to evaluate rows after each certified table lookup.
 * Integer checks use a recursive dot product and a structural transpose.
   The transpose proof establishes the dimensions and each entry equality.
+  The sparse dot product is proved equal to the original recursion with sufficient fuel.
 
 The Python tools are for provenance only. Neither the build nor the
 independent kernels depend on their execution.

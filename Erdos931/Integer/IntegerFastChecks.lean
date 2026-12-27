@@ -477,16 +477,11 @@ theorem intMod1009_sound (z : ℤ) : (intMod1009 z : ZMod 1009) = (z : ZMod 1009
   simp only [Int.cast_add, Int.cast_mul, show ((1009 : ℤ) : ZMod 1009) = 0 by decide,
     zero_mul, zero_add]
 
-def powMod1009 (b : Nat) : Nat → Nat
-  | 0 => 1
-  | e + 1 => powMod1009 b e * b % 1009
+def powMod1009 (b e : Nat) : Nat := b ^ e % 1009
 
 theorem powMod1009_sound (b e : Nat) : (powMod1009 b e : ZMod 1009) = (b : ZMod 1009) ^ e := by
-  induction e with
-  | zero => simp [powMod1009]
-  | succ e ih =>
-    unfold powMod1009
-    rw [ZMod.natCast_mod, Nat.cast_mul, ih, pow_succ]
+  unfold powMod1009
+  rw [ZMod.natCast_mod, Nat.cast_pow]
 
 def tagModAux (k i : ℕ) : ℕ → ℕ → ℕ
   | 0, acc => acc

@@ -16,7 +16,7 @@ def main():
                       stdout=sp.PIPE) as p:
             sp.run(['tar', '-x', '-C', tmp], stdin=p.stdout, check=True)
         assert p.returncode == 0
-        for name, args in [('group', [work]), ('grid', [work]), ('jet', [work]),
+        for name, args in [('group', [work]), ('grid', [work]), ('port', [work]), ('jet', [work]),
                            ('five', [work, work]), ('ranges', [work, work])]:
             sp.run([sys.executable, HERE / (name + '.py'), *args], check=True)
         def sources(tree):
@@ -24,10 +24,10 @@ def main():
         paths = sources(work)
         assert paths == sources(ROOT)
         paths.add(Path('verification/groups.tsv'))
-        manual = Path('Erdos931/Integer/IntegerFastChecks.lean')
-        for path in sorted(paths - {manual}):
+        manual = {Path('Erdos931/Integer') / f for f in ('IntegerFastChecks.lean', 'IntegerMultiChecks.lean')}
+        for path in sorted(paths - manual):
             assert (work/path).read_bytes() == (ROOT/path).read_bytes(), path
-        print('Generated changes reproduced. Inspect separately with git diff', BASE, '--', manual)
+        print('Generated changes reproduced. Inspect separately with git diff', BASE, '--', *sorted(manual))
         sp.run(['git','diff','--exit-code',BASE,'--','OAI','Challenge.lean','Erdos931.lean',
                 '.github','lakefile.toml','lean-toolchain','lake-manifest.json',
                 'comparator.json','formalization.yaml','NOTICE','LICENSE'],cwd=ROOT,check=True)

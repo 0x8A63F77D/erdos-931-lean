@@ -1398,4 +1398,13 @@ theorem case2PortBMem203 : case2BEntry203 ∈ case2BTable := List.mem_append_rig
 theorem case2PortBLookup203 : case2LookupB case2BTable case2BEntry203.1 = case2BEntry203.2 := case2PortLookupMem case2BKeysNodup case2PortBMem203
 #print axioms case2PortBLookup203
 
+
+theorem case2PortEval (i : ℕ) (e : Case2RowKey × List (ℕ × ℤ))
+    (h : case2LookupB case2BTable e.1 = e.2)
+    (v : decide (case2BValue e.2 (case2LookupBlock case2BlockCache i) = 0) = true) :
+    case2RowOk (i, e.1) = true := by
+  unfold case2RowOk case2RowValue
+  simp only [h]
+  exact v
+
 end Conjectures.Erdos.P931.FourThree

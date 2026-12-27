@@ -5,21 +5,15 @@ public import Erdos931.FourThree.Case2.Core.FourThreeCase2PortBJoin
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case2PortValue36_0_0 : case2RowOk ((36,⟨1,0,1,1,0,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry0.1)
-    (case2LookupBlock case2BlockCache 36) = 0) = true
-  rw [case2PortBLookup0]
-  decide +kernel
+theorem case2PortValue36_0_0 : case2RowOk ((36,⟨1,0,1,1,0,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 36 case2BEntry0 case2PortBLookup0 (by decide +kernel)
 #print axioms case2PortValue36_0_0
 
 theorem case2PortKey36_0_0 : decide (((36,⟨1,0,1,1,0,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem0)
 #print axioms case2PortKey36_0_0
 
-theorem case2PortValue36_0_1 : case2RowOk ((36,⟨1,0,1,1,1,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry1.1)
-    (case2LookupBlock case2BlockCache 36) = 0) = true
-  rw [case2PortBLookup1]
-  decide +kernel
+theorem case2PortValue36_0_1 : case2RowOk ((36,⟨1,0,1,1,1,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 36 case2BEntry1 case2PortBLookup1 (by decide +kernel)
 #print axioms case2PortValue36_0_1
 
 theorem case2PortKey36_0_1 : decide (((36,⟨1,0,1,1,1,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem1)
@@ -54,11 +48,8 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case2PortValue38_0_0 : case2RowOk ((38,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry51.1)
-    (case2LookupBlock case2BlockCache 38) = 0) = true
-  rw [case2PortBLookup51]
-  decide +kernel
+theorem case2PortValue38_0_0 : case2RowOk ((38,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 38 case2BEntry51 case2PortBLookup51 (by decide +kernel)
 #print axioms case2PortValue38_0_0
 
 theorem case2PortKey38_0_0 : decide (((38,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem51)
@@ -83,21 +74,15 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case2PortValue39_0_0 : case2RowOk ((39,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry51.1)
-    (case2LookupBlock case2BlockCache 39) = 0) = true
-  rw [case2PortBLookup51]
-  decide +kernel
+theorem case2PortValue39_0_0 : case2RowOk ((39,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 39 case2BEntry51 case2PortBLookup51 (by decide +kernel)
 #print axioms case2PortValue39_0_0
 
 theorem case2PortKey39_0_0 : decide (((39,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem51)
 #print axioms case2PortKey39_0_0
 
-theorem case2PortValue39_0_1 : case2RowOk ((39,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry52.1)
-    (case2LookupBlock case2BlockCache 39) = 0) = true
-  rw [case2PortBLookup52]
-  decide +kernel
+theorem case2PortValue39_0_1 : case2RowOk ((39,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 39 case2BEntry52 case2PortBLookup52 (by decide +kernel)
 #print axioms case2PortValue39_0_1
 
 theorem case2PortKey39_0_1 : decide (((39,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem52)
@@ -122,41 +107,29 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case2PortValue40_0_0 : case2RowOk ((40,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry51.1)
-    (case2LookupBlock case2BlockCache 40) = 0) = true
-  rw [case2PortBLookup51]
-  decide +kernel
+theorem case2PortValue40_0_0 : case2RowOk ((40,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 40 case2BEntry51 case2PortBLookup51 (by decide +kernel)
 #print axioms case2PortValue40_0_0
 
 theorem case2PortKey40_0_0 : decide (((40,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem51)
 #print axioms case2PortKey40_0_0
 
-theorem case2PortValue40_0_1 : case2RowOk ((40,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry52.1)
-    (case2LookupBlock case2BlockCache 40) = 0) = true
-  rw [case2PortBLookup52]
-  decide +kernel
+theorem case2PortValue40_0_1 : case2RowOk ((40,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 40 case2BEntry52 case2PortBLookup52 (by decide +kernel)
 #print axioms case2PortValue40_0_1
 
 theorem case2PortKey40_0_1 : decide (((40,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem52)
 #print axioms case2PortKey40_0_1
 
-theorem case2PortValue40_0_2 : case2RowOk ((40,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry53.1)
-    (case2LookupBlock case2BlockCache 40) = 0) = true
-  rw [case2PortBLookup53]
-  decide +kernel
+theorem case2PortValue40_0_2 : case2RowOk ((40,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 40 case2BEntry53 case2PortBLookup53 (by decide +kernel)
 #print axioms case2PortValue40_0_2
 
 theorem case2PortKey40_0_2 : decide (((40,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem53)
 #print axioms case2PortKey40_0_2
 
-theorem case2PortValue40_0_3 : case2RowOk ((40,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry54.1)
-    (case2LookupBlock case2BlockCache 40) = 0) = true
-  rw [case2PortBLookup54]
-  decide +kernel
+theorem case2PortValue40_0_3 : case2RowOk ((40,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 40 case2BEntry54 case2PortBLookup54 (by decide +kernel)
 #print axioms case2PortValue40_0_3
 
 theorem case2PortKey40_0_3 : decide (((40,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem54)
@@ -181,61 +154,43 @@ end Conjectures.Erdos.P931.FourThree
 
 namespace Conjectures.Erdos.P931.FourThree
 
-theorem case2PortValue41_0_0 : case2RowOk ((41,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry51.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup51]
-  decide +kernel
+theorem case2PortValue41_0_0 : case2RowOk ((41,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry51 case2PortBLookup51 (by decide +kernel)
 #print axioms case2PortValue41_0_0
 
 theorem case2PortKey41_0_0 : decide (((41,⟨1,1,1,1,0,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem51)
 #print axioms case2PortKey41_0_0
 
-theorem case2PortValue41_0_1 : case2RowOk ((41,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry52.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup52]
-  decide +kernel
+theorem case2PortValue41_0_1 : case2RowOk ((41,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry52 case2PortBLookup52 (by decide +kernel)
 #print axioms case2PortValue41_0_1
 
 theorem case2PortKey41_0_1 : decide (((41,⟨1,1,1,1,1,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem52)
 #print axioms case2PortKey41_0_1
 
-theorem case2PortValue41_0_2 : case2RowOk ((41,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry53.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup53]
-  decide +kernel
+theorem case2PortValue41_0_2 : case2RowOk ((41,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry53 case2PortBLookup53 (by decide +kernel)
 #print axioms case2PortValue41_0_2
 
 theorem case2PortKey41_0_2 : decide (((41,⟨1,1,1,1,2,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem53)
 #print axioms case2PortKey41_0_2
 
-theorem case2PortValue41_0_3 : case2RowOk ((41,⟨1,1,1,1,3,0⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry55.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup55]
-  decide +kernel
+theorem case2PortValue41_0_3 : case2RowOk ((41,⟨1,1,1,1,3,0⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry55 case2PortBLookup55 (by decide +kernel)
 #print axioms case2PortValue41_0_3
 
 theorem case2PortKey41_0_3 : decide (((41,⟨1,1,1,1,3,0⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem55)
 #print axioms case2PortKey41_0_3
 
-theorem case2PortValue41_0_4 : case2RowOk ((41,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry54.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup54]
-  decide +kernel
+theorem case2PortValue41_0_4 : case2RowOk ((41,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry54 case2PortBLookup54 (by decide +kernel)
 #print axioms case2PortValue41_0_4
 
 theorem case2PortKey41_0_4 : decide (((41,⟨1,1,1,1,0,1⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem54)
 #print axioms case2PortKey41_0_4
 
-theorem case2PortValue41_0_5 : case2RowOk ((41,⟨1,1,1,1,1,1⟩) : ℕ × Case2RowKey) = true := by
-  change decide (case2BValue (case2LookupB case2BTable case2BEntry56.1)
-    (case2LookupBlock case2BlockCache 41) = 0) = true
-  rw [case2PortBLookup56]
-  decide +kernel
+theorem case2PortValue41_0_5 : case2RowOk ((41,⟨1,1,1,1,1,1⟩) : ℕ × Case2RowKey) = true :=
+  case2PortEval 41 case2BEntry56 case2PortBLookup56 (by decide +kernel)
 #print axioms case2PortValue41_0_5
 
 theorem case2PortKey41_0_5 : decide (((41,⟨1,1,1,1,1,1⟩) : ℕ × Case2RowKey).2 ∈ case2BTable.map Prod.fst) = true := decide_eq_true (List.mem_map_of_mem (f := Prod.fst) case2PortBMem56)
